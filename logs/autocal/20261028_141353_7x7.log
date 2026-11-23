@@ -1,0 +1,103 @@
+0 échantillon(s) déjà dans /home/rayops/Documents/rayops/rayopsweb/logs/autocal/20261028_141353_7x7.json
+grille image 7x7 sur u 260..1473 v 190..1010 (caméra x ToF x course) : 49 position(s)
+@@AUTOCAL {"event": "start", "total": 49}
+[ 1/49] az  +27.0 el  +10.0 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 1, "total": 49, "ok": false, "reason": "not_settled"}
+[ 2/49] az  +17.4 el  +10.1 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 2, "total": 49, "ok": false, "reason": "not_settled"}
+[ 3/49] az   +7.5 el  +10.1 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 3, "total": 49, "ok": false, "reason": "not_settled"}
+[ 4/49] az   -2.2 el   +9.9 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 4, "total": 49, "ok": false, "reason": "not_settled"}
+[ 5/49] az  -11.7 el   +9.8 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 5, "total": 49, "ok": false, "reason": "not_settled"}
+[ 6/49] az  -20.7 el   +9.6 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 6, "total": 49, "ok": false, "reason": "not_settled"}
+[ 7/49] az  -29.3 el   +9.4 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 7, "total": 49, "ok": false, "reason": "not_settled"}
+[ 8/49] az  -29.0 el   +3.5 : point ( 1463.3,  330.7) Z  1329 mm (±4) | caméra az -28.61 el  +3.28 -> écart modèle -0.42 / +0.17 deg
+@@AUTOCAL {"event": "point", "n": 8, "total": 49, "ok": true, "u": 1463.3, "v": 330.7, "depthMm": 1329, "azErrDeg": -0.418, "elErrDeg": 0.174}
+[ 9/49] az  -20.5 el   +3.4 : point laser introuvable (contraste 5.9) -- hors champ ?
+@@AUTOCAL {"event": "point", "n": 9, "total": 49, "ok": false, "reason": "no_dot"}
+[10/49] az  -11.6 el   +3.3 : point laser introuvable (contraste 5.9) -- hors champ ?
+@@AUTOCAL {"event": "point", "n": 10, "total": 49, "ok": false, "reason": "no_dot"}
+[11/49] az   -2.3 el   +3.3 : point laser introuvable (contraste 6.0) -- hors champ ?
+@@AUTOCAL {"event": "point", "n": 11, "total": 49, "ok": false, "reason": "no_dot"}
+[12/49] az   +7.3 el   +3.4 : point laser introuvable (contraste 6.0) -- hors champ ?
+@@AUTOCAL {"event": "point", "n": 12, "total": 49, "ok": false, "reason": "no_dot"}
+[13/49] az  +17.1 el   +3.6 : point (  487.9,  372.4) Z  1302 mm (±3) | caméra az +15.77 el  +1.38 -> écart modèle +1.32 / +2.21 deg
+@@AUTOCAL {"event": "point", "n": 13, "total": 49, "ok": true, "u": 487.9, "v": 372.4, "depthMm": 1302, "azErrDeg": 1.317, "elErrDeg": 2.206}
+[14/49] az  +26.7 el   +3.7 : point laser introuvable (contraste 5.5) -- hors champ ?
+@@AUTOCAL {"event": "point", "n": 14, "total": 49, "ok": false, "reason": "no_dot"}
+[15/49] az  +26.5 el   -2.5 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 15, "total": 49, "ok": false, "reason": "not_settled"}
+[16/49] az  +16.9 el   -2.9 : a bougé de 1144 counts pendant la mesure -- ignoré
+@@AUTOCAL {"event": "point", "n": 16, "total": 49, "ok": false, "reason": "moved"}
+[17/49] az   +7.2 el   -3.1 : point (  718.7,  465.2) Z  1305 mm (±1) | caméra az  +4.61 el  -3.20 -> écart modèle +2.57 / +0.12 deg
+@@AUTOCAL {"event": "point", "n": 17, "total": 49, "ok": true, "u": 718.7, "v": 465.2, "depthMm": 1305, "azErrDeg": 2.572, "elErrDeg": 0.124}
+[18/49] az   -2.3 el   -3.1 : point (  866.7,  546.3) Z  1306 mm (±2) | caméra az  -2.37 el  -6.99 -> écart modèle +0.03 / +3.86 deg
+@@AUTOCAL {"event": "point", "n": 18, "total": 49, "ok": true, "u": 866.7, "v": 546.3, "depthMm": 1306, "azErrDeg": 0.027, "elErrDeg": 3.861}
+[19/49] az  -11.6 el   -3.0 : point ( 1151.2,  521.0) Z  1315 mm (±1) | caméra az -15.23 el  -5.57 -> écart modèle +3.65 / +2.54 deg
+@@AUTOCAL {"event": "point", "n": 19, "total": 49, "ok": true, "u": 1151.2, "v": 521.0, "depthMm": 1315, "azErrDeg": 3.649, "elErrDeg": 2.535}
+[20/49] az  -20.4 el   -2.8 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 20, "total": 49, "ok": false, "reason": "not_settled"}
+[21/49] az  -28.9 el   -2.5 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 21, "total": 49, "ok": false, "reason": "not_settled"}
+[22/49] az  -28.9 el   -8.2 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 22, "total": 49, "ok": false, "reason": "not_settled"}
+[23/49] az  -20.4 el   -8.8 : point laser introuvable (contraste 6.0) -- hors champ ?
+@@AUTOCAL {"event": "point", "n": 23, "total": 49, "ok": false, "reason": "no_dot"}
+[24/49] az  -11.6 el   -9.2 : point ( 1146.5,  587.1) Z  1313 mm (±1) | caméra az -15.03 el  -8.52 -> écart modèle +3.43 / -0.71 deg
+@@AUTOCAL {"event": "point", "n": 24, "total": 49, "ok": true, "u": 1146.5, "v": 587.1, "depthMm": 1313, "azErrDeg": 3.431, "elErrDeg": -0.706}
+[25/49] az   -2.4 el   -9.4 : point laser introuvable (contraste 5.9) -- hors champ ?
+@@AUTOCAL {"event": "point", "n": 25, "total": 49, "ok": false, "reason": "no_dot"}
+[26/49] az   +7.1 el   -9.4 : point (  631.2,  561.8) Z  1299 mm (±2) | caméra az  +8.72 el  -7.65 -> écart modèle -1.59 / -1.77 deg
+@@AUTOCAL {"event": "point", "n": 26, "total": 49, "ok": true, "u": 631.2, "v": 561.8, "depthMm": 1299, "azErrDeg": -1.594, "elErrDeg": -1.768}
+[27/49] az  +16.8 el   -9.1 : point (  547.3,  542.9) Z  1299 mm (±2) | caméra az +12.75 el  -6.68 -> écart modèle +4.08 / -2.46 deg
+@@AUTOCAL {"event": "point", "n": 27, "total": 49, "ok": true, "u": 547.3, "v": 542.9, "depthMm": 1299, "azErrDeg": 4.078, "elErrDeg": -2.459}
+[28/49] az  +26.4 el   -8.6 : point (  225.3,  591.6) Z  1295 mm (±3) | caméra az +28.03 el  -8.14 -> écart modèle -1.60 / -0.47 deg
+@@AUTOCAL {"event": "point", "n": 28, "total": 49, "ok": true, "u": 225.3, "v": 591.6, "depthMm": 1295, "azErrDeg": -1.602, "elErrDeg": -0.474}
+[29/49] az  +26.5 el  -14.6 : point (  200.5,  715.5) Z  1253 mm (±72) | caméra az +29.04 el -13.63 -> écart modèle -2.54 / -0.94 deg
+@@AUTOCAL {"event": "point", "n": 29, "total": 49, "ok": true, "u": 200.5, "v": 715.5, "depthMm": 1253, "azErrDeg": -2.537, "elErrDeg": -0.942}
+[30/49] az  +16.9 el  -15.2 : point (  559.8,  813.2) Z  1288 mm (±2) | caméra az +12.27 el -18.79 -> écart modèle +4.62 / +3.55 deg
+@@AUTOCAL {"event": "point", "n": 30, "total": 49, "ok": true, "u": 559.8, "v": 813.2, "depthMm": 1288, "azErrDeg": 4.62, "elErrDeg": 3.545}
+[31/49] az   +7.2 el  -15.6 : point laser introuvable (contraste 5.2) -- hors champ ?
+@@AUTOCAL {"event": "point", "n": 31, "total": 49, "ok": false, "reason": "no_dot"}
+[32/49] az   -2.4 el  -15.6 : point (  818.9,  699.0) Z  1295 mm (±2) | caméra az  -0.18 el -13.94 -> écart modèle -2.23 / -1.62 deg
+@@AUTOCAL {"event": "point", "n": 32, "total": 49, "ok": true, "u": 818.9, "v": 699.0, "depthMm": 1295, "azErrDeg": -2.23, "elErrDeg": -1.62}
+[33/49] az  -11.7 el  -15.2 : point ( 1007.1,  678.2) Z  1302 mm (±2) | caméra az  -8.85 el -12.81 -> écart modèle -2.80 / -2.42 deg
+@@AUTOCAL {"event": "point", "n": 33, "total": 49, "ok": true, "u": 1007.1, "v": 678.2, "depthMm": 1302, "azErrDeg": -2.802, "elErrDeg": -2.416}
+[34/49] az  -20.5 el  -14.7 : point ( 1273.4,  693.9) Z  1308 mm (±1) | caméra az -20.59 el -12.87 -> écart modèle +0.07 / -1.79 deg
+@@AUTOCAL {"event": "point", "n": 34, "total": 49, "ok": true, "u": 1273.4, "v": 693.9, "depthMm": 1308, "azErrDeg": 0.071, "elErrDeg": -1.791}
+[35/49] az  -29.0 el  -13.9 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 35, "total": 49, "ok": false, "reason": "not_settled"}
+[36/49] az  -29.2 el  -19.3 : a bougé de 5922 counts pendant la mesure -- ignoré
+@@AUTOCAL {"event": "point", "n": 36, "total": 49, "ok": false, "reason": "moved"}
+[37/49] az  -20.7 el  -20.3 : point ( 1357.2,  959.7) Z  1302 mm (±12) | caméra az -24.53 el -23.36 -> écart modèle +3.85 / +3.06 deg
+@@AUTOCAL {"event": "point", "n": 37, "total": 49, "ok": true, "u": 1357.2, "v": 959.7, "depthMm": 1302, "azErrDeg": 3.853, "elErrDeg": 3.058}
+[38/49] az  -11.7 el  -21.0 : point ( 1140.8,  957.0) Z  1297 mm (±6) | caméra az -15.04 el -24.23 -> écart modèle +3.32 / +3.21 deg
+@@AUTOCAL {"event": "point", "n": 38, "total": 49, "ok": true, "u": 1140.8, "v": 957.0, "depthMm": 1297, "azErrDeg": 3.325, "elErrDeg": 3.207}
+[39/49] az   -2.4 el  -21.4 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 39, "total": 49, "ok": false, "reason": "not_settled"}
+[40/49] az   +7.3 el  -21.5 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 40, "total": 49, "ok": false, "reason": "not_settled"}
+[41/49] az  +17.1 el  -21.1 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 41, "total": 49, "ok": false, "reason": "not_settled"}
+[42/49] az  +26.7 el  -20.3 : point (  201.6,  966.3) Z  1290 mm (±11) | caméra az +29.65 el -23.60 -> écart modèle -2.92 / +3.31 deg
+@@AUTOCAL {"event": "point", "n": 42, "total": 49, "ok": true, "u": 201.6, "v": 966.3, "depthMm": 1290, "azErrDeg": -2.921, "elErrDeg": 3.314}
+[43/49] az  +27.3 el  -25.5 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 43, "total": 49, "ok": false, "reason": "not_settled"}
+[44/49] az  +17.5 el  -26.6 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 44, "total": 49, "ok": false, "reason": "not_settled"}
+[45/49] az   +7.5 el  -27.2 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 45, "total": 49, "ok": false, "reason": "not_settled"}
+[46/49] az   -2.3 el  -27.1 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 46, "total": 49, "ok": false, "reason": "not_settled"}
+[47/49] az  -11.8 el  -26.6 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 47, "total": 49, "ok": false, "reason": "not_settled"}
+[48/49] az  -20.9 el  -25.7 : a bougé de 596 counts pendant la mesure -- ignoré
+@@AUTOCAL {"event": "point", "n": 48, "total": 49, "ok": false, "reason": "moved"}
+[49/49] az  -29.5 el  -24.6 : point laser introuvable (contraste 5.5) -- hors champ ?
+@@AUTOCAL {"event": "point", "n": 49, "total": 49, "ok": false, "reason": "no_dot"}
+terminé : 17 échantillon(s) dans /home/rayops/Documents/rayops/rayopsweb/logs/autocal/20261028_141353_7x7.json
+@@AUTOCAL {"event": "result", "n": 17, "current": {"pan_deg": 0.0, "tilt_deg": -0.9827}, "ok": false, "proposed": {"pan_deg": 0.0755, "tilt_deg": -0.7701}, "changeDeg": {"pan": 0.0755, "tilt": 0.2126}, "beforeMm": {"mean": 76.6, "max": 130.7}, "afterMm": {"mean": 76.3, "max": 126.5}, "spreadDeg": 2.678, "reason": "not_uniform"}

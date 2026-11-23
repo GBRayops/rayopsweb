@@ -1,0 +1,49 @@
+6 échantillon(s) déjà dans /home/afontau/Documents/rayops/rayopsweb/motor_drives/calibration_samples_auto.json
+grille image 7x7 sur u 279..1479 v 190..1005 (caméra x ToF x course) : 45 position(s)
+[ 1/45] az  +29.4 el  +11.6 : point (  280.7,  189.3) Z  1656 mm (±6) | caméra az +29.30 el +11.58 -> écart modèle +0.09 / -0.03 deg
+[ 2/45] az  +19.1 el  +11.4 : point (  480.1,  187.9) Z  1611 mm (±6) | caméra az +19.08 el +11.52 -> écart modèle +0.05 / -0.10 deg
+[ 3/45] az   +8.9 el  +11.2 : point (  679.4,  186.8) Z  1577 mm (±4) | caméra az  +8.85 el +11.39 -> écart modèle +0.02 / -0.17 deg
+[ 4/45] az   -1.3 el  +11.0 : point (  875.4,  187.4) Z  1545 mm (±3) | caméra az  -1.09 el +11.09 -> écart modèle -0.18 / -0.13 deg
+[ 5/45] az  -11.1 el  +10.6 : point ( 1073.3,  188.4) Z  1513 mm (±5) | caméra az -10.86 el +10.71 -> écart modèle -0.27 / -0.09 deg
+[ 6/45] az  -20.6 el  +10.3 : point ( 1275.4,  190.9) Z  1482 mm (±8) | caméra az -20.41 el +10.23 -> écart modèle -0.17 / +0.04 deg
+[ 7/45] az  -29.6 el   +9.9 : point ( 1479.5,  194.1) Z  1449 mm (±3) | caméra az -29.59 el  +9.75 -> écart modèle +0.02 / +0.19 deg
+[ 8/45] az  -29.3 el   +3.7 : point ( 1481.5,  324.1) Z  1436 mm (±4) | caméra az -29.39 el  +3.76 -> écart modèle +0.11 / -0.08 deg
+[ 9/45] az  -20.4 el   +3.8 : point ( 1274.6,  322.4) Z  1469 mm (±3) | caméra az -20.22 el  +3.93 -> écart modèle -0.19 / -0.17 deg
+[10/45] az  -11.1 el   +3.9 : point ( 1075.2,  320.0) Z  1498 mm (±5) | caméra az -10.93 el  +4.21 -> écart modèle -0.17 / -0.30 deg
+[11/45] az   -1.4 el   +4.1 : point (  878.6,  320.1) Z  1530 mm (±3) | caméra az  -1.37 el  +4.42 -> écart modèle -0.02 / -0.29 deg
+[12/45] az   +8.6 el   +4.4 : point (  678.1,  320.6) Z  1560 mm (±11) | caméra az  +8.64 el  +4.64 -> écart modèle -0.05 / -0.27 deg
+[13/45] az  +18.7 el   +4.6 : point (  479.8,  323.2) Z  1580 mm (±4) | caméra az +18.62 el  +4.74 -> écart modèle +0.04 / -0.13 deg
+[14/45] az  +28.8 el   +5.0 : point (  280.8,  325.8) Z  1630 mm (±4) | caméra az +28.71 el  +4.98 -> écart modèle +0.09 / -0.00 deg
+[15/45] az  +28.5 el   -1.5 : point (  281.9,  467.5) Z  1604 mm (±14) | caméra az +28.29 el  -1.80 -> écart modèle +0.17 / +0.29 deg
+[16/45] az  +18.4 el   -2.0 : point (  480.7,  466.5) Z  1563 mm (±6) | caméra az +18.31 el  -2.27 -> écart modèle +0.09 / +0.23 deg
+[17/45] az   +8.4 el   -2.4 : point (  681.4,  466.0) Z  1532 mm (±13) | caméra az  +8.25 el  -2.61 -> écart modèle +0.14 / +0.22 deg
+[18/45] az   -1.5 el   -2.6 : point (  878.9,  466.2) Z  1513 mm (±3) | caméra az  -1.48 el  -2.80 -> écart modèle +0.00 / +0.22 deg
+[19/45] az  -11.1 el   -2.7 : point ( 1076.8,  467.0) Z  1482 mm (±4) | caméra az -11.02 el  -2.93 -> écart modèle -0.09 / +0.25 deg
+[20/45] az  -20.3 el   -2.6 : point ( 1278.1,  470.8) Z  1453 mm (±4) | caméra az -20.31 el  -3.04 -> écart modèle -0.03 / +0.41 deg
+[21/45] az  -29.1 el   -2.5 : point ( 1481.2,  473.4) Z  1420 mm (±3) | caméra az -29.23 el  -2.98 -> écart modèle +0.09 / +0.52 deg
+[22/45] az  -29.3 el   -8.7 : point ( 1482.2,  601.3) Z  1360 mm (±5) | caméra az -29.43 el  -8.82 -> écart modèle +0.15 / +0.16 deg
+[23/45] az  -20.5 el   -9.1 : point ( 1279.4,  599.0) Z  1397 mm (±9) | caméra az -20.53 el  -9.11 -> écart modèle +0.02 / +0.06 deg
+[24/45] az  -11.3 el   -9.3 : point ( 1077.6,  597.6) Z  1435 mm (±6) | caméra az -11.22 el  -9.25 -> écart modèle -0.06 / -0.01 deg
+[25/45] az   -1.6 el   -9.2 : point (  881.2,  596.4) Z  1492 mm (±19) | caméra az  -1.68 el  -9.10 -> écart modèle +0.11 / -0.06 deg
+[26/45] az   +8.3 el   -8.9 : point (  681.1,  596.9) Z  1530 mm (±3) | caméra az  +8.24 el  -8.89 -> écart modèle +0.10 / -0.04 deg
+[27/45] az  +18.1 el   -8.9 : pas de profondeur ToF au point (486, 605) -- ignoré
+[28/45] az  +28.1 el   -8.1 : pas de profondeur ToF au point (287, 606) -- ignoré
+[29/45] az  +18.0 el  -15.3 : point (  489.1,  744.6) Z  1440 mm (±4) | caméra az +17.53 el -15.80 -> écart modèle +0.48 / +0.51 deg
+[30/45] az   +8.3 el  -15.3 : pas de profondeur ToF au point (682, 736) -- ignoré
+[31/45] az   -1.6 el  -15.5 : point (  880.1,  737.4) Z  1469 mm (±47) | caméra az  -1.70 el -15.71 -> écart modèle +0.07 / +0.18 deg
+[32/45] az  -11.4 el  -15.6 : point ( 1077.5,  739.1) Z  1397 mm (±5) | caméra az -11.39 el -15.83 -> écart modèle -0.06 / +0.25 deg
+[33/45] az  -20.7 el  -15.2 : point ( 1278.3,  740.6) Z  1362 mm (±11) | caméra az -20.69 el -15.49 -> écart modèle -0.01 / +0.31 deg
+[34/45] az  -29.5 el  -14.6 : point ( 1483.4,  744.1) Z  1324 mm (±6) | caméra az -29.72 el -14.98 -> écart modèle +0.22 / +0.42 deg
+[35/45] az  -29.9 el  -20.2 : point ( 1485.5,  873.6) Z  1291 mm (±6) | caméra az -30.17 el -20.39 -> écart modèle +0.30 / +0.14 deg
+[36/45] az  -21.0 el  -21.1 : point ( 1276.2,  873.5) Z  1329 mm (±5) | caméra az -20.88 el -21.26 -> écart modèle -0.11 / +0.18 deg
+[37/45] az  -11.7 el  -21.7 : point ( 1078.3,  875.4) Z  1363 mm (±5) | caméra az -11.64 el -21.92 -> écart modèle -0.02 / +0.26 deg
+[38/45] az   -1.7 el  -21.7 : point (  878.0,  869.2) Z  1445 mm (±65) | caméra az  -1.64 el -21.69 -> écart modèle -0.09 / -0.05 deg
+[39/45] az   +8.4 el  -21.5 : pas de profondeur ToF au point (683, 874) -- ignoré
+[40/45] az  +18.6 el  -21.0 : pas de profondeur ToF au point (482, 873) -- ignoré
+[41/45] az  +19.0 el  -26.9 : pas de profondeur ToF au point (481, 1015) -- ignoré
+[42/45] az   -2.0 el  -27.9 : point (  879.6, 1013.2) Z  1358 mm (±24) | caméra az  -2.01 el -28.19 -> écart modèle +0.03 / +0.33 deg
+[43/45] az  -11.9 el  -27.5 : point ( 1077.2, 1017.4) Z  1327 mm (±5) | caméra az -11.85 el -28.01 -> écart modèle -0.05 / +0.51 deg
+[44/45] az  -21.4 el  -26.8 : point ( 1274.8, 1022.7) Z  1290 mm (±5) | caméra az -21.28 el -27.50 -> écart modèle -0.12 / +0.73 deg
+[45/45] az  -30.4 el  -25.8 : point ( 1485.3, 1032.5) Z  1247 mm (±6) | caméra az -30.84 el -26.79 -> écart modèle +0.42 / +1.04 deg
+terminé : 45 échantillon(s) dans /home/afontau/Documents/rayops/rayopsweb/motor_drives/calibration_samples_auto.json
+carte : /home/afontau/rayops-logs/calibration_map.png (45 points, écart moyen 0.33 deg)

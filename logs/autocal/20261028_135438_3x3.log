@@ -1,0 +1,7 @@
+0 échantillon(s) déjà dans /home/rayops/Documents/rayops/rayopsweb/logs/autocal/20261028_135438_3x3.json
+grille image 3x3 sur u 271..1479 v 190..826 (caméra x ToF x course) : 7 position(s)
+@@AUTOCAL {"event": "start", "total": 7}
+[ 1/7] az  +28.4 el  +10.0 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 1, "total": 7, "ok": false, "reason": "not_settled"}
+[ 2/7] az   -2.0 el   +9.8 : point laser introuvable (contraste 0.0) -- hors champ ?
+@@AUTOCAL {"event": "point", "n": 2, "total": 7, "ok": false, "reason": "no_dot"}

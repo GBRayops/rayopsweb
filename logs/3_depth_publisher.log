@@ -1,0 +1,326 @@
+INFO:server_link:Lien serveur démarré vers ws://localhost:8081/ws/gimbal (rôles : recording_depth)
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:depth_publisher:Ouverture de la caméra blaze
+INFO:blaze_camera:Intrinsèques blaze : 640x480 fx=509.566 cx=332.885 cy=239.606 scale=0.152590 mm/unité plage=0..9990 mm @ 20.0 fps
+INFO:depth_link:Lien profondeur démarré vers ws://localhost:8081/ws/depth (densité medium)
+INFO:calib_link:Lien d'étalonnage démarré vers ws://localhost:8081/ws/calib (rôle calib_depth)
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+WARNING:depth_link:Lien profondeur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:calib_link:Lien d'étalonnage rétabli
+INFO:depth_link:Lien profondeur rétabli
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:server_link:Lien serveur rétabli
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:depth_link:Lien profondeur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage toujours indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)])
+INFO:depth_link:Lien profondeur rétabli
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:calib_link:Lien d'étalonnage rétabli
+INFO:server_link:Lien serveur rétabli
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:depth_link:Lien profondeur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:depth_link:Lien profondeur rétabli
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:server_link:Lien serveur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:blaze_camera:Reconfiguration des composants hors acquisition
+INFO:blaze_camera:Mode etalonnage : ACTIF (Intensity)
+INFO:blaze_camera:Reconfiguration des composants hors acquisition
+INFO:blaze_camera:Intrinsèques blaze : 640x480 fx=509.566 cx=332.885 cy=239.606 scale=0.152590 mm/unité plage=0..9990 mm @ 20.0 fps
+INFO:blaze_camera:Mode etalonnage : inactif (Range)
+INFO:calib_link:Lien d'étalonnage arrêté (rôle calib_depth)
+INFO:depth_link:Lien profondeur arrêté (4579 frames, 2813.6 Mo)
+INFO:depth_publisher:Arrêt demandé
+INFO:server_link:Lien serveur arrêté
+INFO:server_link:Lien serveur démarré vers ws://localhost:8081/ws/gimbal (rôles : recording_depth)
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:depth_publisher:Ouverture de la caméra blaze
+INFO:blaze_camera:Intrinsèques blaze : 640x480 fx=509.566 cx=332.885 cy=239.606 scale=0.152590 mm/unité plage=0..9990 mm @ 20.0 fps
+INFO:depth_link:Lien profondeur démarré vers ws://localhost:8081/ws/depth (densité medium)
+INFO:calib_link:Lien d'étalonnage démarré vers ws://localhost:8081/ws/calib (rôle calib_depth)
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Densité : medium -> full (640, 480)
+WARNING:depth_link:Lien profondeur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:server_link:Lien serveur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+INFO:depth_link:Lien profondeur rétabli
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:depth_link:Lien profondeur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:depth_link:Lien profondeur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:server_link:Lien serveur rétabli
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:depth_link:Lien profondeur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:calib_link:Lien d'étalonnage rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:depth_link:Lien profondeur rétabli
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:depth_link:Lien profondeur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:calib_link:Lien d'étalonnage rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:depth_link:Lien profondeur rétabli
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:depth_link:Lien profondeur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:server_link:Lien serveur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+INFO:depth_link:Lien profondeur rétabli
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:depth_link:Lien profondeur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:calib_link:Lien d'étalonnage rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:depth_link:Lien profondeur rétabli
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:depth_link:Lien profondeur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:calib_link:Lien d'étalonnage rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:depth_link:Lien profondeur rétabli
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:depth_link:Lien profondeur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:depth_link:Lien profondeur rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:depth_link:Lien profondeur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:calib_link:Lien d'étalonnage rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:depth_link:Lien profondeur rétabli
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:depth_link:Lien profondeur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:calib_link:Lien d'étalonnage rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:depth_link:Lien profondeur rétabli
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+WARNING:depth_link:Lien profondeur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:depth_link:Lien profondeur rétabli
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:server_link:Lien serveur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:depth_link:Abonnés profondeur : 2 — émission reprise
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:depth_link:Lien profondeur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:server_link:Lien serveur rétabli
+INFO:depth_link:Lien profondeur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:depth_link:Lien profondeur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:server_link:Lien serveur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+INFO:depth_link:Lien profondeur rétabli
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:depth_link:Lien profondeur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:calib_link:Lien d'étalonnage rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:depth_link:Lien profondeur rétabli
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:depth_link:Lien profondeur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:calib_link:Lien d'étalonnage rétabli
+INFO:depth_link:Lien profondeur rétabli
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:server_link:Lien serveur rétabli
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:depth_link:Lien profondeur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage toujours indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)])
+WARNING:server_link:Lien serveur toujours indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)])
+WARNING:depth_link:Lien profondeur toujours indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)])
+WARNING:depth_link:Lien profondeur toujours indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)])
+WARNING:calib_link:Lien d'étalonnage toujours indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)])
+WARNING:server_link:Lien serveur toujours indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)])
+INFO:calib_link:Lien d'étalonnage rétabli
+INFO:depth_link:Lien profondeur rétabli
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:server_link:Lien serveur rétabli
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:depth_link:Abonnés profondeur : 2 — émission reprise
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:depth_link:Lien profondeur connecté à ws://localhost:8081/ws/depth
+INFO:depth_link:Densité : full -> medium (160, 120)
+INFO:depth_link:Densité : medium -> full (640, 480)
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise
+INFO:depth_link:Abonnés profondeur : 0 — émission arrêtée
+INFO:depth_link:Abonnés profondeur : 1 — émission reprise

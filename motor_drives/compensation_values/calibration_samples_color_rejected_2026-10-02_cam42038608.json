@@ -1,0 +1,22 @@
+[
+  {
+    "u": 44.5,
+    "v": 283.5,
+    "depth_mm": 1419.08900141716,
+    "fx": 509.5664978027344,
+    "cx": 332.885009765625,
+    "cy": 239.60574340820312,
+    "pan_count": 10188510,
+    "tilt_count": 17133490,
+    "frame": "color",
+    "color_u": 291.33519875138666,
+    "color_v": 669.8430129763938,
+    "color_depth_mm": 1439.867748612111,
+    "color_fx": 1198.519324301047,
+    "color_fy": 1198.519324301047,
+    "color_cx": 956.7699741674077,
+    "color_cy": 580.8105304818476,
+    "distortion": true,
+    "calibration_source": "/home/afontau/Documents/rayops/rayopsweb/calibration/calibration_41992878_42038608.xml"
+  }
+]

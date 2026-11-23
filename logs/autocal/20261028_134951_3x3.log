@@ -1,0 +1,5 @@
+0 échantillon(s) déjà dans /home/rayops/Documents/rayops/rayopsweb/logs/autocal/20261028_134951_3x3.json
+grille image 3x3 sur u 260..1473 v 190..1009 (caméra x ToF x course) : 9 position(s)
+@@AUTOCAL {"event": "start", "total": 9}
+[ 1/9] az  +27.0 el  +10.0 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 1, "total": 9, "ok": false, "reason": "not_settled"}

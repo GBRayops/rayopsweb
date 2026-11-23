@@ -1,0 +1,15 @@
+0 échantillon(s) déjà dans /home/rayops/Documents/rayops/rayopsweb/logs/autocal/20261028_134532_3x3.json
+grille image 3x3 sur u 260..1474 v 190..1009 (caméra x ToF x course) : 7 position(s)
+@@AUTOCAL {"event": "start", "total": 7}
+[ 1/7] az  +27.1 el  +10.1 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 1, "total": 7, "ok": false, "reason": "not_settled"}
+[ 2/7] az   -2.3 el   +9.9 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 2, "total": 7, "ok": false, "reason": "not_settled"}
+[ 3/7] az  -29.3 el   +9.5 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 3, "total": 7, "ok": false, "reason": "not_settled"}
+[ 4/7] az  -28.9 el   -8.2 : encodeurs pas stables après 25 s -- ignoré
+@@AUTOCAL {"event": "point", "n": 4, "total": 7, "ok": false, "reason": "not_settled"}
+[ 5/7] az   -9.0 el  -16.9 : point laser introuvable (contraste 4.3) -- hors champ ?
+@@AUTOCAL {"event": "point", "n": 5, "total": 7, "ok": false, "reason": "no_dot"}
+[ 6/7] az  +26.4 el   -8.6 : point (  202.5,  646.3) Z  1239 mm (±37) | caméra az +28.82 el -10.77 -> écart modèle -2.37 / +2.19 deg
+@@AUTOCAL {"event": "point", "n": 6, "total": 7, "ok": true, "u": 202.5, "v": 646.3, "depthMm": 1239, "azErrDeg": -2.366, "elErrDeg": 2.187}

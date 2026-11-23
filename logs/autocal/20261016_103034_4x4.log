@@ -1,0 +1,36 @@
+Plusieurs étalonnages candidats dans /home/afontau/Documents/rayops/rayopsweb/calibration — le plus récent est retenu (calibration_41992878_42038608.xml). Candidats : calibration_41992878_22474043.xml, calibration_41992878_42038608.xml
+0 échantillon(s) déjà dans /home/afontau/Documents/rayops/rayopsweb/logs/autocal/20261016_103034_4x4.json
+grille image 4x4 sur u 284..1480 v 190..1004 (caméra x ToF x course) : 15 position(s)
+@@AUTOCAL {"event": "start", "total": 15}
+[ 1/15] az  +29.4 el  +11.8 : pas de profondeur ToF au point (74, 189) -- ignoré
+@@AUTOCAL {"event": "point", "n": 1, "total": 15, "ok": false, "reason": "no_depth"}
+[ 2/15] az   +9.1 el  +11.7 : point (  727.9,  427.2) Z  1663 mm (±7) | caméra az  +6.44 el  -0.20 -> écart modèle +2.64 / +11.89 deg
+@@AUTOCAL {"event": "point", "n": 2, "total": 15, "ok": true, "u": 727.9, "v": 427.2, "depthMm": 1663, "azErrDeg": 2.641, "elErrDeg": 11.888}
+[ 3/15] az  -10.8 el  +11.3 : point ( 1317.1,  343.1) Z  1589 mm (±2) | caméra az -21.75 el  +3.51 -> écart modèle +10.97 / +7.75 deg
+@@AUTOCAL {"event": "point", "n": 3, "total": 15, "ok": true, "u": 1317.1, "v": 343.1, "depthMm": 1589, "azErrDeg": 10.972, "elErrDeg": 7.753}
+[ 4/15] az  -29.2 el  +10.7 : point ( 1476.3,  349.3) Z  1580 mm (±3) | caméra az -28.77 el  +3.24 -> écart modèle -0.44 / +7.46 deg
+@@AUTOCAL {"event": "point", "n": 4, "total": 15, "ok": true, "u": 1476.3, "v": 349.3, "depthMm": 1580, "azErrDeg": -0.438, "elErrDeg": 7.456}
+[ 5/15] az  -28.8 el   -1.8 : point ( 1476.2,  349.4) Z  1580 mm (±3) | caméra az -28.77 el  +3.24 -> écart modèle -0.05 / -5.08 deg
+@@AUTOCAL {"event": "point", "n": 5, "total": 15, "ok": true, "u": 1476.2, "v": 349.4, "depthMm": 1580, "azErrDeg": -0.052, "elErrDeg": -5.081}
+[ 6/15] az  -10.8 el   -2.0 : point ( 1344.5,  371.5) Z  1585 mm (±4) | caméra az -22.95 el  +2.18 -> écart modèle +12.20 / -4.21 deg
+@@AUTOCAL {"event": "point", "n": 6, "total": 15, "ok": true, "u": 1344.5, "v": 371.5, "depthMm": 1585, "azErrDeg": 12.203, "elErrDeg": -4.208}
+[ 7/15] az   +8.7 el   -1.9 : pas de profondeur ToF au point (852, 720) -- ignoré
+@@AUTOCAL {"event": "point", "n": 7, "total": 15, "ok": false, "reason": "no_depth"}
+[ 8/15] az  +28.5 el   -1.2 : point (  531.0,  526.9) Z  1659 mm (±10) | caméra az +16.11 el  -4.85 -> écart modèle +12.35 / +3.63 deg
+@@AUTOCAL {"event": "point", "n": 8, "total": 15, "ok": true, "u": 531.0, "v": 526.9, "depthMm": 1659, "azErrDeg": 12.35, "elErrDeg": 3.628}
+[ 9/15] az  +28.5 el  -13.8 : point (  537.2,  526.8) Z  1655 mm (±10) | caméra az +15.79 el  -4.87 -> écart modèle +12.68 / -8.89 deg
+@@AUTOCAL {"event": "point", "n": 9, "total": 15, "ok": true, "u": 537.2, "v": 526.8, "depthMm": 1655, "azErrDeg": 12.681, "elErrDeg": -8.889}
+[10/15] az   +8.5 el  -14.9 : pas de profondeur ToF au point (674, 729) -- ignoré
+@@AUTOCAL {"event": "point", "n": 10, "total": 15, "ok": false, "reason": "no_depth"}
+[11/15] az  -10.9 el  -14.8 : pas de profondeur ToF au point (1071, 732) -- ignoré
+@@AUTOCAL {"event": "point", "n": 11, "total": 15, "ok": false, "reason": "no_depth"}
+[12/15] az  -29.1 el  -13.9 : point ( 1465.4,  734.2) Z  1499 mm (±4) | caméra az -28.44 el -13.98 -> écart modèle -0.64 / +0.10 deg
+@@AUTOCAL {"event": "point", "n": 12, "total": 15, "ok": true, "u": 1465.4, "v": 734.2, "depthMm": 1499, "azErrDeg": -0.637, "elErrDeg": 0.1}
+[13/15] az  -30.0 el  -25.2 : point ( 1468.0, 1008.8) Z  1413 mm (±6) | caméra az -29.48 el -25.47 -> écart modèle -0.51 / +0.24 deg
+@@AUTOCAL {"event": "point", "n": 13, "total": 15, "ok": true, "u": 1468.0, "v": 1008.8, "depthMm": 1413, "azErrDeg": -0.509, "elErrDeg": 0.244}
+[14/15] az  -11.3 el  -26.8 : point ( 1071.2, 1002.6) Z  1527 mm (±3) | caméra az -10.77 el -26.75 -> écart modèle -0.49 / -0.05 deg
+@@AUTOCAL {"event": "point", "n": 14, "total": 15, "ok": true, "u": 1071.2, "v": 1002.6, "depthMm": 1527, "azErrDeg": -0.494, "elErrDeg": -0.046}
+[15/15] az  +29.4 el  -25.6 : point (  272.4, 1002.9) Z  1590 mm (±9) | caméra az +29.93 el -25.49 -> écart modèle -0.55 / -0.11 deg
+@@AUTOCAL {"event": "point", "n": 15, "total": 15, "ok": true, "u": 272.4, "v": 1002.9, "depthMm": 1590, "azErrDeg": -0.548, "elErrDeg": -0.114}
+terminé : 11 échantillon(s) dans /home/afontau/Documents/rayops/rayopsweb/logs/autocal/20261016_103034_4x4.json
+@@AUTOCAL {"event": "result", "n": 11, "current": {"pan_deg": 0.0, "tilt_deg": -0.895}, "ok": false, "proposed": {"pan_deg": -0.0906, "tilt_deg": -0.8212}, "changeDeg": {"pan": -0.0906, "tilt": 0.0738}, "beforeMm": {"mean": 209.9, "max": 446.6}, "afterMm": {"mean": 209.7, "max": 450.0}, "spreadDeg": 5.873, "reason": "not_uniform"}

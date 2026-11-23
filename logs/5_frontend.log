@@ -1,0 +1,36 @@
+
+> frontend@0.0.0 dev
+> vite
+
+10:23:34 a.m. [vite] (client) Re-optimizing dependencies because vite config has changed
+
+  VITE v8.1.3  ready in 341 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+11:55:18 a.m. [vite] (client) hmr update /src/components/TargetingHud.tsx
+11:55:47 a.m. [vite] (client) hmr update /src/components/TargetingHud.tsx
+11:55:47 a.m. [vite] (client) hmr update /src/components/panels/DebugPanel.tsx
+11:56:06 a.m. [vite] (client) hmr update /src/components/panels/DebugPanel.tsx
+11:56:06 a.m. [vite] (client) hmr update /src/i18n.tsx
+11:56:35 a.m. [vite] (client) hmr update /src/components/TargetingHud.tsx
+12:05:20 p.m. [vite] (client) hmr update /src/components/TargetingHud.tsx
+12:05:20 p.m. [vite] (client) hmr update /src/components/TargetingHud.tsx
+12:05:20 p.m. [vite] (client) hmr update /src/components/panels/DebugPanel.tsx
+12:05:20 p.m. [vite] (client) hmr update /src/i18n.tsx
+12:06:56 p.m. [vite] (client) hmr update /src/components/TargetingHud.tsx
+12:06:56 p.m. [vite] (client) hmr update /src/components/TargetingHud.tsx
+12:08:08 p.m. [vite] (client) hmr update /src/components/TargetingHud.tsx
+12:08:08 p.m. [vite] (client) hmr update /src/components/TargetingHud.tsx
+12:08:08 p.m. [vite] (client) hmr update /src/i18n.tsx
+12:12:58 p.m. [vite] (client) hmr update /src/components/TargetingHud.tsx
+12:13:29 p.m. [vite] (client) hmr update /src/components/TargetingHud.tsx
+12:13:29 p.m. [vite] (client) hmr update /src/components/TargetingHud.tsx
+12:13:29 p.m. [vite] (client) hmr update /src/components/panels/DebugPanel.tsx
+12:13:29 p.m. [vite] (client) hmr update /src/i18n.tsx
+12:14:32 p.m. [vite] (client) hmr update /src/components/panels/DebugPanel.tsx
+12:38:14 p.m. [vite] (client) hmr update /src/components/TargetingHud.tsx
+12:38:14 p.m. [vite] (client) hmr update /src/components/TargetingHud.tsx
+12:38:14 p.m. [vite] (client) hmr update /src/components/panels/DebugPanel.tsx
+12:38:14 p.m. [vite] (client) hmr update /src/components/FloatingPanel.tsx, /src/App.tsx, /src/components/SystemPreferences.tsx, /src/components/PanelSwitchboard.tsx, /src/components/RightDock.tsx
+12:38:14 p.m. [vite] (client) hmr update /src/i18n.tsx

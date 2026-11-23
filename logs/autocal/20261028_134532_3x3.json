@@ -1,0 +1,28 @@
+[
+  {
+    "u": 14.0,
+    "v": 258.0,
+    "depth_mm": 1233.0815290808678,
+    "fx": 509.5664978027344,
+    "cx": 332.885009765625,
+    "cy": 239.60574340820312,
+    "pan_count": 10477615,
+    "tilt_count": 8213401,
+    "frame": "color",
+    "color_u": 202.50073624593733,
+    "color_v": 646.2651734651712,
+    "color_depth_mm": 1238.7716032816709,
+    "color_fx": 1190.6658248024507,
+    "color_fy": 1190.6658248024507,
+    "color_cx": 959.3012577038302,
+    "color_cy": 574.12356820581,
+    "distortion": true,
+    "calibration_source": "/home/rayops/Documents/rayops/rayopsweb/calibration/calibration_41992878_42038608.xml",
+    "source": "auto_grid",
+    "laser_contrast": 6.4,
+    "commanded_azimuth_deg": 26.45,
+    "commanded_elevation_deg": -8.58,
+    "depth_points": 7,
+    "depth_spread_mm": 36.8
+  }
+]

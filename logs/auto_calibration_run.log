@@ -1,0 +1,53 @@
+Plusieurs étalonnages candidats dans /home/afontau/Documents/rayops/rayopsweb/calibration — le plus récent est retenu (calibration_41992878_42038608.xml). Candidats : calibration_41992878_22474043.xml, calibration_41992878_42038608.xml
+45 échantillon(s) déjà dans /home/afontau/Documents/rayops/rayopsweb/motor_drives/calibration_samples_auto.json
+grille image 7x7 sur u 295..1479 v 190..1005 (caméra x ToF x course) : 45 position(s)
+[ 1/45] az  +28.5 el  +11.4 : point (  290.5,  189.1) Z  1610 mm (±8) | caméra az +28.68 el +11.44 -> écart modèle -0.22 / -0.03 deg
+[ 2/45] az  +18.4 el  +11.3 : point (  491.7,  188.4) Z  1585 mm (±4) | caméra az +18.40 el +11.39 -> écart modèle -0.03 / -0.07 deg
+[ 3/45] az   +8.3 el  +11.2 : point (  691.7,  188.8) Z  1562 mm (±3) | caméra az  +8.17 el +11.22 -> écart modèle +0.11 / -0.06 deg
+[ 4/45] az   -1.7 el  +10.9 : point (  887.6,  188.2) Z  1534 mm (±3) | caméra az  -1.74 el +10.99 -> écart modèle +0.03 / -0.09 deg
+[ 5/45] az  -11.4 el  +10.7 : point ( 1081.6,  188.1) Z  1520 mm (±3) | caméra az -11.23 el +10.75 -> écart modèle -0.13 / -0.10 deg
+[ 6/45] az  -20.6 el  +10.3 : point ( 1277.3,  187.4) Z  1499 mm (±2) | caméra az -20.45 el +10.48 -> écart modèle -0.20 / -0.13 deg
+[ 7/45] az  -29.5 el  +10.0 : point ( 1479.9,  185.3) Z  1469 mm (±4) | caméra az -29.58 el +10.24 -> écart modèle +0.05 / -0.21 deg
+[ 8/45] az  -29.2 el   +3.8 : point ( 1479.8,  322.4) Z  1457 mm (±11) | caméra az -29.27 el  +3.93 -> écart modèle +0.04 / -0.15 deg
+[ 9/45] az  -20.5 el   +3.8 : point ( 1279.7,  323.1) Z  1484 mm (±3) | caméra az -20.40 el  +3.97 -> écart modèle -0.08 / -0.13 deg
+[10/45] az  -11.3 el   +4.0 : point ( 1083.5,  323.6) Z  1505 mm (±3) | caméra az -11.29 el  +4.06 -> écart modèle -0.04 / -0.11 deg
+[11/45] az   -1.8 el   +4.1 : point (  889.2,  323.6) Z  1519 mm (±4) | caméra az  -1.93 el  +4.19 -> écart modèle +0.11 / -0.11 deg
+[12/45] az   +8.0 el   +4.3 : point (  693.8,  325.4) Z  1546 mm (±3) | caméra az  +7.80 el  +4.33 -> écart modèle +0.21 / -0.02 deg
+[13/45] az  +17.9 el   +4.5 : point (  492.6,  325.5) Z  1555 mm (±6) | caméra az +17.88 el  +4.52 -> écart modèle +0.02 / -0.02 deg
+[14/45] az  +27.9 el   +4.8 : point (  293.5,  325.3) Z  1592 mm (±4) | caméra az +27.96 el  +4.86 -> écart modèle -0.07 / -0.04 deg
+[15/45] az  +27.6 el   -1.7 : point (  294.5,  457.4) Z  1571 mm (±4) | caméra az +27.58 el  -1.48 -> écart modèle -0.03 / -0.21 deg
+[16/45] az  +17.7 el   -2.1 : point (  492.3,  458.2) Z  1552 mm (±4) | caméra az +17.70 el  -1.94 -> écart modèle -0.01 / -0.18 deg
+[17/45] az   +7.8 el   -2.4 : point (  692.8,  458.6) Z  1530 mm (±2) | caméra az  +7.68 el  -2.27 -> écart modèle +0.16 / -0.15 deg
+[18/45] az   -1.9 el   -2.6 : point (  889.1,  458.6) Z  1504 mm (±7) | caméra az  -2.01 el  -2.47 -> écart modèle +0.10 / -0.16 deg
+[19/45] az  -11.3 el   -2.6 : point ( 1084.6,  460.2) Z  1490 mm (±3) | caméra az -11.36 el  -2.56 -> écart modèle +0.02 / -0.08 deg
+[20/45] az  -20.4 el   -2.5 : point ( 1281.4,  460.7) Z  1470 mm (±3) | caméra az -20.40 el  -2.50 -> écart modèle -0.02 / -0.05 deg
+[21/45] az  -29.1 el   -2.3 : point ( 1479.6,  461.0) Z  1448 mm (±8) | caméra az -29.10 el  -2.31 -> écart modèle +0.02 / -0.03 deg
+[22/45] az  -29.2 el   -8.6 : point ( 1481.3,  593.7) Z  1386 mm (±5) | caméra az -29.31 el  -8.37 -> écart modèle +0.09 / -0.19 deg
+[23/45] az  -20.6 el   -9.0 : point ( 1280.7,  595.5) Z  1412 mm (±10) | caméra az -20.55 el  -8.88 -> écart modèle -0.04 / -0.11 deg
+[24/45] az  -11.5 el   -9.2 : point ( 1084.2,  596.7) Z  1441 mm (±5) | caméra az -11.50 el  -9.17 -> écart modèle -0.01 / -0.05 deg
+[25/45] az   -2.1 el   -9.3 : point (  888.8,  598.3) Z  1468 mm (±5) | caméra az  -2.14 el  -9.30 -> écart modèle +0.08 / +0.03 deg
+[26/45] az   +7.8 el   -9.0 : point (  692.7,  598.3) Z  1515 mm (±3) | caméra az  +7.61 el  -9.03 -> écart modèle +0.16 / +0.03 deg
+[27/45] az  +17.4 el   -8.8 : point (  493.2,  601.7) Z  1492 mm (±6) | caméra az +17.39 el  -9.01 -> écart modèle +0.05 / +0.19 deg
+[28/45] az  +27.2 el   -8.3 : pas de profondeur ToF au point (299, 603) -- ignoré
+[29/45] az  +17.6 el  -15.0 : point (  491.9,  730.4) Z  1515 mm (±6) | caméra az +17.66 el -14.83 -> écart modèle -0.01 / -0.15 deg
+[30/45] az   +7.8 el  -15.4 : point (  691.7,  728.9) Z  1501 mm (±4) | caméra az  +7.67 el -15.16 -> écart modèle +0.10 / -0.22 deg
+[31/45] az   -2.2 el  -15.7 : point (  888.1,  729.1) Z  1433 mm (±5) | caméra az  -2.24 el -15.49 -> écart modèle +0.06 / -0.21 deg
+[32/45] az  -11.7 el  -15.5 : point ( 1083.7,  730.8) Z  1407 mm (±5) | caméra az -11.64 el -15.40 -> écart modèle -0.04 / -0.13 deg
+[33/45] az  -20.8 el  -15.1 : point ( 1279.7,  731.7) Z  1374 mm (±4) | caméra az -20.70 el -15.04 -> écart modèle -0.09 / -0.08 deg
+[34/45] az  -29.4 el  -14.5 : point ( 1480.3,  732.4) Z  1350 mm (±5) | caméra az -29.49 el -14.40 -> écart modèle +0.05 / -0.06 deg
+[35/45] az  -29.8 el  -20.2 : point ( 1483.0,  869.9) Z  1315 mm (±5) | caméra az -29.98 el -20.16 -> écart modèle +0.17 / +0.00 deg
+[36/45] az  -21.1 el  -21.0 : point ( 1277.7,  868.0) Z  1346 mm (±5) | caméra az -20.88 el -20.96 -> écart modèle -0.18 / -0.05 deg
+[37/45] az  -11.9 el  -21.6 : point ( 1083.6,  868.0) Z  1372 mm (±4) | caméra az -11.84 el -21.55 -> écart modèle -0.04 / -0.06 deg
+[38/45] az   -2.3 el  -21.9 : point (  888.1,  867.5) Z  1397 mm (±5) | caméra az  -2.34 el -21.81 -> écart modèle +0.05 / -0.09 deg
+[39/45] az   +7.8 el  -21.6 : point (  692.6,  868.4) Z  1476 mm (±3) | caméra az  +7.69 el -21.53 -> écart modèle +0.15 / -0.04 deg
+[40/45] az  +17.9 el  -21.1 : point (  491.8,  868.6) Z  1496 mm (±3) | caméra az +17.89 el -21.06 -> écart modèle -0.02 / -0.04 deg
+[41/45] az  +18.3 el  -27.0 : point (  490.5, 1002.1) Z  1475 mm (±3) | caméra az +18.34 el -26.87 -> écart modèle -0.08 / -0.15 deg
+[42/45] az   -2.4 el  -27.9 : point (  886.5, 1000.4) Z  1362 mm (±5) | caméra az  -2.35 el -27.63 -> écart modèle -0.02 / -0.22 deg
+[43/45] az  -12.1 el  -27.4 : point ( 1082.1, 1002.7) Z  1339 mm (±5) | caméra az -12.02 el -27.34 -> écart modèle -0.11 / -0.11 deg
+[44/45] az  -21.5 el  -26.7 : point ( 1276.1, 1005.0) Z  1311 mm (±5) | caméra az -21.21 el -26.71 -> écart modèle -0.26 / +0.01 deg
+[45/45] az  -30.4 el  -25.7 : point ( 1482.2, 1009.1) Z  1276 mm (±5) | caméra az -30.51 el -25.81 -> écart modèle +0.16 / +0.13 deg
+terminé : 89 échantillon(s) dans /home/afontau/Documents/rayops/rayopsweb/motor_drives/calibration_samples_auto.json
+carte : /home/afontau/Documents/rayops/rayopsweb/logs/calibration_map.png (89 points, écart moyen 0.12 deg)
+graphe : /home/afontau/Documents/rayops/rayopsweb/logs/calibration_graph.png (89 points, écart moyen 0.12 deg)
+courbes : /home/afontau/Documents/rayops/rayopsweb/logs/calibration_curves.png
+vrai vs modèle : /home/afontau/Documents/rayops/rayopsweb/logs/calibration_fit_points.png (en service 3.2 mm, leave-one-out 3.1 mm en moyenne, max 11.9 mm)

@@ -1,0 +1,1898 @@
+[
+ {
+  "section": "Datasheet",
+  "index": 8192,
+  "sub": 1,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "Motor Type -"
+ },
+ {
+  "section": "Datasheet",
+  "index": 8192,
+  "sub": 2,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Maximum A Th"
+ },
+ {
+  "section": "Datasheet",
+  "index": 8192,
+  "sub": 3,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "Poles Number - The Pole"
+ },
+ {
+  "section": "Datasheet",
+  "index": 8192,
+  "sub": 4,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Phase Ohm The phase"
+ },
+ {
+  "section": "Datasheet",
+  "index": 8192,
+  "sub": 5,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Phase H The p"
+ },
+ {
+  "section": "Datasheet",
+  "index": 8192,
+  "sub": 6,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Back-Emf V/ The Bac"
+ },
+ {
+  "section": "Datasheet",
+  "index": 8192,
+  "sub": 8,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Moment of kg*m The Th"
+ },
+ {
+  "section": "Datasheet",
+  "index": 8192,
+  "sub": 7,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Viscous Nm/ \"Viscous"
+ },
+ {
+  "section": "Datasheet",
+  "index": 8192,
+  "sub": 10,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "Motor Encoder -"
+ },
+ {
+  "section": "Datasheet",
+  "index": 8192,
+  "sub": 11,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "Servo Encoder -"
+ },
+ {
+  "section": "Datasheet",
+  "index": 8192,
+  "sub": 12,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Rotary - The \"Gearbo"
+ },
+ {
+  "section": "Datasheet",
+  "index": 8192,
+  "sub": 13,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Linear Ball mm/ The \""
+ },
+ {
+  "section": "Control Laws",
+  "index": 8194,
+  "sub": 2,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Speed Filter: T sec Th"
+ },
+ {
+  "section": "Control Laws",
+  "index": 8194,
+  "sub": 18,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Field Oriented V/A The te"
+ },
+ {
+  "section": "Control Laws",
+  "index": 8194,
+  "sub": 19,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Field Oriented sec The F"
+ },
+ {
+  "section": "Control Laws",
+  "index": 8194,
+  "sub": 20,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Field Oriented -90 to This"
+ },
+ {
+  "section": "Control Laws",
+  "index": 8194,
+  "sub": 34,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Electronic Speed A/Hz Electron"
+ },
+ {
+  "section": "Control Laws",
+  "index": 8194,
+  "sub": 35,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Electronic Speed sec The"
+ },
+ {
+  "section": "Control Laws",
+  "index": 8194,
+  "sub": 50,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Servo: Kp Hz/rad Th"
+ },
+ {
+  "section": "Control Laws",
+  "index": 8194,
+  "sub": 51,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Servo: T (Integral sec Th"
+ },
+ {
+  "section": "Control Laws",
+  "index": 8194,
+  "sub": 56,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Servo: Td sec Th"
+ },
+ {
+  "section": "Control Laws",
+  "index": 8194,
+  "sub": 52,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Servo: Speed Hz Th"
+ },
+ {
+  "section": "Control Laws",
+  "index": 8194,
+  "sub": 54,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "Servo: Dead Zone counts The \""
+ },
+ {
+  "section": "Control Laws",
+  "index": 8194,
+  "sub": 114,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Micro-Speeding: Hz Th"
+ },
+ {
+  "section": "Control Laws",
+  "index": 8194,
+  "sub": 84,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Sensorless: Kp V/A Thi"
+ },
+ {
+  "section": "Control Laws",
+  "index": 8194,
+  "sub": 82,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Sensorless: Hz \"K"
+ },
+ {
+  "section": "Control Laws",
+  "index": 8194,
+  "sub": 83,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Sensorless: sec The p"
+ },
+ {
+  "section": "Control Laws",
+  "index": 8194,
+  "sub": 98,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Sensorless: EMF V The"
+ },
+ {
+  "section": "Control Laws",
+  "index": 8194,
+  "sub": 99,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Sensorless: EMF V The"
+ },
+ {
+  "section": "Features",
+  "index": 8196,
+  "sub": 115,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "Feature: Speed 0 or 1 Ke"
+ },
+ {
+  "section": "Features",
+  "index": 8196,
+  "sub": 114,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "Feature: Use Servo 0 or 1 Wh"
+ },
+ {
+  "section": "Features",
+  "index": 8196,
+  "sub": 116,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "Feature: Servo 0 or 1 Th"
+ },
+ {
+  "section": "Features",
+  "index": 8196,
+  "sub": 68,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "Feature: Gimbal 0 or 1 \"G"
+ },
+ {
+  "section": "Features",
+  "index": 8196,
+  "sub": 66,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "Feature: FOC D-Q 0 or 1 \"D-Q"
+ },
+ {
+  "section": "Features",
+  "index": 8196,
+  "sub": 67,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "Feature: FOC 0 or 1"
+ },
+ {
+  "section": "Features",
+  "index": 8196,
+  "sub": 2,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "Feature: Kickstart 0 or 1"
+ },
+ {
+  "section": "Features",
+  "index": 8196,
+  "sub": 3,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "Feature: Kickstart 0 or 1 E"
+ },
+ {
+  "section": "Features",
+  "index": 8196,
+  "sub": 98,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "Feature: Micro- 0 or 1"
+ },
+ {
+  "section": "Notch Filter 0: Output Torque",
+  "index": 8212,
+  "sub": 2,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "Notch Filter 0: 0 or 1 En"
+ },
+ {
+  "section": "Notch Filter 0: Output Torque",
+  "index": 8212,
+  "sub": 3,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Notch Filter 0: Hz This"
+ },
+ {
+  "section": "Notch Filter 0: Output Torque",
+  "index": 8212,
+  "sub": 4,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Notch Filter 0: Hz Since"
+ },
+ {
+  "section": "Notch Filter 1: Speed Filter",
+  "index": 8213,
+  "sub": 2,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "Notch Filter 1: 0 or 1 En"
+ },
+ {
+  "section": "Notch Filter 1: Speed Filter",
+  "index": 8213,
+  "sub": 3,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Notch Filter 1: Hz This"
+ },
+ {
+  "section": "Notch Filter 1: Speed Filter",
+  "index": 8213,
+  "sub": 4,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Notch Filter 1: Hz Since"
+ },
+ {
+  "section": "Acceleration Control",
+  "index": 8264,
+  "sub": 3,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Stop Timeout sec This"
+ },
+ {
+  "section": "Acceleration Control",
+  "index": 8264,
+  "sub": 4,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "Feature: 0 or 1 This"
+ },
+ {
+  "section": "Acceleration Control",
+  "index": 8264,
+  "sub": 5,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Acceleration Hz/s2 Set t"
+ },
+ {
+  "section": "Acceleration Control",
+  "index": 8264,
+  "sub": 6,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Deceleration Hz/s2 Set t"
+ },
+ {
+  "section": "Servo: Work Zone",
+  "index": 8244,
+  "sub": 176,
+  "type": "INT32",
+  "access": "rw",
+  "name": "Work Zone: counts The \"W"
+ },
+ {
+  "section": "Servo: Work Zone",
+  "index": 8244,
+  "sub": 177,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "Feature: 0 or 1 The f"
+ },
+ {
+  "section": "Servo: Work Zone",
+  "index": 8244,
+  "sub": 178,
+  "type": "INT32",
+  "access": "rw",
+  "name": "Work Zone: counts This p"
+ },
+ {
+  "section": "Servo: Work Zone",
+  "index": 8244,
+  "sub": 179,
+  "type": "INT32",
+  "access": "rw",
+  "name": "Work Zone: counts This p"
+ },
+ {
+  "section": "Servo: Work Zone",
+  "index": 8244,
+  "sub": 193,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "Feature: 0 or 1 This"
+ },
+ {
+  "section": "Servo: Work Zone",
+  "index": 8244,
+  "sub": 194,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "Work Zone: counts This p"
+ },
+ {
+  "section": "Fault Management",
+  "index": 8260,
+  "sub": 2,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "Hide Faults bitmask Th"
+ },
+ {
+  "section": "Fault Management",
+  "index": 8260,
+  "sub": 4,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Overcurrent - Th"
+ },
+ {
+  "section": "Electromagnetic Brake",
+  "index": 8229,
+  "sub": 8,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Brake PWM frequency"
+ },
+ {
+  "section": "Electromagnetic Brake",
+  "index": 8229,
+  "sub": 3,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Pulling voltage"
+ },
+ {
+  "section": "Electromagnetic Brake",
+  "index": 8229,
+  "sub": 4,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Holding voltage"
+ },
+ {
+  "section": "Electromagnetic Brake",
+  "index": 8229,
+  "sub": 7,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Pulling time"
+ },
+ {
+  "section": "Electromagnetic Brake",
+  "index": 8229,
+  "sub": 18,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "Feature: Automatic"
+ },
+ {
+  "section": "Electromagnetic Brake",
+  "index": 8229,
+  "sub": 16,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "Feature: Engage"
+ },
+ {
+  "section": "Electromagnetic Brake",
+  "index": 8229,
+  "sub": 17,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "Feature: Engage 0"
+ },
+ {
+  "section": "Virtual Brake",
+  "index": 8228,
+  "sub": 3,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Backlash rad The ser"
+ },
+ {
+  "section": "Virtual Brake",
+  "index": 8228,
+  "sub": 4,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "T rising sec The par"
+ },
+ {
+  "section": "Virtual Brake",
+  "index": 8228,
+  "sub": 5,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "T falling sec The par"
+ },
+ {
+  "section": "Virtual Brake",
+  "index": 8228,
+  "sub": 16,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "Feature: Engage 0 or 1 This fu"
+ },
+ {
+  "section": "Starter-Generator Control",
+  "index": 8265,
+  "sub": 3,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "Power Generation: Damping Fa"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 2,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "counts per counts"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 3,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "encoder bias vs. counts"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 4,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "inverted 0 or 1"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 16,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "request frequency: - T"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 17,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "clock frequency: - T"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 18,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "clock polarity 0 or 1"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 19,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "clock phase 0 or 1"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 20,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "total number of 1-64 The p"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 32,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "POSITION field -"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 33,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "POSITION field - T"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 34,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "POSITION field 0 or 1"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 48,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "MULTI-TURN 0 or 1"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 49,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "MULTI-TURN -"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 50,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "MULTI-TURN -"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 51,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "MULTI-TURN 0 or 1"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 52,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "MULTI-TURN turns"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 42,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "ERROR bit: 0 or 1"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 43,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "ERROR bit: bit -"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 44,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "ERROR bit: bit 0 or 1"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 45,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "WARN bit: enable 0 or 1 The W"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 46,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "WARN bit: bit -"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 47,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "WARN bit: bit 0 or"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 35,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "CRC field: enable 0 or 1 This"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 36,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "CRC field: start bit -"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 37,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "CRC field: length -"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 38,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "CRC field: bit 0 or"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 39,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "CRC input: start -"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 40,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "CRC input: length -"
+ },
+ {
+  "section": "Peripheral: SSI/BISS-C Encoder",
+  "index": 12307,
+  "sub": 41,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "29 CRC input: bit 0 or"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 2,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "counts per counts T"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 3,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "encoder bias vs. counts Thi"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 4,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "inverted 0 or 1"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 16,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "request frequency: - T"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 17,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "clock frequency: - T"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 18,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "clock polarity 0 or 1"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 19,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "clock phase 0 or 1"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 20,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "total number of 1-64 The"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 32,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "POSITION field -"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 33,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "POSITION field -"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 34,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "POSITION field 0 or 1"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 48,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "MULTI-TURN 0 or 1"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 49,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "MULTI-TURN -"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 50,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "MULTI-TURN - T"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 51,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "MULTI-TURN 0 or 1"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 52,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "MULTI-TURN turns"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 42,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "ERROR bit: 0 or 1"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 43,
+  "type": "UINT16",
+  "access": "rw",
+  "name": ""
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 44,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "ERROR bit: bit 0 or 1 This"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 45,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "WARN bit: enable 0 or 1 The W"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 46,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "WARN bit: bit - T"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 47,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "WARN bit: bit 0 or 1"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 35,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "CRC field: enable 0 or 1 This"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 36,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "CRC field: start - T"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 37,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "CRC field: length - T"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 38,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "CRC field: bit 0 or 1"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 39,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "CRC input: start - T"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 40,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "CRC input: length - T"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12308,
+  "sub": 41,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "CRC input: bit 0 or 1"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12310,
+  "sub": 2,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "counts per count"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12310,
+  "sub": 3,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "encoder bias vs. count"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12310,
+  "sub": 160,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "RS485: baudrate bps RS485"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12310,
+  "sub": 165,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "RS485: request array A bi"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12310,
+  "sub": 164,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "RS485: request bytes Size"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12310,
+  "sub": 16,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "RS485: request - The pa"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12310,
+  "sub": 176,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "RS485: field 0 or 1"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12310,
+  "sub": 20,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "RS485: total 1-64 T"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12310,
+  "sub": 32,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "POSITION field -"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12310,
+  "sub": 33,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "POSITION field -"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12310,
+  "sub": 34,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "POSITION field 0 o"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12310,
+  "sub": 48,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "MULTI-TURN 0 or"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12310,
+  "sub": 49,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "MULTI-TURN -"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12310,
+  "sub": 50,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "MULTI-TURN -"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12310,
+  "sub": 51,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "MULTI-TURN 0 o"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12310,
+  "sub": 52,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "MULTI-TURN turns T"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12310,
+  "sub": 42,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "ERROR bit: enable 0 or 1 This"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12310,
+  "sub": 43,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "ERROR bit: bit -"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12310,
+  "sub": 44,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "ERROR bit: bit 0 o"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12310,
+  "sub": 45,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "WARN bit: enable 0 o"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12310,
+  "sub": 46,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "22 WARN bit: bit -"
+ },
+ {
+  "section": "Peripheral: SPI Encoder",
+  "index": 12310,
+  "sub": 47,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "WARN bit: bit 0 or 1"
+ },
+ {
+  "section": "Peripheral: Quadrature Encoder",
+  "index": 12305,
+  "sub": 2,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "counts per counts The"
+ },
+ {
+  "section": "Peripheral: Quadrature Encoder",
+  "index": 12305,
+  "sub": 3,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "2 encoder bias vs. counts This p"
+ },
+ {
+  "section": "Peripheral: Quadrature Encoder",
+  "index": 12305,
+  "sub": 4,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "inverted 0 or 1 The"
+ },
+ {
+  "section": "Peripheral: Quadrature Encoder",
+  "index": 12305,
+  "sub": 17,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "polarity inversion 0 or 1 This"
+ },
+ {
+  "section": "Peripheral: Quadrature Encoder",
+  "index": 12305,
+  "sub": 22,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "incremental 0 or 1"
+ },
+ {
+  "section": "Peripheral: Quadrature Encoder",
+  "index": 12305,
+  "sub": 23,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "Feature: 0 or 1"
+ },
+ {
+  "section": "Peripheral: Quadrature Encoder",
+  "index": 12305,
+  "sub": 19,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "UNIT 0-15 This"
+ },
+ {
+  "section": "Peripheral: Quadrature Encoder",
+  "index": 12305,
+  "sub": 20,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "UNIT 0-7 This"
+ },
+ {
+  "section": "Peripheral: Quadrature Encoder",
+  "index": 12305,
+  "sub": 18,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "UNIT TIME sec This"
+ },
+ {
+  "section": "Peripheral: Quadrature Encoder",
+  "index": 12305,
+  "sub": 21,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "speed selection RPS The t"
+ },
+ {
+  "section": "Peripheral: PWM Encoder",
+  "index": 12306,
+  "sub": 2,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "counts per counts"
+ },
+ {
+  "section": "Peripheral: PWM Encoder",
+  "index": 12306,
+  "sub": 3,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "encoder bias vs. counts"
+ },
+ {
+  "section": "Peripheral: PWM Encoder",
+  "index": 12306,
+  "sub": 4,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "inverted 0 or 1"
+ },
+ {
+  "section": "Peripheral: PWM Encoder",
+  "index": 12306,
+  "sub": 15,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "PWM capture 0 or 1"
+ },
+ {
+  "section": "Peripheral: PWM Encoder",
+  "index": 12306,
+  "sub": 19,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "polarity inversion 0 or 1"
+ },
+ {
+  "section": "Peripheral: PWM Encoder",
+  "index": 12306,
+  "sub": 16,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "pulse period sec or"
+ },
+ {
+  "section": "Peripheral: PWM Encoder",
+  "index": 12306,
+  "sub": 17,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "max pulse width sec or"
+ },
+ {
+  "section": "Peripheral: PWM Encoder",
+  "index": 12306,
+  "sub": 18,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "min pulse width sec or"
+ },
+ {
+  "section": "Peripheral: PWM Encoder",
+  "index": 12306,
+  "sub": 20,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "pulse timeout sec"
+ },
+ {
+  "section": "Peripheral: Dual Encoder",
+  "index": 12311,
+  "sub": 2,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "counts per count"
+ },
+ {
+  "section": "Peripheral: Dual Encoder",
+  "index": 12311,
+  "sub": 3,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "encoder bias vs. counts"
+ },
+ {
+  "section": "Peripheral: Dual Encoder",
+  "index": 12311,
+  "sub": 4,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "inverted installation 0 or 1 T"
+ },
+ {
+  "section": "Peripheral: Dual Encoder",
+  "index": 12311,
+  "sub": 20,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "total number of bits 1-64 The"
+ },
+ {
+  "section": "Peripheral: Dual Encoder",
+  "index": 12311,
+  "sub": 32,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "POSITION field -"
+ },
+ {
+  "section": "Peripheral: Dual Encoder",
+  "index": 12311,
+  "sub": 33,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "POSITION field -"
+ },
+ {
+  "section": "Peripheral: Dual Encoder",
+  "index": 12311,
+  "sub": 34,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "POSITION field 0 or 1"
+ },
+ {
+  "section": "Peripheral: Dual Encoder",
+  "index": 12311,
+  "sub": 48,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "MULTI-TURN 0 or"
+ },
+ {
+  "section": "Peripheral: Dual Encoder",
+  "index": 12311,
+  "sub": 49,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "MULTI-TURN -"
+ },
+ {
+  "section": "Peripheral: Dual Encoder",
+  "index": 12311,
+  "sub": 50,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "MULTI-TURN -"
+ },
+ {
+  "section": "Peripheral: Dual Encoder",
+  "index": 12311,
+  "sub": 51,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "MULTI-TURN 0 o"
+ },
+ {
+  "section": "Peripheral: Dual Encoder",
+  "index": 12311,
+  "sub": 52,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "MULTI-TURN turns T"
+ },
+ {
+  "section": "Peripheral: Dual Encoder",
+  "index": 12311,
+  "sub": 42,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "ERROR bit: enable 0 or 1 This"
+ },
+ {
+  "section": "Peripheral: Dual Encoder",
+  "index": 12311,
+  "sub": 43,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "ERROR bit: bit -"
+ },
+ {
+  "section": "Peripheral: Dual Encoder",
+  "index": 12311,
+  "sub": 44,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "ERROR bit: bit 0 o"
+ },
+ {
+  "section": "Peripheral: Dual Encoder",
+  "index": 12311,
+  "sub": 45,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "WARN bit: enable 0 o"
+ },
+ {
+  "section": "Peripheral: Dual Encoder",
+  "index": 12311,
+  "sub": 46,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "WARN bit: bit -"
+ },
+ {
+  "section": "Peripheral: Dual Encoder",
+  "index": 12311,
+  "sub": 47,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "WARN bit: bit 0 o"
+ },
+ {
+  "section": "Peripheral: Dual Encoder",
+  "index": 12292,
+  "sub": 6,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "physical sensor for 0/1"
+ },
+ {
+  "section": "Peripheral: Dual Encoder",
+  "index": 12292,
+  "sub": 7,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "physical sensor for 0/1"
+ },
+ {
+  "section": "Peripheral: Dual Encoder",
+  "index": 12292,
+  "sub": 8,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "physical sensor for 0/1"
+ },
+ {
+  "section": "Peripheral: Dual Encoder",
+  "index": 12292,
+  "sub": 5,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "Hall signals inverted 0 o"
+ },
+ {
+  "section": "Peripheral: RC PWM or Electronic Gearing",
+  "index": 12309,
+  "sub": 1,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "enable 0"
+ },
+ {
+  "section": "Peripheral: RC PWM or Electronic Gearing",
+  "index": 12309,
+  "sub": 5,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "Function 0"
+ },
+ {
+  "section": "Peripheral: RC PWM or Electronic Gearing",
+  "index": 12309,
+  "sub": 15,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "PWM capture 0"
+ },
+ {
+  "section": "Peripheral: RC PWM or Electronic Gearing",
+  "index": 12309,
+  "sub": 19,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "polarity inversion 0 or"
+ },
+ {
+  "section": "Peripheral: RC PWM or Electronic Gearing",
+  "index": 12309,
+  "sub": 16,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "RC PWM: pulse sec o"
+ },
+ {
+  "section": "Peripheral: RC PWM or Electronic Gearing",
+  "index": 12309,
+  "sub": 17,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "RC PWM: max pulse sec o"
+ },
+ {
+  "section": "Peripheral: RC PWM or Electronic Gearing",
+  "index": 12309,
+  "sub": 18,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "RC PWM: min pulse sec o"
+ },
+ {
+  "section": "Peripheral: RC PWM or Electronic Gearing",
+  "index": 12309,
+  "sub": 20,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "RC PWM: pulse sec"
+ },
+ {
+  "section": "Peripheral: RC PWM or Electronic Gearing",
+  "index": 12309,
+  "sub": 4,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "RC PWM: inverted 0 or"
+ },
+ {
+  "section": "Peripheral: RC PWM or Electronic Gearing",
+  "index": 12309,
+  "sub": 14,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "RC ESC: 0 or"
+ },
+ {
+  "section": "Peripheral: RC PWM or Electronic Gearing",
+  "index": 12309,
+  "sub": 32,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "Electronic Gearing: -"
+ },
+ {
+  "section": "Peripheral: RC PWM or Electronic Gearing",
+  "index": 12309,
+  "sub": 33,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "Electronic Gearing: -"
+ },
+ {
+  "section": "Peripheral: GPIO",
+  "index": 12320,
+  "sub": 16,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "Emergency Stop GPIO This p"
+ },
+ {
+  "section": "Peripheral: GPIO",
+  "index": 12320,
+  "sub": 17,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "Limit Switch: GPIO This p"
+ },
+ {
+  "section": "Peripheral: GPIO",
+  "index": 12320,
+  "sub": 18,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "Limit Switch: GPIO This p"
+ },
+ {
+  "section": "Peripheral: GPIO",
+  "index": 12320,
+  "sub": 25,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "Switches: type 0 or 1"
+ },
+ {
+  "section": "Peripheral: GPIO",
+  "index": 12320,
+  "sub": 32,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "Generic Output GPIO This p"
+ },
+ {
+  "section": "Peripheral: GPIO",
+  "index": 12320,
+  "sub": 48,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "Generic Input GPIO This p"
+ },
+ {
+  "section": "Peripheral: Thermistor",
+  "index": 12321,
+  "sub": 16,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "Thermistor: enable 0 or 1 This"
+ },
+ {
+  "section": "Peripheral: Thermistor",
+  "index": 12290,
+  "sub": 3,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "ADC: 0 or 1"
+ },
+ {
+  "section": "Peripheral: Thermistor",
+  "index": 12290,
+  "sub": 10,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "ADC: Shunt Ohm This is"
+ },
+ {
+  "section": "Peripheral: Thermistor",
+  "index": 12290,
+  "sub": 11,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "ADC: Shunt Ohm This is"
+ },
+ {
+  "section": "Peripheral: Thermistor",
+  "index": 12290,
+  "sub": 16,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "ADC: Shunt Ohm/ This is a"
+ },
+ {
+  "section": "Peripheral: Thermistor",
+  "index": 12290,
+  "sub": 48,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "PWM: Period PWM This param"
+ },
+ {
+  "section": "Peripheral: Thermistor",
+  "index": 12290,
+  "sub": 50,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "PWM: ADC - This pa"
+ },
+ {
+  "section": "Peripheral: Thermistor",
+  "index": 12290,
+  "sub": 49,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "PWM: Dead PWM This param"
+ },
+ {
+  "section": "Peripheral: Thermistor",
+  "index": 12290,
+  "sub": 51,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "PWM: Minimal PWM This paramete"
+ },
+ {
+  "section": "Peripheral: Thermistor",
+  "index": 12290,
+  "sub": 32,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "DC link F This is"
+ },
+ {
+  "section": "Telemetry Mapping: TPDO Message 0",
+  "index": 6656,
+  "sub": 2,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "Parameter bits 0:"
+ },
+ {
+  "section": "Telemetry Mapping: TPDO Message 0",
+  "index": 6656,
+  "sub": 3,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "Parameter bits 0:"
+ },
+ {
+  "section": "Telemetry Mapping: TPDO Message 0",
+  "index": 6656,
+  "sub": 4,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "Parameter bits 0:"
+ },
+ {
+  "section": "Telemetry Mapping: TPDO Message 1",
+  "index": 6657,
+  "sub": 1,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "Parameter bits 0:"
+ },
+ {
+  "section": "Telemetry Mapping: TPDO Message 1",
+  "index": 6657,
+  "sub": 2,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "Parameter bits 0:"
+ },
+ {
+  "section": "Telemetry Mapping: TPDO Message 1",
+  "index": 6657,
+  "sub": 3,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "Parameter bits 0:"
+ },
+ {
+  "section": "Telemetry Mapping: TPDO Message 1",
+  "index": 6657,
+  "sub": 4,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "Parameter bits 0:"
+ },
+ {
+  "section": "Telemetry Mapping: TPDO Message 2",
+  "index": 6658,
+  "sub": 1,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "Parameter bits 0:"
+ },
+ {
+  "section": "Telemetry Mapping: TPDO Message 2",
+  "index": 6658,
+  "sub": 2,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "Parameter bits 0:"
+ },
+ {
+  "section": "Telemetry Mapping: TPDO Message 2",
+  "index": 6658,
+  "sub": 3,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "Parameter bits 0:"
+ },
+ {
+  "section": "Telemetry Mapping: TPDO Message 2",
+  "index": 6658,
+  "sub": 4,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "Parameter bits 0"
+ },
+ {
+  "section": "Networks",
+  "index": 12288,
+  "sub": 2,
+  "type": "UINT16",
+  "access": "rw",
+  "name": "CAN: bitrate kbps"
+ },
+ {
+  "section": "Networks",
+  "index": 12288,
+  "sub": 3,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "CANopen: Node 1-127 The param"
+ },
+ {
+  "section": "Networks",
+  "index": 12288,
+  "sub": 4,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "CANopen: sec If"
+ },
+ {
+  "section": "Networks",
+  "index": 12288,
+  "sub": 6,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "CANopen: Hz The"
+ },
+ {
+  "section": "Networks",
+  "index": 12288,
+  "sub": 5,
+  "type": "FLOAT32",
+  "access": "rw",
+  "name": "CANopen: Hz The"
+ },
+ {
+  "section": "Networks",
+  "index": 12288,
+  "sub": 16,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "Feature: 0 or 1 T"
+ },
+ {
+  "section": "Networks",
+  "index": 12288,
+  "sub": 18,
+  "type": "BOOL",
+  "access": "rw",
+  "name": "USB2CAN: 0 or 1 The pa"
+ },
+ {
+  "section": "Networks",
+  "index": 12288,
+  "sub": 32,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "USB: serial - Th"
+ },
+ {
+  "section": "Product Activation",
+  "index": 8447,
+  "sub": 2,
+  "type": "UINT32",
+  "access": "rw",
+  "name": "Activation - The activation ke"
+ }
+]

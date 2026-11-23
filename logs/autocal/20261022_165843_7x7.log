@@ -1,0 +1,12 @@
+Plusieurs étalonnages candidats dans /home/afontau/Documents/rayops/rayopsweb/calibration — le plus récent est retenu (calibration_41992878_42038608.xml). Candidats : calibration_41992878_22474043.xml, calibration_41992878_42038608.xml
+0 échantillon(s) déjà dans /home/afontau/Documents/rayops/rayopsweb/logs/autocal/20261022_165843_7x7.json
+grille image 7x7 sur u 285..1480 v 190..1010 (caméra x ToF x course) : 48 position(s)
+@@AUTOCAL {"event": "start", "total": 48}
+[ 1/48] az  +29.4 el  +11.8 : pas de profondeur ToF au point (204, 140) -- ignoré
+@@AUTOCAL {"event": "point", "n": 1, "total": 48, "ok": false, "reason": "no_depth"}
+[ 2/48] az  +19.2 el  +11.8 : point laser introuvable (contraste 3.7) -- hors champ ?
+@@AUTOCAL {"event": "point", "n": 2, "total": 48, "ok": false, "reason": "no_dot"}
+[ 3/48] az   +9.1 el  +11.8 : point laser introuvable (contraste 5.5) -- hors champ ?
+@@AUTOCAL {"event": "point", "n": 3, "total": 48, "ok": false, "reason": "no_dot"}
+[ 4/48] az   -0.9 el  +11.7 : point laser introuvable (contraste 5.6) -- hors champ ?
+@@AUTOCAL {"event": "point", "n": 4, "total": 48, "ok": false, "reason": "no_dot"}

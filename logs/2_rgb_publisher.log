@@ -1,0 +1,158 @@
+INFO:server_link:Lien serveur démarré vers ws://localhost:8081/ws/gimbal (rôles : recording_color)
+INFO:mediamtx_publisher:Source vidéo : caméra Basler (GigE Vision)
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:basler_camera:GevSCPSPacketSize effectif : 1440
+INFO:server_link:Lien serveur démarré vers ws://localhost:8081/ws/gimbal (rôles : camera)
+INFO:camera_link:Pilotage caméra démarré (10 Hz, rapport toutes les 0.5s)
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:calib_link:Lien d'étalonnage démarré vers ws://localhost:8081/ws/calib (rôle calib_color)
+INFO:camera_link:Réglages caméra appliqués (seq=0) : {'exposure_auto': 'Continuous', 'wb_auto': 'Once'}
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage toujours indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)])
+INFO:server_link:Lien serveur rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:server_link:Lien serveur rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:server_link:Lien serveur rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:server_link:Lien serveur rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:server_link:Lien serveur rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:server_link:Lien serveur rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:server_link:Lien serveur rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:server_link:Lien serveur rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:server_link:Lien serveur rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:server_link:Lien serveur rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:server_link:Lien serveur rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:server_link:Lien serveur rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:server_link:Lien serveur rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:server_link:Lien serveur rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:server_link:Lien serveur rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:server_link:Lien serveur rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:server_link:Lien serveur rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+INFO:server_link:Lien serveur rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+WARNING:calib_link:Lien d'étalonnage indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:server_link:Lien serveur indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)]) — nouvelle tentative chaque 1s
+WARNING:calib_link:Lien d'étalonnage toujours indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)])
+WARNING:server_link:Lien serveur toujours indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)])
+WARNING:server_link:Lien serveur toujours indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)])
+WARNING:calib_link:Lien d'étalonnage toujours indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)])
+WARNING:server_link:Lien serveur toujours indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)])
+WARNING:server_link:Lien serveur toujours indisponible (Cannot connect to host localhost:8081 ssl:default [Connect call failed ('127.0.0.1', 8081)])
+INFO:server_link:Lien serveur rétabli
+INFO:calib_link:Lien d'étalonnage rétabli
+INFO:server_link:Lien serveur rétabli
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal
+INFO:server_link:Lien serveur connecté à ws://localhost:8081/ws/gimbal

@@ -1,0 +1,1035 @@
+2026/10/05 10:23:25 INF MediaMTX v1.19.2, linux, arm64
+2026/10/05 10:23:25 INF configuration loaded from /home/afontau/Documents/rayops/rayopsweb/mediamtx_test/mediamtx.yml
+2026/10/05 10:23:25 INF [RTSP] started with listeners on :8554 (TCP/RTSP), :8000 (UDP/RTP), :8001 (UDP/RTCP)
+2026/10/05 10:23:25 INF [RTMP] started with listener on :1935 (TCP/RTMP)
+2026/10/05 10:23:25 INF [HLS] started with listener on :8888 (TCP/HTTP)
+2026/10/05 10:23:25 INF [WebRTC] started with listeners on :8889 (TCP/HTTP), :8189 (UDP/ICE)
+2026/10/05 10:23:25 INF [SRT] started with listener on :8890 (UDP/SRT)
+2026/10/05 10:23:25 INF [MoQ] started with listeners on :8892 (TCP/HTTP2), :8892 (UDP/HTTP3)
+2026/10/05 10:23:36 INF [RTSP] [conn 127.0.0.1:42052] opened
+2026/10/05 10:23:36 INF [RTSP] [session f4eccb52] created by 127.0.0.1:42052
+2026/10/05 10:23:36 INF [path cam] stream is available and online, 1 track (H264)
+2026/10/05 10:23:36 INF [RTSP] [session f4eccb52] is publishing to path 'cam'
+2026/10/05 10:23:36 INF [path cam] RTP packets are too big (1460 > 1440), remuxing them into smaller ones
+2026/10/05 10:23:57 INF [RTSP] [conn 127.0.0.1:37774] opened
+2026/10/05 10:23:57 INF [RTSP] [session 513905af] created by 127.0.0.1:37774
+2026/10/05 10:23:57 INF [RTSP] [session 513905af] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 10:23:59 INF [RTSP] [session 513905af] destroyed: torn down by 127.0.0.1:37774
+2026/10/05 10:23:59 INF [RTSP] [conn 127.0.0.1:37774] closed: EOF
+2026/10/05 10:23:59 INF [WebRTC] [session 1b4a133c] created by 127.0.0.1:42564
+2026/10/05 10:23:59 INF [WebRTC] [session 1b4a133c] peer connection established, local candidate: host/udp/172.16.51.4/8189, remote candidate: prflx/udp/172.16.50.42/61485
+2026/10/05 10:23:59 INF [WebRTC] [session 1b4a133c] is reading from path 'cam', 1 track (H264)
+2026/10/05 10:26:07 INF [RTSP] [session f4eccb52] destroyed: torn down by 127.0.0.1:42052
+2026/10/05 10:26:07 INF [RTSP] [conn 127.0.0.1:42052] closed: EOF
+2026/10/05 10:26:07 INF [WebRTC] [session 1b4a133c] closed: terminated
+2026/10/05 10:26:54 INF [RTSP] [conn 127.0.0.1:48998] opened
+2026/10/05 10:26:54 INF [RTSP] [session 84814ec6] created by 127.0.0.1:48998
+2026/10/05 10:26:54 INF [path cam] stream is available and online, 1 track (H264)
+2026/10/05 10:26:54 INF [RTSP] [session 84814ec6] is publishing to path 'cam'
+2026/10/05 10:26:54 INF [path cam] RTP packets are too big (1460 > 1440), remuxing them into smaller ones
+2026/10/05 10:27:12 INF [RTSP] [conn 127.0.0.1:56632] opened
+2026/10/05 10:27:12 INF [RTSP] [session 165d9622] created by 127.0.0.1:56632
+2026/10/05 10:27:12 INF [RTSP] [session 165d9622] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 10:27:13 INF [RTSP] [session 165d9622] destroyed: torn down by 127.0.0.1:56632
+2026/10/05 10:27:13 INF [RTSP] [conn 127.0.0.1:56632] closed: EOF
+2026/10/05 10:29:30 INF [RTSP] [conn 127.0.0.1:32974] opened
+2026/10/05 10:29:30 INF [RTSP] [session 45d135a2] created by 127.0.0.1:32974
+2026/10/05 10:29:30 INF [RTSP] [session 45d135a2] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 10:29:33 INF [RTSP] [session 45d135a2] destroyed: torn down by 127.0.0.1:32974
+2026/10/05 10:29:33 INF [RTSP] [conn 127.0.0.1:32974] closed: read tcp 127.0.0.1:8554->127.0.0.1:32974: read: connection reset by peer
+2026/10/05 10:30:27 INF [WebRTC] [session 11543666] created by 127.0.0.1:36796
+2026/10/05 10:30:27 INF [WebRTC] [session 11543666] peer connection established, local candidate: host/udp/172.16.51.4/8189, remote candidate: prflx/udp/172.16.50.42/65348
+2026/10/05 10:30:27 INF [WebRTC] [session 11543666] is reading from path 'cam', 1 track (H264)
+2026/10/05 10:59:39 INF [RTSP] [conn 127.0.0.1:35450] opened
+2026/10/05 10:59:39 INF [RTSP] [session 2d9fd5d3] created by 127.0.0.1:35450
+2026/10/05 10:59:39 INF [RTSP] [session 2d9fd5d3] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 10:59:41 INF [RTSP] [session 2d9fd5d3] destroyed: torn down by 127.0.0.1:35450
+2026/10/05 10:59:41 INF [RTSP] [conn 127.0.0.1:35450] closed: EOF
+2026/10/05 11:34:10 INF [WebRTC] [session 11543666] closed: peer connection closed
+2026/10/05 11:36:15 INF [WebRTC] [session 872aa8f8] created by 127.0.0.1:39526
+2026/10/05 11:36:15 INF [WebRTC] [session 872aa8f8] peer connection established, local candidate: host/udp/127.0.0.1/8189, remote candidate: prflx/udp/172.16.50.42/49664
+2026/10/05 11:36:15 INF [WebRTC] [session 872aa8f8] is reading from path 'cam', 1 track (H264)
+2026/10/05 11:40:14 INF [RTSP] [conn 127.0.0.1:51164] opened
+2026/10/05 11:40:14 INF [RTSP] [session 43d17dfd] created by 127.0.0.1:51164
+2026/10/05 11:40:14 INF [RTSP] [session 43d17dfd] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 11:40:15 INF [RTSP] [session 43d17dfd] destroyed: torn down by 127.0.0.1:51164
+2026/10/05 11:40:15 INF [RTSP] [conn 127.0.0.1:51164] closed: EOF
+2026/10/05 11:44:30 INF [WebRTC] [session 872aa8f8] closed: peer connection closed
+2026/10/05 11:44:30 INF [WebRTC] [session ecfbd8d0] created by 127.0.0.1:42918
+2026/10/05 11:44:30 INF [WebRTC] [session ecfbd8d0] peer connection established, local candidate: host/udp/127.0.0.1/8189, remote candidate: prflx/udp/172.16.50.42/52362
+2026/10/05 11:44:30 INF [WebRTC] [session ecfbd8d0] is reading from path 'cam', 1 track (H264)
+2026/10/05 11:49:31 INF [WebRTC] [session ecfbd8d0] closed: peer connection closed
+2026/10/05 11:49:31 INF [WebRTC] [session 49ce1605] created by 127.0.0.1:57954
+2026/10/05 11:49:31 INF [WebRTC] [session 49ce1605] peer connection established, local candidate: host/udp/127.0.0.1/8189, remote candidate: prflx/udp/172.16.50.42/56771
+2026/10/05 11:49:31 INF [WebRTC] [session 49ce1605] is reading from path 'cam', 1 track (H264)
+2026/10/05 11:53:01 INF [RTSP] [conn 127.0.0.1:39062] opened
+2026/10/05 11:53:01 INF [RTSP] [session 5244069a] created by 127.0.0.1:39062
+2026/10/05 11:53:01 INF [RTSP] [session 5244069a] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 11:53:03 INF [RTSP] [conn 127.0.0.1:39062] closed: EOF
+2026/10/05 11:53:03 INF [RTSP] [session 5244069a] destroyed: torn down by 127.0.0.1:39062
+2026/10/05 11:54:39 INF [RTSP] [conn 127.0.0.1:45990] opened
+2026/10/05 11:54:39 INF [RTSP] [session 03f49f22] created by 127.0.0.1:45990
+2026/10/05 11:54:39 INF [RTSP] [session 03f49f22] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 11:54:41 INF [RTSP] [session 03f49f22] destroyed: torn down by 127.0.0.1:45990
+2026/10/05 11:54:41 INF [RTSP] [conn 127.0.0.1:45990] closed: EOF
+2026/10/05 11:57:34 INF [RTSP] [conn 127.0.0.1:58546] opened
+2026/10/05 11:57:34 INF [RTSP] [session ba6c967a] created by 127.0.0.1:58546
+2026/10/05 11:57:34 INF [RTSP] [session ba6c967a] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 11:57:37 INF [RTSP] [conn 127.0.0.1:58546] closed: terminated
+2026/10/05 11:57:37 INF [RTSP] [session ba6c967a] destroyed: write tcp 127.0.0.1:8554->127.0.0.1:58546: write: connection reset by peer
+2026/10/05 11:58:36 INF [WebRTC] [session 49ce1605] closed: peer connection closed
+2026/10/05 11:58:36 INF [WebRTC] [session ce430aee] created by 127.0.0.1:55700
+2026/10/05 11:58:36 INF [WebRTC] [session ce430aee] peer connection established, local candidate: host/udp/169.254.224.10/8189, remote candidate: prflx/udp/172.16.50.42/62772
+2026/10/05 11:58:36 INF [WebRTC] [session ce430aee] is reading from path 'cam', 1 track (H264)
+2026/10/05 12:03:12 INF [WebRTC] [session ce430aee] closed: peer connection closed
+2026/10/05 12:03:12 INF [WebRTC] [session cde6bad4] created by 127.0.0.1:39612
+2026/10/05 12:03:12 INF [WebRTC] [session cde6bad4] peer connection established, local candidate: host/udp/127.0.0.1/8189, remote candidate: prflx/udp/172.16.50.42/61798
+2026/10/05 12:03:12 INF [WebRTC] [session cde6bad4] is reading from path 'cam', 1 track (H264)
+2026/10/05 12:03:35 INF [RTSP] [conn 127.0.0.1:46450] opened
+2026/10/05 12:03:35 INF [RTSP] [session 43a21c47] created by 127.0.0.1:46450
+2026/10/05 12:03:35 INF [RTSP] [session 43a21c47] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 12:03:37 INF [RTSP] [session 43a21c47] destroyed: torn down by 127.0.0.1:46450
+2026/10/05 12:03:37 INF [RTSP] [conn 127.0.0.1:46450] closed: EOF
+2026/10/05 12:05:12 INF [RTSP] [conn 127.0.0.1:47878] opened
+2026/10/05 12:05:12 INF [RTSP] [session faaf70d6] created by 127.0.0.1:47878
+2026/10/05 12:05:12 INF [RTSP] [session faaf70d6] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 12:05:15 INF [RTSP] [session faaf70d6] destroyed: torn down by 127.0.0.1:47878
+2026/10/05 12:05:15 INF [RTSP] [conn 127.0.0.1:47878] closed: EOF
+2026/10/05 12:05:38 INF [RTSP] [conn 127.0.0.1:41764] opened
+2026/10/05 12:05:38 INF [RTSP] [session c64bb568] created by 127.0.0.1:41764
+2026/10/05 12:05:38 INF [RTSP] [session c64bb568] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 12:05:42 INF [RTSP] [session c64bb568] destroyed: torn down by 127.0.0.1:41764
+2026/10/05 12:05:42 INF [RTSP] [conn 127.0.0.1:41764] closed: read tcp 127.0.0.1:8554->127.0.0.1:41764: read: connection reset by peer
+2026/10/05 12:05:46 INF [RTSP] [conn 127.0.0.1:35424] opened
+2026/10/05 12:05:46 INF [RTSP] [session 9b037453] created by 127.0.0.1:35424
+2026/10/05 12:05:46 INF [RTSP] [session 9b037453] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 12:05:47 INF [RTSP] [session 9b037453] destroyed: torn down by 127.0.0.1:35424
+2026/10/05 12:05:47 INF [RTSP] [conn 127.0.0.1:35424] closed: read tcp 127.0.0.1:8554->127.0.0.1:35424: read: connection reset by peer
+2026/10/05 12:05:53 INF [RTSP] [conn 127.0.0.1:59604] opened
+2026/10/05 12:05:53 INF [RTSP] [session 5d11aebc] created by 127.0.0.1:59604
+2026/10/05 12:05:53 INF [RTSP] [session 5d11aebc] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 12:05:55 INF [RTSP] [conn 127.0.0.1:59604] closed: terminated
+2026/10/05 12:05:55 INF [RTSP] [session 5d11aebc] destroyed: write tcp 127.0.0.1:8554->127.0.0.1:59604: write: connection reset by peer
+2026/10/05 12:16:46 INF [WebRTC] [session cde6bad4] closed: peer connection closed
+2026/10/05 12:16:46 INF [WebRTC] [session 17dbc182] created by 127.0.0.1:42862
+2026/10/05 12:16:46 INF [WebRTC] [session 17dbc182] peer connection established, local candidate: host/udp/172.16.51.4/8189, remote candidate: prflx/udp/172.16.50.42/53922
+2026/10/05 12:16:46 INF [WebRTC] [session 17dbc182] is reading from path 'cam', 1 track (H264)
+2026/10/05 12:17:12 INF [RTSP] [conn 127.0.0.1:34992] opened
+2026/10/05 12:17:12 INF [RTSP] [session 681e6200] created by 127.0.0.1:34992
+2026/10/05 12:17:12 INF [RTSP] [session 681e6200] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 12:17:14 INF [RTSP] [session 681e6200] destroyed: torn down by 127.0.0.1:34992
+2026/10/05 12:17:14 INF [RTSP] [conn 127.0.0.1:34992] closed: read tcp 127.0.0.1:8554->127.0.0.1:34992: read: connection reset by peer
+2026/10/05 12:17:21 INF [RTSP] [conn 127.0.0.1:37268] opened
+2026/10/05 12:17:21 INF [RTSP] [session 363f24cd] created by 127.0.0.1:37268
+2026/10/05 12:17:21 INF [RTSP] [session 363f24cd] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 12:17:24 INF [RTSP] [session 363f24cd] destroyed: torn down by 127.0.0.1:37268
+2026/10/05 12:17:24 INF [RTSP] [conn 127.0.0.1:37268] closed: EOF
+2026/10/05 12:18:14 INF [RTSP] [conn 127.0.0.1:34910] opened
+2026/10/05 12:18:14 INF [RTSP] [session 9d2d740b] created by 127.0.0.1:34910
+2026/10/05 12:18:14 INF [RTSP] [session 9d2d740b] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 12:18:16 INF [RTSP] [session 9d2d740b] destroyed: torn down by 127.0.0.1:34910
+2026/10/05 12:18:16 INF [RTSP] [conn 127.0.0.1:34910] closed: EOF
+2026/10/05 12:18:20 INF [RTSP] [conn 127.0.0.1:34912] opened
+2026/10/05 12:18:20 INF [RTSP] [session 84ec66f9] created by 127.0.0.1:34912
+2026/10/05 12:18:20 INF [RTSP] [session 84ec66f9] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 12:18:22 INF [RTSP] [session 84ec66f9] destroyed: torn down by 127.0.0.1:34912
+2026/10/05 12:18:22 INF [RTSP] [conn 127.0.0.1:34912] closed: EOF
+2026/10/05 12:18:51 INF [RTSP] [conn 127.0.0.1:33858] opened
+2026/10/05 12:18:51 INF [RTSP] [session 9e239495] created by 127.0.0.1:33858
+2026/10/05 12:18:51 INF [RTSP] [session 9e239495] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 12:18:52 INF [RTSP] [conn 127.0.0.1:33858] closed: terminated
+2026/10/05 12:18:52 INF [RTSP] [session 9e239495] destroyed: write tcp 127.0.0.1:8554->127.0.0.1:33858: write: connection reset by peer
+2026/10/05 12:18:57 INF [RTSP] [conn 127.0.0.1:50372] opened
+2026/10/05 12:18:57 INF [RTSP] [session c6d50850] created by 127.0.0.1:50372
+2026/10/05 12:18:57 INF [RTSP] [session c6d50850] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 12:19:00 INF [RTSP] [session c6d50850] destroyed: torn down by 127.0.0.1:50372
+2026/10/05 12:19:00 INF [RTSP] [conn 127.0.0.1:50372] closed: EOF
+2026/10/05 12:19:19 INF [RTSP] [conn 127.0.0.1:44698] opened
+2026/10/05 12:19:19 INF [RTSP] [session ee8014b9] created by 127.0.0.1:44698
+2026/10/05 12:19:19 INF [RTSP] [session ee8014b9] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 12:19:22 INF [RTSP] [session ee8014b9] destroyed: torn down by 127.0.0.1:44698
+2026/10/05 12:19:22 INF [RTSP] [conn 127.0.0.1:44698] closed: EOF
+2026/10/05 12:19:27 INF [RTSP] [conn 127.0.0.1:55782] opened
+2026/10/05 12:19:27 INF [RTSP] [session ee3c8f55] created by 127.0.0.1:55782
+2026/10/05 12:19:27 INF [RTSP] [session ee3c8f55] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 12:19:28 INF [RTSP] [session ee3c8f55] destroyed: torn down by 127.0.0.1:55782
+2026/10/05 12:19:28 INF [RTSP] [conn 127.0.0.1:55782] closed: EOF
+2026/10/05 12:24:50 INF [WebRTC] [session 17dbc182] closed: peer connection closed
+2026/10/05 12:24:50 INF [WebRTC] [session fd4a5703] created by 127.0.0.1:43570
+2026/10/05 12:24:50 INF [WebRTC] [session fd4a5703] peer connection established, local candidate: host/udp/127.0.0.1/8189, remote candidate: prflx/udp/172.16.50.42/63162
+2026/10/05 12:24:50 INF [WebRTC] [session fd4a5703] is reading from path 'cam', 1 track (H264)
+2026/10/05 12:25:20 INF [RTSP] [conn 127.0.0.1:58016] opened
+2026/10/05 12:25:20 INF [RTSP] [session 4e5216a8] created by 127.0.0.1:58016
+2026/10/05 12:25:20 INF [RTSP] [session 4e5216a8] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 12:25:22 INF [RTSP] [session 4e5216a8] destroyed: torn down by 127.0.0.1:58016
+2026/10/05 12:25:22 INF [RTSP] [conn 127.0.0.1:58016] closed: read tcp 127.0.0.1:8554->127.0.0.1:58016: read: connection reset by peer
+2026/10/05 12:25:25 INF [RTSP] [conn 127.0.0.1:57326] opened
+2026/10/05 12:25:25 INF [RTSP] [session b528c368] created by 127.0.0.1:57326
+2026/10/05 12:25:25 INF [RTSP] [session b528c368] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 12:25:28 INF [RTSP] [session b528c368] destroyed: torn down by 127.0.0.1:57326
+2026/10/05 12:25:28 INF [RTSP] [conn 127.0.0.1:57326] closed: EOF
+2026/10/05 12:26:17 INF [RTSP] [conn 127.0.0.1:43780] opened
+2026/10/05 12:26:17 INF [RTSP] [session 0ea3ff75] created by 127.0.0.1:43780
+2026/10/05 12:26:17 INF [RTSP] [session 0ea3ff75] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 12:26:20 INF [RTSP] [session 0ea3ff75] destroyed: torn down by 127.0.0.1:43780
+2026/10/05 12:26:20 INF [RTSP] [conn 127.0.0.1:43780] closed: EOF
+2026/10/05 12:31:19 INF [RTSP] [conn 127.0.0.1:35282] opened
+2026/10/05 12:31:19 INF [RTSP] [session 30d53de5] created by 127.0.0.1:35282
+2026/10/05 12:31:19 INF [RTSP] [session 30d53de5] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 12:31:20 INF [RTSP] [session 30d53de5] destroyed: torn down by 127.0.0.1:35282
+2026/10/05 12:31:20 INF [RTSP] [conn 127.0.0.1:35282] closed: EOF
+2026/10/05 12:31:53 INF [RTSP] [conn 127.0.0.1:59436] opened
+2026/10/05 12:31:53 INF [RTSP] [session 2afd460e] created by 127.0.0.1:59436
+2026/10/05 12:31:53 INF [RTSP] [session 2afd460e] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 12:31:54 INF [RTSP] [session 2afd460e] destroyed: torn down by 127.0.0.1:59436
+2026/10/05 12:31:54 INF [RTSP] [conn 127.0.0.1:59436] closed: EOF
+2026/10/05 12:32:00 INF [RTSP] [conn 127.0.0.1:40346] opened
+2026/10/05 12:32:00 INF [RTSP] [session 62ce968e] created by 127.0.0.1:40346
+2026/10/05 12:32:00 INF [RTSP] [session 62ce968e] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 12:32:02 INF [RTSP] [session 62ce968e] destroyed: torn down by 127.0.0.1:40346
+2026/10/05 12:32:02 INF [RTSP] [conn 127.0.0.1:40346] closed: EOF
+2026/10/05 12:33:07 INF [RTSP] [conn 127.0.0.1:44222] opened
+2026/10/05 12:33:07 INF [RTSP] [session 9da09a49] created by 127.0.0.1:44222
+2026/10/05 12:33:07 INF [RTSP] [session 9da09a49] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 12:33:10 INF [RTSP] [session 9da09a49] destroyed: torn down by 127.0.0.1:44222
+2026/10/05 12:33:10 INF [RTSP] [conn 127.0.0.1:44222] closed: EOF
+2026/10/05 12:34:05 INF [RTSP] [conn 127.0.0.1:52600] opened
+2026/10/05 12:34:05 INF [RTSP] [session b5998cc6] created by 127.0.0.1:52600
+2026/10/05 12:34:05 INF [RTSP] [session b5998cc6] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 12:34:06 INF [RTSP] [session b5998cc6] destroyed: torn down by 127.0.0.1:52600
+2026/10/05 12:34:06 INF [RTSP] [conn 127.0.0.1:52600] closed: EOF
+2026/10/05 12:35:00 INF [RTSP] [conn 127.0.0.1:55106] opened
+2026/10/05 12:35:00 INF [RTSP] [session 01ab1833] created by 127.0.0.1:55106
+2026/10/05 12:35:00 INF [RTSP] [session 01ab1833] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 12:35:02 INF [RTSP] [session 01ab1833] destroyed: torn down by 127.0.0.1:55106
+2026/10/05 12:35:02 INF [RTSP] [conn 127.0.0.1:55106] closed: EOF
+2026/10/05 12:36:14 INF [RTSP] [conn 127.0.0.1:44448] opened
+2026/10/05 12:36:14 INF [RTSP] [session 9b6a2f92] created by 127.0.0.1:44448
+2026/10/05 12:36:14 INF [RTSP] [session 9b6a2f92] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 12:36:16 INF [RTSP] [session 9b6a2f92] destroyed: torn down by 127.0.0.1:44448
+2026/10/05 12:36:16 INF [RTSP] [conn 127.0.0.1:44448] closed: EOF
+2026/10/05 12:40:15 INF [WebRTC] [session fd4a5703] closed: peer connection closed
+2026/10/05 13:59:40 INF [WebRTC] [session 86c74581] created by 127.0.0.1:42434
+2026/10/05 13:59:40 INF [WebRTC] [session 86c74581] peer connection established, local candidate: host/udp/127.0.0.1/8189, remote candidate: prflx/udp/172.16.50.42/54130
+2026/10/05 13:59:40 INF [WebRTC] [session 86c74581] is reading from path 'cam', 1 track (H264)
+2026/10/05 14:06:42 INF [RTSP] [conn 127.0.0.1:58536] opened
+2026/10/05 14:06:42 INF [RTSP] [session b7b939a0] created by 127.0.0.1:58536
+2026/10/05 14:06:42 INF [RTSP] [session b7b939a0] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:06:43 INF [RTSP] [session b7b939a0] destroyed: torn down by 127.0.0.1:58536
+2026/10/05 14:06:43 INF [RTSP] [conn 127.0.0.1:58536] closed: read tcp 127.0.0.1:8554->127.0.0.1:58536: read: connection reset by peer
+2026/10/05 14:07:08 INF [RTSP] [conn 127.0.0.1:52482] opened
+2026/10/05 14:07:08 INF [RTSP] [session 644d53b7] created by 127.0.0.1:52482
+2026/10/05 14:07:08 INF [RTSP] [session 644d53b7] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:07:11 INF [RTSP] [session 644d53b7] destroyed: torn down by 127.0.0.1:52482
+2026/10/05 14:07:11 INF [RTSP] [conn 127.0.0.1:52482] closed: read tcp 127.0.0.1:8554->127.0.0.1:52482: read: connection reset by peer
+2026/10/05 14:10:45 INF [RTSP] [conn 127.0.0.1:43616] opened
+2026/10/05 14:10:45 INF [RTSP] [session 90aeff8d] created by 127.0.0.1:43616
+2026/10/05 14:10:45 INF [RTSP] [session 90aeff8d] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:10:47 INF [RTSP] [session 90aeff8d] destroyed: torn down by 127.0.0.1:43616
+2026/10/05 14:10:47 INF [RTSP] [conn 127.0.0.1:43616] closed: EOF
+2026/10/05 14:10:54 INF [RTSP] [conn 127.0.0.1:40484] opened
+2026/10/05 14:10:54 INF [RTSP] [session 69374e91] created by 127.0.0.1:40484
+2026/10/05 14:10:54 INF [RTSP] [session 69374e91] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:10:55 INF [RTSP] [session 69374e91] destroyed: torn down by 127.0.0.1:40484
+2026/10/05 14:10:55 INF [RTSP] [conn 127.0.0.1:40484] closed: EOF
+2026/10/05 14:11:42 INF [RTSP] [conn 127.0.0.1:44260] opened
+2026/10/05 14:11:42 INF [RTSP] [session 3a146882] created by 127.0.0.1:44260
+2026/10/05 14:11:42 INF [RTSP] [session 3a146882] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:11:45 INF [RTSP] [session 3a146882] destroyed: torn down by 127.0.0.1:44260
+2026/10/05 14:11:45 INF [RTSP] [conn 127.0.0.1:44260] closed: EOF
+2026/10/05 14:11:48 INF [RTSP] [conn 127.0.0.1:35394] opened
+2026/10/05 14:11:48 INF [RTSP] [session b1ce3a4e] created by 127.0.0.1:35394
+2026/10/05 14:11:48 INF [RTSP] [session b1ce3a4e] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:11:51 INF [RTSP] [conn 127.0.0.1:35394] closed: EOF
+2026/10/05 14:11:51 INF [RTSP] [session b1ce3a4e] destroyed: torn down by 127.0.0.1:35394
+2026/10/05 14:19:38 INF [RTSP] [conn 127.0.0.1:57116] opened
+2026/10/05 14:19:38 INF [RTSP] [session 0268b66b] created by 127.0.0.1:57116
+2026/10/05 14:19:38 INF [RTSP] [session 0268b66b] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:19:39 INF [RTSP] [session 0268b66b] destroyed: torn down by 127.0.0.1:57116
+2026/10/05 14:19:39 INF [RTSP] [conn 127.0.0.1:57116] closed: EOF
+2026/10/05 14:21:03 INF [RTSP] [conn 127.0.0.1:51452] opened
+2026/10/05 14:21:03 INF [RTSP] [session c11165d7] created by 127.0.0.1:51452
+2026/10/05 14:21:03 INF [RTSP] [session c11165d7] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:21:05 INF [RTSP] [session c11165d7] destroyed: torn down by 127.0.0.1:51452
+2026/10/05 14:21:05 INF [RTSP] [conn 127.0.0.1:51452] closed: EOF
+2026/10/05 14:21:06 INF [RTSP] [conn 127.0.0.1:51460] opened
+2026/10/05 14:21:06 INF [RTSP] [session 0e274448] created by 127.0.0.1:51460
+2026/10/05 14:21:06 INF [RTSP] [session 0e274448] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:21:07 INF [RTSP] [session 0e274448] destroyed: torn down by 127.0.0.1:51460
+2026/10/05 14:21:07 INF [RTSP] [conn 127.0.0.1:51460] closed: read tcp 127.0.0.1:8554->127.0.0.1:51460: read: connection reset by peer
+2026/10/05 14:21:17 INF [RTSP] [conn 127.0.0.1:37326] opened
+2026/10/05 14:21:17 INF [RTSP] [session d7ac03a7] created by 127.0.0.1:37326
+2026/10/05 14:21:17 INF [RTSP] [session d7ac03a7] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:21:19 INF [RTSP] [session d7ac03a7] destroyed: torn down by 127.0.0.1:37326
+2026/10/05 14:21:19 INF [RTSP] [conn 127.0.0.1:37326] closed: EOF
+2026/10/05 14:21:36 INF [RTSP] [conn 127.0.0.1:49574] opened
+2026/10/05 14:21:36 INF [RTSP] [session 57f8d3f5] created by 127.0.0.1:49574
+2026/10/05 14:21:36 INF [RTSP] [session 57f8d3f5] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:21:39 INF [RTSP] [session 57f8d3f5] destroyed: torn down by 127.0.0.1:49574
+2026/10/05 14:21:39 INF [RTSP] [conn 127.0.0.1:49574] closed: EOF
+2026/10/05 14:21:40 INF [RTSP] [conn 127.0.0.1:49588] opened
+2026/10/05 14:21:40 INF [RTSP] [session 16a72cc3] created by 127.0.0.1:49588
+2026/10/05 14:21:40 INF [RTSP] [session 16a72cc3] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:21:43 INF [RTSP] [session 16a72cc3] destroyed: torn down by 127.0.0.1:49588
+2026/10/05 14:21:43 INF [RTSP] [conn 127.0.0.1:49588] closed: EOF
+2026/10/05 14:22:04 INF [RTSP] [conn 127.0.0.1:45812] opened
+2026/10/05 14:22:04 INF [RTSP] [session 4df7839c] created by 127.0.0.1:45812
+2026/10/05 14:22:04 INF [RTSP] [session 4df7839c] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:22:07 INF [RTSP] [session 4df7839c] destroyed: torn down by 127.0.0.1:45812
+2026/10/05 14:22:07 INF [RTSP] [conn 127.0.0.1:45812] closed: EOF
+2026/10/05 14:22:21 INF [RTSP] [conn 127.0.0.1:55550] opened
+2026/10/05 14:22:21 INF [RTSP] [session 6321187c] created by 127.0.0.1:55550
+2026/10/05 14:22:21 INF [RTSP] [session 6321187c] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:22:23 INF [RTSP] [session 6321187c] destroyed: torn down by 127.0.0.1:55550
+2026/10/05 14:22:23 INF [RTSP] [conn 127.0.0.1:55550] closed: EOF
+2026/10/05 14:22:35 INF [RTSP] [conn 127.0.0.1:39480] opened
+2026/10/05 14:22:35 INF [RTSP] [session 02911f59] created by 127.0.0.1:39480
+2026/10/05 14:22:35 INF [RTSP] [session 02911f59] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:22:37 INF [RTSP] [session 02911f59] destroyed: torn down by 127.0.0.1:39480
+2026/10/05 14:22:37 INF [RTSP] [conn 127.0.0.1:39480] closed: EOF
+2026/10/05 14:22:51 INF [RTSP] [conn 127.0.0.1:40250] opened
+2026/10/05 14:22:51 INF [RTSP] [session 1c458bb9] created by 127.0.0.1:40250
+2026/10/05 14:22:51 INF [RTSP] [session 1c458bb9] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:22:53 INF [RTSP] [session 1c458bb9] destroyed: torn down by 127.0.0.1:40250
+2026/10/05 14:22:53 INF [RTSP] [conn 127.0.0.1:40250] closed: EOF
+2026/10/05 14:23:05 INF [RTSP] [conn 127.0.0.1:55098] opened
+2026/10/05 14:23:05 INF [RTSP] [session 040bef9a] created by 127.0.0.1:55098
+2026/10/05 14:23:05 INF [RTSP] [session 040bef9a] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:23:07 INF [RTSP] [session 040bef9a] destroyed: torn down by 127.0.0.1:55098
+2026/10/05 14:23:07 INF [RTSP] [conn 127.0.0.1:55098] closed: read tcp 127.0.0.1:8554->127.0.0.1:55098: read: connection reset by peer
+2026/10/05 14:23:19 INF [RTSP] [conn 127.0.0.1:48424] opened
+2026/10/05 14:23:19 INF [RTSP] [session 750980f8] created by 127.0.0.1:48424
+2026/10/05 14:23:19 INF [RTSP] [session 750980f8] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:23:21 INF [RTSP] [conn 127.0.0.1:48424] closed: EOF
+2026/10/05 14:23:21 INF [RTSP] [session 750980f8] destroyed: torn down by 127.0.0.1:48424
+2026/10/05 14:23:29 INF [RTSP] [conn 127.0.0.1:38176] opened
+2026/10/05 14:23:29 INF [RTSP] [session 9bb4d567] created by 127.0.0.1:38176
+2026/10/05 14:23:29 INF [RTSP] [session 9bb4d567] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:23:31 INF [RTSP] [session 9bb4d567] destroyed: torn down by 127.0.0.1:38176
+2026/10/05 14:23:31 INF [RTSP] [conn 127.0.0.1:38176] closed: read tcp 127.0.0.1:8554->127.0.0.1:38176: read: connection reset by peer
+2026/10/05 14:23:46 INF [RTSP] [conn 127.0.0.1:36014] opened
+2026/10/05 14:23:46 INF [RTSP] [session ee9479e1] created by 127.0.0.1:36014
+2026/10/05 14:23:46 INF [RTSP] [session ee9479e1] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:23:47 INF [RTSP] [session ee9479e1] destroyed: torn down by 127.0.0.1:36014
+2026/10/05 14:23:47 INF [RTSP] [conn 127.0.0.1:36014] closed: read tcp 127.0.0.1:8554->127.0.0.1:36014: read: connection reset by peer
+2026/10/05 14:24:02 INF [RTSP] [conn 127.0.0.1:33940] opened
+2026/10/05 14:24:02 INF [RTSP] [session 0d5b8477] created by 127.0.0.1:33940
+2026/10/05 14:24:02 INF [RTSP] [session 0d5b8477] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:24:03 INF [RTSP] [session 0d5b8477] destroyed: torn down by 127.0.0.1:33940
+2026/10/05 14:24:03 INF [RTSP] [conn 127.0.0.1:33940] closed: read tcp 127.0.0.1:8554->127.0.0.1:33940: read: connection reset by peer
+2026/10/05 14:26:14 INF [RTSP] [conn 127.0.0.1:59306] opened
+2026/10/05 14:26:14 INF [RTSP] [session bc3a6339] created by 127.0.0.1:59306
+2026/10/05 14:26:14 INF [RTSP] [session bc3a6339] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:26:16 INF [RTSP] [session bc3a6339] destroyed: torn down by 127.0.0.1:59306
+2026/10/05 14:26:16 INF [RTSP] [conn 127.0.0.1:59306] closed: read tcp 127.0.0.1:8554->127.0.0.1:59306: read: connection reset by peer
+2026/10/05 14:26:30 INF [RTSP] [conn 127.0.0.1:57076] opened
+2026/10/05 14:26:30 INF [RTSP] [session cf3ce759] created by 127.0.0.1:57076
+2026/10/05 14:26:30 INF [RTSP] [session cf3ce759] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:26:32 INF [RTSP] [session cf3ce759] destroyed: torn down by 127.0.0.1:57076
+2026/10/05 14:26:32 INF [RTSP] [conn 127.0.0.1:57076] closed: EOF
+2026/10/05 14:26:45 INF [RTSP] [conn 127.0.0.1:37192] opened
+2026/10/05 14:26:45 INF [RTSP] [session 882d2091] created by 127.0.0.1:37192
+2026/10/05 14:26:45 INF [RTSP] [session 882d2091] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:26:46 INF [RTSP] [session 882d2091] destroyed: torn down by 127.0.0.1:37192
+2026/10/05 14:26:46 INF [RTSP] [conn 127.0.0.1:37192] closed: read tcp 127.0.0.1:8554->127.0.0.1:37192: read: connection reset by peer
+2026/10/05 14:27:00 INF [RTSP] [conn 127.0.0.1:45632] opened
+2026/10/05 14:27:00 INF [RTSP] [session 81a758ed] created by 127.0.0.1:45632
+2026/10/05 14:27:00 INF [RTSP] [session 81a758ed] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:27:02 INF [RTSP] [conn 127.0.0.1:45632] closed: EOF
+2026/10/05 14:27:02 INF [RTSP] [session 81a758ed] destroyed: torn down by 127.0.0.1:45632
+2026/10/05 14:27:12 INF [RTSP] [conn 127.0.0.1:51104] opened
+2026/10/05 14:27:12 INF [RTSP] [session 2890e3de] created by 127.0.0.1:51104
+2026/10/05 14:27:12 INF [RTSP] [session 2890e3de] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:27:14 INF [RTSP] [session 2890e3de] destroyed: torn down by 127.0.0.1:51104
+2026/10/05 14:27:14 INF [RTSP] [conn 127.0.0.1:51104] closed: EOF
+2026/10/05 14:27:27 INF [RTSP] [conn 127.0.0.1:47208] opened
+2026/10/05 14:27:27 INF [RTSP] [session 98eb41cf] created by 127.0.0.1:47208
+2026/10/05 14:27:27 INF [RTSP] [session 98eb41cf] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:27:28 INF [RTSP] [session 98eb41cf] destroyed: torn down by 127.0.0.1:47208
+2026/10/05 14:27:28 INF [RTSP] [conn 127.0.0.1:47208] closed: EOF
+2026/10/05 14:27:40 INF [RTSP] [conn 127.0.0.1:54226] opened
+2026/10/05 14:27:40 INF [RTSP] [session 290aba29] created by 127.0.0.1:54226
+2026/10/05 14:27:40 INF [RTSP] [session 290aba29] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:27:42 INF [RTSP] [session 290aba29] destroyed: torn down by 127.0.0.1:54226
+2026/10/05 14:27:42 INF [RTSP] [conn 127.0.0.1:54226] closed: read tcp 127.0.0.1:8554->127.0.0.1:54226: read: connection reset by peer
+2026/10/05 14:27:51 INF [RTSP] [conn 127.0.0.1:35216] opened
+2026/10/05 14:27:51 INF [RTSP] [session 611aff3b] created by 127.0.0.1:35216
+2026/10/05 14:27:51 INF [RTSP] [session 611aff3b] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:27:52 INF [RTSP] [session 611aff3b] destroyed: torn down by 127.0.0.1:35216
+2026/10/05 14:27:52 INF [RTSP] [conn 127.0.0.1:35216] closed: EOF
+2026/10/05 14:28:04 INF [RTSP] [conn 127.0.0.1:59290] opened
+2026/10/05 14:28:04 INF [RTSP] [session 73ac30e5] created by 127.0.0.1:59290
+2026/10/05 14:28:04 INF [RTSP] [session 73ac30e5] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:28:06 INF [RTSP] [session 73ac30e5] destroyed: torn down by 127.0.0.1:59290
+2026/10/05 14:28:06 INF [RTSP] [conn 127.0.0.1:59290] closed: EOF
+2026/10/05 14:28:18 INF [RTSP] [conn 127.0.0.1:34810] opened
+2026/10/05 14:28:18 INF [RTSP] [session e82865f2] created by 127.0.0.1:34810
+2026/10/05 14:28:18 INF [RTSP] [session e82865f2] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:28:20 INF [RTSP] [session e82865f2] destroyed: torn down by 127.0.0.1:34810
+2026/10/05 14:28:20 INF [RTSP] [conn 127.0.0.1:34810] closed: EOF
+2026/10/05 14:28:33 INF [RTSP] [conn 127.0.0.1:51026] opened
+2026/10/05 14:28:33 INF [RTSP] [session 3e7efd14] created by 127.0.0.1:51026
+2026/10/05 14:28:33 INF [RTSP] [session 3e7efd14] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:28:36 INF [RTSP] [session 3e7efd14] destroyed: torn down by 127.0.0.1:51026
+2026/10/05 14:28:36 INF [RTSP] [conn 127.0.0.1:51026] closed: EOF
+2026/10/05 14:28:47 INF [RTSP] [conn 127.0.0.1:55536] opened
+2026/10/05 14:28:47 INF [RTSP] [session 1526bcb0] created by 127.0.0.1:55536
+2026/10/05 14:28:47 INF [RTSP] [session 1526bcb0] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:28:50 INF [RTSP] [session 1526bcb0] destroyed: torn down by 127.0.0.1:55536
+2026/10/05 14:28:50 INF [RTSP] [conn 127.0.0.1:55536] closed: EOF
+2026/10/05 14:29:04 INF [RTSP] [conn 127.0.0.1:48494] opened
+2026/10/05 14:29:04 INF [RTSP] [session 4f2efb35] created by 127.0.0.1:48494
+2026/10/05 14:29:04 INF [RTSP] [session 4f2efb35] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:29:06 INF [RTSP] [session 4f2efb35] destroyed: torn down by 127.0.0.1:48494
+2026/10/05 14:29:06 INF [RTSP] [conn 127.0.0.1:48494] closed: EOF
+2026/10/05 14:29:56 INF [RTSP] [conn 127.0.0.1:38078] opened
+2026/10/05 14:29:56 INF [RTSP] [session 4f965141] created by 127.0.0.1:38078
+2026/10/05 14:29:56 INF [RTSP] [session 4f965141] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:29:59 INF [RTSP] [session 4f965141] destroyed: torn down by 127.0.0.1:38078
+2026/10/05 14:29:59 INF [RTSP] [conn 127.0.0.1:38078] closed: EOF
+2026/10/05 14:30:10 INF [RTSP] [conn 127.0.0.1:35154] opened
+2026/10/05 14:30:10 INF [RTSP] [session f272b0f1] created by 127.0.0.1:35154
+2026/10/05 14:30:10 INF [RTSP] [session f272b0f1] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:30:13 INF [RTSP] [session f272b0f1] destroyed: torn down by 127.0.0.1:35154
+2026/10/05 14:30:13 INF [RTSP] [conn 127.0.0.1:35154] closed: EOF
+2026/10/05 14:30:26 INF [RTSP] [conn 127.0.0.1:52866] opened
+2026/10/05 14:30:26 INF [RTSP] [session de51e436] created by 127.0.0.1:52866
+2026/10/05 14:30:26 INF [RTSP] [session de51e436] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:30:29 INF [RTSP] [session de51e436] destroyed: torn down by 127.0.0.1:52866
+2026/10/05 14:30:29 INF [RTSP] [conn 127.0.0.1:52866] closed: EOF
+2026/10/05 14:30:41 INF [RTSP] [conn 127.0.0.1:60778] opened
+2026/10/05 14:30:41 INF [RTSP] [session c9bcfd2d] created by 127.0.0.1:60778
+2026/10/05 14:30:41 INF [RTSP] [session c9bcfd2d] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:30:42 INF [RTSP] [session c9bcfd2d] destroyed: torn down by 127.0.0.1:60778
+2026/10/05 14:30:42 INF [RTSP] [conn 127.0.0.1:60778] closed: read tcp 127.0.0.1:8554->127.0.0.1:60778: read: connection reset by peer
+2026/10/05 14:30:55 INF [RTSP] [conn 127.0.0.1:47914] opened
+2026/10/05 14:30:55 INF [RTSP] [session 4d01406b] created by 127.0.0.1:47914
+2026/10/05 14:30:55 INF [RTSP] [session 4d01406b] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:30:56 INF [RTSP] [session 4d01406b] destroyed: torn down by 127.0.0.1:47914
+2026/10/05 14:30:56 INF [RTSP] [conn 127.0.0.1:47914] closed: read tcp 127.0.0.1:8554->127.0.0.1:47914: read: connection reset by peer
+2026/10/05 14:31:06 INF [RTSP] [conn 127.0.0.1:45006] opened
+2026/10/05 14:31:06 INF [RTSP] [session dec75f0d] created by 127.0.0.1:45006
+2026/10/05 14:31:06 INF [RTSP] [session dec75f0d] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:31:08 INF [RTSP] [session dec75f0d] destroyed: torn down by 127.0.0.1:45006
+2026/10/05 14:31:08 INF [RTSP] [conn 127.0.0.1:45006] closed: EOF
+2026/10/05 14:31:21 INF [RTSP] [conn 127.0.0.1:41622] opened
+2026/10/05 14:31:21 INF [RTSP] [session f3bcaf94] created by 127.0.0.1:41622
+2026/10/05 14:31:21 INF [RTSP] [session f3bcaf94] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:31:23 INF [RTSP] [session f3bcaf94] destroyed: torn down by 127.0.0.1:41622
+2026/10/05 14:31:23 INF [RTSP] [conn 127.0.0.1:41622] closed: EOF
+2026/10/05 14:31:31 INF [RTSP] [conn 127.0.0.1:58348] opened
+2026/10/05 14:31:31 INF [RTSP] [session 5f8ac8af] created by 127.0.0.1:58348
+2026/10/05 14:31:31 INF [RTSP] [session 5f8ac8af] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:31:32 INF [RTSP] [session 5f8ac8af] destroyed: torn down by 127.0.0.1:58348
+2026/10/05 14:31:32 INF [RTSP] [conn 127.0.0.1:58348] closed: EOF
+2026/10/05 14:31:40 INF [RTSP] [conn 127.0.0.1:59000] opened
+2026/10/05 14:31:40 INF [RTSP] [session 9002365d] created by 127.0.0.1:59000
+2026/10/05 14:31:40 INF [RTSP] [session 9002365d] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:31:43 INF [RTSP] [session 9002365d] destroyed: torn down by 127.0.0.1:59000
+2026/10/05 14:31:43 INF [RTSP] [conn 127.0.0.1:59000] closed: EOF
+2026/10/05 14:31:56 INF [RTSP] [conn 127.0.0.1:44938] opened
+2026/10/05 14:31:56 INF [RTSP] [session f9fea21f] created by 127.0.0.1:44938
+2026/10/05 14:31:56 INF [RTSP] [session f9fea21f] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:31:59 INF [RTSP] [session f9fea21f] destroyed: torn down by 127.0.0.1:44938
+2026/10/05 14:31:59 INF [RTSP] [conn 127.0.0.1:44938] closed: EOF
+2026/10/05 14:32:13 INF [RTSP] [conn 127.0.0.1:39184] opened
+2026/10/05 14:32:13 INF [RTSP] [session e3426d13] created by 127.0.0.1:39184
+2026/10/05 14:32:13 INF [RTSP] [session e3426d13] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:32:15 INF [RTSP] [session e3426d13] destroyed: torn down by 127.0.0.1:39184
+2026/10/05 14:32:15 INF [RTSP] [conn 127.0.0.1:39184] closed: read tcp 127.0.0.1:8554->127.0.0.1:39184: read: connection reset by peer
+2026/10/05 14:32:25 INF [RTSP] [conn 127.0.0.1:47824] opened
+2026/10/05 14:32:25 INF [RTSP] [session 96b55908] created by 127.0.0.1:47824
+2026/10/05 14:32:25 INF [RTSP] [session 96b55908] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:32:26 INF [RTSP] [session 96b55908] destroyed: torn down by 127.0.0.1:47824
+2026/10/05 14:32:26 INF [RTSP] [conn 127.0.0.1:47824] closed: EOF
+2026/10/05 14:32:43 INF [RTSP] [conn 127.0.0.1:33628] opened
+2026/10/05 14:32:43 INF [RTSP] [session 2a47c155] created by 127.0.0.1:33628
+2026/10/05 14:32:43 INF [RTSP] [session 2a47c155] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:32:44 INF [RTSP] [session 2a47c155] destroyed: torn down by 127.0.0.1:33628
+2026/10/05 14:32:44 INF [RTSP] [conn 127.0.0.1:33628] closed: EOF
+2026/10/05 14:32:52 INF [RTSP] [conn 127.0.0.1:33632] opened
+2026/10/05 14:32:52 INF [RTSP] [session 41376eef] created by 127.0.0.1:33632
+2026/10/05 14:32:52 INF [RTSP] [session 41376eef] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:32:55 INF [RTSP] [session 41376eef] destroyed: torn down by 127.0.0.1:33632
+2026/10/05 14:32:55 INF [RTSP] [conn 127.0.0.1:33632] closed: EOF
+2026/10/05 14:33:04 INF [RTSP] [conn 127.0.0.1:45306] opened
+2026/10/05 14:33:04 INF [RTSP] [session 37cf92f7] created by 127.0.0.1:45306
+2026/10/05 14:33:04 INF [RTSP] [session 37cf92f7] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:33:06 INF [RTSP] [session 37cf92f7] destroyed: torn down by 127.0.0.1:45306
+2026/10/05 14:33:06 INF [RTSP] [conn 127.0.0.1:45306] closed: read tcp 127.0.0.1:8554->127.0.0.1:45306: read: connection reset by peer
+2026/10/05 14:33:16 INF [RTSP] [conn 127.0.0.1:53956] opened
+2026/10/05 14:33:16 INF [RTSP] [session 6958f1d4] created by 127.0.0.1:53956
+2026/10/05 14:33:16 INF [RTSP] [session 6958f1d4] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:33:19 INF [RTSP] [session 6958f1d4] destroyed: torn down by 127.0.0.1:53956
+2026/10/05 14:33:19 INF [RTSP] [conn 127.0.0.1:53956] closed: EOF
+2026/10/05 14:33:30 INF [RTSP] [conn 127.0.0.1:58402] opened
+2026/10/05 14:33:30 INF [RTSP] [session d083e7a7] created by 127.0.0.1:58402
+2026/10/05 14:33:30 INF [RTSP] [session d083e7a7] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:33:32 INF [RTSP] [session d083e7a7] destroyed: torn down by 127.0.0.1:58402
+2026/10/05 14:33:32 INF [RTSP] [conn 127.0.0.1:58402] closed: EOF
+2026/10/05 14:33:43 INF [RTSP] [conn 127.0.0.1:59012] opened
+2026/10/05 14:33:43 INF [RTSP] [session 0a9d6169] created by 127.0.0.1:59012
+2026/10/05 14:33:43 INF [RTSP] [session 0a9d6169] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:33:44 INF [RTSP] [session 0a9d6169] destroyed: torn down by 127.0.0.1:59012
+2026/10/05 14:33:44 INF [RTSP] [conn 127.0.0.1:59012] closed: EOF
+2026/10/05 14:33:56 INF [RTSP] [conn 127.0.0.1:56954] opened
+2026/10/05 14:33:56 INF [RTSP] [session b652e363] created by 127.0.0.1:56954
+2026/10/05 14:33:56 INF [RTSP] [session b652e363] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:33:59 INF [RTSP] [session b652e363] destroyed: torn down by 127.0.0.1:56954
+2026/10/05 14:33:59 INF [RTSP] [conn 127.0.0.1:56954] closed: EOF
+2026/10/05 14:34:14 INF [RTSP] [conn 127.0.0.1:54160] opened
+2026/10/05 14:34:14 INF [RTSP] [session 378cbb6e] created by 127.0.0.1:54160
+2026/10/05 14:34:14 INF [RTSP] [session 378cbb6e] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:34:16 INF [RTSP] [session 378cbb6e] destroyed: torn down by 127.0.0.1:54160
+2026/10/05 14:34:16 INF [RTSP] [conn 127.0.0.1:54160] closed: EOF
+2026/10/05 14:34:28 INF [RTSP] [conn 127.0.0.1:49732] opened
+2026/10/05 14:34:28 INF [RTSP] [session 38c78c23] created by 127.0.0.1:49732
+2026/10/05 14:34:28 INF [RTSP] [session 38c78c23] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:34:31 INF [RTSP] [session 38c78c23] destroyed: torn down by 127.0.0.1:49732
+2026/10/05 14:34:31 INF [RTSP] [conn 127.0.0.1:49732] closed: EOF
+2026/10/05 14:34:39 INF [RTSP] [conn 127.0.0.1:49664] opened
+2026/10/05 14:34:39 INF [RTSP] [session 0105903b] created by 127.0.0.1:49664
+2026/10/05 14:34:39 INF [RTSP] [session 0105903b] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:34:40 INF [RTSP] [session 0105903b] destroyed: torn down by 127.0.0.1:49664
+2026/10/05 14:34:40 INF [RTSP] [conn 127.0.0.1:49664] closed: read tcp 127.0.0.1:8554->127.0.0.1:49664: read: connection reset by peer
+2026/10/05 14:34:59 INF [RTSP] [conn 127.0.0.1:57664] opened
+2026/10/05 14:34:59 INF [RTSP] [session 3e4c0a11] created by 127.0.0.1:57664
+2026/10/05 14:34:59 INF [RTSP] [session 3e4c0a11] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:35:01 INF [RTSP] [session 3e4c0a11] destroyed: torn down by 127.0.0.1:57664
+2026/10/05 14:35:01 INF [RTSP] [conn 127.0.0.1:57664] closed: read tcp 127.0.0.1:8554->127.0.0.1:57664: read: connection reset by peer
+2026/10/05 14:35:15 INF [RTSP] [conn 127.0.0.1:56584] opened
+2026/10/05 14:35:15 INF [RTSP] [session dff21ffe] created by 127.0.0.1:56584
+2026/10/05 14:35:15 INF [RTSP] [session dff21ffe] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:35:16 INF [RTSP] [session dff21ffe] destroyed: torn down by 127.0.0.1:56584
+2026/10/05 14:35:16 INF [RTSP] [conn 127.0.0.1:56584] closed: EOF
+2026/10/05 14:35:29 INF [RTSP] [conn 127.0.0.1:56450] opened
+2026/10/05 14:35:29 INF [RTSP] [session 449865de] created by 127.0.0.1:56450
+2026/10/05 14:35:29 INF [RTSP] [session 449865de] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:35:31 INF [RTSP] [session 449865de] destroyed: torn down by 127.0.0.1:56450
+2026/10/05 14:35:31 INF [RTSP] [conn 127.0.0.1:56450] closed: EOF
+2026/10/05 14:35:42 INF [RTSP] [conn 127.0.0.1:59746] opened
+2026/10/05 14:35:42 INF [RTSP] [session adf1ff8f] created by 127.0.0.1:59746
+2026/10/05 14:35:42 INF [RTSP] [session adf1ff8f] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:35:45 INF [RTSP] [session adf1ff8f] destroyed: torn down by 127.0.0.1:59746
+2026/10/05 14:35:45 INF [RTSP] [conn 127.0.0.1:59746] closed: EOF
+2026/10/05 14:35:59 INF [RTSP] [conn 127.0.0.1:54588] opened
+2026/10/05 14:35:59 INF [RTSP] [session ea4ee4fc] created by 127.0.0.1:54588
+2026/10/05 14:35:59 INF [RTSP] [session ea4ee4fc] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:36:01 INF [RTSP] [session ea4ee4fc] destroyed: torn down by 127.0.0.1:54588
+2026/10/05 14:36:01 INF [RTSP] [conn 127.0.0.1:54588] closed: EOF
+2026/10/05 14:36:21 INF [RTSP] [conn 127.0.0.1:50816] opened
+2026/10/05 14:36:21 INF [RTSP] [session d67d3726] created by 127.0.0.1:50816
+2026/10/05 14:36:21 INF [RTSP] [session d67d3726] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:36:23 INF [RTSP] [session d67d3726] destroyed: torn down by 127.0.0.1:50816
+2026/10/05 14:36:23 INF [RTSP] [conn 127.0.0.1:50816] closed: EOF
+2026/10/05 14:36:34 INF [RTSP] [conn 127.0.0.1:56654] opened
+2026/10/05 14:36:34 INF [RTSP] [session 950842be] created by 127.0.0.1:56654
+2026/10/05 14:36:34 INF [RTSP] [session 950842be] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:36:37 INF [RTSP] [conn 127.0.0.1:56654] closed: EOF
+2026/10/05 14:36:37 INF [RTSP] [session 950842be] destroyed: torn down by 127.0.0.1:56654
+2026/10/05 14:36:48 INF [RTSP] [conn 127.0.0.1:56666] opened
+2026/10/05 14:36:48 INF [RTSP] [session adeef1ef] created by 127.0.0.1:56666
+2026/10/05 14:36:48 INF [RTSP] [session adeef1ef] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:36:51 INF [RTSP] [session adeef1ef] destroyed: torn down by 127.0.0.1:56666
+2026/10/05 14:36:51 INF [RTSP] [conn 127.0.0.1:56666] closed: EOF
+2026/10/05 14:37:04 INF [RTSP] [conn 127.0.0.1:57232] opened
+2026/10/05 14:37:04 INF [RTSP] [session 4481c106] created by 127.0.0.1:57232
+2026/10/05 14:37:04 INF [RTSP] [session 4481c106] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:37:07 INF [RTSP] [session 4481c106] destroyed: torn down by 127.0.0.1:57232
+2026/10/05 14:37:07 INF [RTSP] [conn 127.0.0.1:57232] closed: EOF
+2026/10/05 14:37:18 INF [RTSP] [conn 127.0.0.1:43530] opened
+2026/10/05 14:37:18 INF [RTSP] [session c8c74d6c] created by 127.0.0.1:43530
+2026/10/05 14:37:18 INF [RTSP] [session c8c74d6c] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:37:21 INF [RTSP] [session c8c74d6c] destroyed: torn down by 127.0.0.1:43530
+2026/10/05 14:37:21 INF [RTSP] [conn 127.0.0.1:43530] closed: EOF
+2026/10/05 14:37:35 INF [RTSP] [conn 127.0.0.1:50522] opened
+2026/10/05 14:37:35 INF [RTSP] [session 15b64cb9] created by 127.0.0.1:50522
+2026/10/05 14:37:35 INF [RTSP] [session 15b64cb9] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:37:37 INF [RTSP] [session 15b64cb9] destroyed: torn down by 127.0.0.1:50522
+2026/10/05 14:37:37 INF [RTSP] [conn 127.0.0.1:50522] closed: read tcp 127.0.0.1:8554->127.0.0.1:50522: read: connection reset by peer
+2026/10/05 14:37:49 INF [RTSP] [conn 127.0.0.1:38054] opened
+2026/10/05 14:37:49 INF [RTSP] [session 87a06eea] created by 127.0.0.1:38054
+2026/10/05 14:37:49 INF [RTSP] [session 87a06eea] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:37:51 INF [RTSP] [session 87a06eea] destroyed: torn down by 127.0.0.1:38054
+2026/10/05 14:37:51 INF [RTSP] [conn 127.0.0.1:38054] closed: read tcp 127.0.0.1:8554->127.0.0.1:38054: read: connection reset by peer
+2026/10/05 14:37:58 INF [RTSP] [conn 127.0.0.1:56980] opened
+2026/10/05 14:37:58 INF [RTSP] [session eb5d1866] created by 127.0.0.1:56980
+2026/10/05 14:37:58 INF [RTSP] [session eb5d1866] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:38:01 INF [RTSP] [session eb5d1866] destroyed: torn down by 127.0.0.1:56980
+2026/10/05 14:38:01 INF [RTSP] [conn 127.0.0.1:56980] closed: read tcp 127.0.0.1:8554->127.0.0.1:56980: read: connection reset by peer
+2026/10/05 14:38:17 INF [RTSP] [conn 127.0.0.1:52294] opened
+2026/10/05 14:38:17 INF [RTSP] [session 23ac13f5] created by 127.0.0.1:52294
+2026/10/05 14:38:17 INF [RTSP] [session 23ac13f5] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:38:19 INF [RTSP] [session 23ac13f5] destroyed: torn down by 127.0.0.1:52294
+2026/10/05 14:38:19 INF [RTSP] [conn 127.0.0.1:52294] closed: EOF
+2026/10/05 14:38:32 INF [RTSP] [conn 127.0.0.1:46484] opened
+2026/10/05 14:38:32 INF [RTSP] [session 25fa1c2e] created by 127.0.0.1:46484
+2026/10/05 14:38:32 INF [RTSP] [session 25fa1c2e] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:38:35 INF [RTSP] [session 25fa1c2e] destroyed: torn down by 127.0.0.1:46484
+2026/10/05 14:38:35 INF [RTSP] [conn 127.0.0.1:46484] closed: EOF
+2026/10/05 14:38:50 INF [RTSP] [conn 127.0.0.1:36998] opened
+2026/10/05 14:38:50 INF [RTSP] [session 27f25871] created by 127.0.0.1:36998
+2026/10/05 14:38:50 INF [RTSP] [session 27f25871] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:38:53 INF [RTSP] [session 27f25871] destroyed: torn down by 127.0.0.1:36998
+2026/10/05 14:38:53 INF [RTSP] [conn 127.0.0.1:36998] closed: EOF
+2026/10/05 14:39:03 INF [RTSP] [conn 127.0.0.1:37354] opened
+2026/10/05 14:39:03 INF [RTSP] [session ba36b0a3] created by 127.0.0.1:37354
+2026/10/05 14:39:03 INF [RTSP] [session ba36b0a3] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:39:05 INF [RTSP] [session ba36b0a3] destroyed: torn down by 127.0.0.1:37354
+2026/10/05 14:39:05 INF [RTSP] [conn 127.0.0.1:37354] closed: EOF
+2026/10/05 14:39:16 INF [RTSP] [conn 127.0.0.1:48678] opened
+2026/10/05 14:39:16 INF [RTSP] [session 150d087c] created by 127.0.0.1:48678
+2026/10/05 14:39:16 INF [RTSP] [session 150d087c] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:39:19 INF [RTSP] [session 150d087c] destroyed: torn down by 127.0.0.1:48678
+2026/10/05 14:39:19 INF [RTSP] [conn 127.0.0.1:48678] closed: EOF
+2026/10/05 14:39:30 INF [RTSP] [conn 127.0.0.1:43436] opened
+2026/10/05 14:39:30 INF [RTSP] [session 96921630] created by 127.0.0.1:43436
+2026/10/05 14:39:30 INF [RTSP] [session 96921630] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:39:33 INF [RTSP] [session 96921630] destroyed: torn down by 127.0.0.1:43436
+2026/10/05 14:39:33 INF [RTSP] [conn 127.0.0.1:43436] closed: EOF
+2026/10/05 14:39:47 INF [RTSP] [conn 127.0.0.1:37250] opened
+2026/10/05 14:39:47 INF [RTSP] [session 5a958295] created by 127.0.0.1:37250
+2026/10/05 14:39:47 INF [RTSP] [session 5a958295] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:39:49 INF [RTSP] [session 5a958295] destroyed: torn down by 127.0.0.1:37250
+2026/10/05 14:39:49 INF [RTSP] [conn 127.0.0.1:37250] closed: read tcp 127.0.0.1:8554->127.0.0.1:37250: read: connection reset by peer
+2026/10/05 14:40:00 INF [RTSP] [conn 127.0.0.1:39162] opened
+2026/10/05 14:40:00 INF [RTSP] [session b4cc63d3] created by 127.0.0.1:39162
+2026/10/05 14:40:00 INF [RTSP] [session b4cc63d3] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:40:03 INF [RTSP] [session b4cc63d3] destroyed: torn down by 127.0.0.1:39162
+2026/10/05 14:40:03 INF [RTSP] [conn 127.0.0.1:39162] closed: read tcp 127.0.0.1:8554->127.0.0.1:39162: read: connection reset by peer
+2026/10/05 14:40:13 INF [RTSP] [conn 127.0.0.1:46010] opened
+2026/10/05 14:40:13 INF [RTSP] [session 5e42f3ab] created by 127.0.0.1:46010
+2026/10/05 14:40:13 INF [RTSP] [session 5e42f3ab] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:40:15 INF [RTSP] [conn 127.0.0.1:46010] closed: terminated
+2026/10/05 14:40:15 INF [RTSP] [session 5e42f3ab] destroyed: write tcp 127.0.0.1:8554->127.0.0.1:46010: write: connection reset by peer
+2026/10/05 14:40:28 INF [RTSP] [conn 127.0.0.1:47936] opened
+2026/10/05 14:40:28 INF [RTSP] [session a62b7f60] created by 127.0.0.1:47936
+2026/10/05 14:40:28 INF [RTSP] [session a62b7f60] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:40:31 INF [RTSP] [conn 127.0.0.1:47936] closed: terminated
+2026/10/05 14:40:31 INF [RTSP] [session a62b7f60] destroyed: write tcp 127.0.0.1:8554->127.0.0.1:47936: write: connection reset by peer
+2026/10/05 14:40:31 INF [RTSP] [conn 127.0.0.1:47938] opened
+2026/10/05 14:40:31 INF [RTSP] [session 869c0782] created by 127.0.0.1:47938
+2026/10/05 14:40:31 INF [RTSP] [session 869c0782] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:40:33 INF [RTSP] [session 869c0782] destroyed: torn down by 127.0.0.1:47938
+2026/10/05 14:40:33 INF [RTSP] [conn 127.0.0.1:47938] closed: read tcp 127.0.0.1:8554->127.0.0.1:47938: read: connection reset by peer
+2026/10/05 14:42:07 INF [RTSP] [conn 127.0.0.1:34782] opened
+2026/10/05 14:42:07 INF [RTSP] [session 57d4c8a4] created by 127.0.0.1:34782
+2026/10/05 14:42:07 INF [RTSP] [session 57d4c8a4] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:42:09 INF [RTSP] [session 57d4c8a4] destroyed: torn down by 127.0.0.1:34782
+2026/10/05 14:42:09 INF [RTSP] [conn 127.0.0.1:34782] closed: EOF
+2026/10/05 14:46:54 INF [RTSP] [conn 127.0.0.1:54452] opened
+2026/10/05 14:46:54 INF [RTSP] [session 6e102e37] created by 127.0.0.1:54452
+2026/10/05 14:46:54 INF [RTSP] [session 6e102e37] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:46:57 INF [RTSP] [session 6e102e37] destroyed: torn down by 127.0.0.1:54452
+2026/10/05 14:46:57 INF [RTSP] [conn 127.0.0.1:54452] closed: read tcp 127.0.0.1:8554->127.0.0.1:54452: read: connection reset by peer
+2026/10/05 14:49:30 INF [RTSP] [conn 127.0.0.1:49266] opened
+2026/10/05 14:49:30 INF [RTSP] [session a2651179] created by 127.0.0.1:49266
+2026/10/05 14:49:30 INF [RTSP] [session a2651179] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:49:33 INF [RTSP] [session a2651179] destroyed: torn down by 127.0.0.1:49266
+2026/10/05 14:49:33 INF [RTSP] [conn 127.0.0.1:49266] closed: EOF
+2026/10/05 14:52:25 INF [RTSP] [conn 127.0.0.1:47110] opened
+2026/10/05 14:52:25 INF [RTSP] [session 7dc3889c] created by 127.0.0.1:47110
+2026/10/05 14:52:25 INF [RTSP] [session 7dc3889c] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:52:29 INF [RTSP] [session 7dc3889c] destroyed: torn down by 127.0.0.1:47110
+2026/10/05 14:52:29 INF [RTSP] [conn 127.0.0.1:47110] closed: EOF
+2026/10/05 14:57:52 INF [RTSP] [conn 127.0.0.1:33770] opened
+2026/10/05 14:57:52 INF [RTSP] [session e0dedf85] created by 127.0.0.1:33770
+2026/10/05 14:57:52 INF [RTSP] [session e0dedf85] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 14:57:55 INF [RTSP] [session e0dedf85] destroyed: torn down by 127.0.0.1:33770
+2026/10/05 14:57:55 INF [RTSP] [conn 127.0.0.1:33770] closed: read tcp 127.0.0.1:8554->127.0.0.1:33770: read: connection reset by peer
+2026/10/05 15:46:00 INF [RTSP] [conn 127.0.0.1:55580] opened
+2026/10/05 15:46:00 INF [RTSP] [session 1624805a] created by 127.0.0.1:55580
+2026/10/05 15:46:00 INF [RTSP] [session 1624805a] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 15:46:09 INF [RTSP] [conn 127.0.0.1:55580] closed: read tcp 127.0.0.1:8554->127.0.0.1:55580: read: connection reset by peer
+2026/10/05 15:46:09 INF [RTSP] [session 1624805a] destroyed: not in use
+2026/10/05 16:24:53 INF [RTSP] [conn 127.0.0.1:55696] opened
+2026/10/05 16:24:53 INF [RTSP] [session 2378a7f9] created by 127.0.0.1:55696
+2026/10/05 16:24:53 INF [RTSP] [session 2378a7f9] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:25:34 INF [RTSP] [conn 127.0.0.1:55696] closed: EOF
+2026/10/05 16:25:34 INF [RTSP] [session 2378a7f9] destroyed: not in use
+2026/10/05 16:26:01 INF [RTSP] [conn 127.0.0.1:51060] opened
+2026/10/05 16:26:01 INF [RTSP] [session 7819bce7] created by 127.0.0.1:51060
+2026/10/05 16:26:01 INF [RTSP] [session 7819bce7] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:26:43 INF [RTSP] [conn 127.0.0.1:51060] closed: read tcp 127.0.0.1:8554->127.0.0.1:51060: read: connection reset by peer
+2026/10/05 16:26:43 INF [RTSP] [session 7819bce7] destroyed: not in use
+2026/10/05 16:26:56 INF [RTSP] [conn 127.0.0.1:34102] opened
+2026/10/05 16:26:56 INF [RTSP] [session 6ee2faa0] created by 127.0.0.1:34102
+2026/10/05 16:26:56 INF [RTSP] [session 6ee2faa0] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:26:59 INF [RTSP] [session 6ee2faa0] destroyed: torn down by 127.0.0.1:34102
+2026/10/05 16:26:59 INF [RTSP] [conn 127.0.0.1:34102] closed: EOF
+2026/10/05 16:27:07 INF [RTSP] [conn 127.0.0.1:52396] opened
+2026/10/05 16:27:07 INF [RTSP] [session e7e7447e] created by 127.0.0.1:52396
+2026/10/05 16:27:07 INF [RTSP] [session e7e7447e] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:27:09 INF [RTSP] [session e7e7447e] destroyed: torn down by 127.0.0.1:52396
+2026/10/05 16:27:09 INF [RTSP] [conn 127.0.0.1:52396] closed: EOF
+2026/10/05 16:30:15 INF [WebRTC] [session 86c74581] closed: peer connection closed
+2026/10/05 16:30:15 INF [WebRTC] [session af6738f9] created by 127.0.0.1:43978
+2026/10/05 16:30:15 INF [WebRTC] [session af6738f9] peer connection established, local candidate: host/udp/127.0.0.1/8189, remote candidate: prflx/udp/172.16.50.42/52685
+2026/10/05 16:30:15 INF [WebRTC] [session af6738f9] is reading from path 'cam', 1 track (H264)
+2026/10/05 16:34:35 INF [RTSP] [conn 127.0.0.1:33954] opened
+2026/10/05 16:34:35 INF [RTSP] [session 4662bf29] created by 127.0.0.1:33954
+2026/10/05 16:34:35 INF [RTSP] [session 4662bf29] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:34:37 INF [RTSP] [session 4662bf29] destroyed: torn down by 127.0.0.1:33954
+2026/10/05 16:34:37 INF [RTSP] [conn 127.0.0.1:33954] closed: EOF
+2026/10/05 16:37:35 INF [RTSP] [conn 127.0.0.1:52960] opened
+2026/10/05 16:37:35 INF [RTSP] [session 7d8b39ba] created by 127.0.0.1:52960
+2026/10/05 16:37:35 INF [RTSP] [session 7d8b39ba] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:37:52 INF [RTSP] [conn 127.0.0.1:52960] closed: EOF
+2026/10/05 16:37:52 INF [RTSP] [session 7d8b39ba] destroyed: not in use
+2026/10/05 16:38:26 INF [RTSP] [conn 127.0.0.1:36878] opened
+2026/10/05 16:38:26 INF [RTSP] [session 78aae4f1] created by 127.0.0.1:36878
+2026/10/05 16:38:26 INF [RTSP] [session 78aae4f1] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:38:43 INF [RTSP] [conn 127.0.0.1:36878] closed: read tcp 127.0.0.1:8554->127.0.0.1:36878: read: connection reset by peer
+2026/10/05 16:38:43 INF [RTSP] [session 78aae4f1] destroyed: not in use
+2026/10/05 16:46:03 INF [RTSP] [conn 127.0.0.1:56744] opened
+2026/10/05 16:46:03 INF [RTSP] [session 9dc8557f] created by 127.0.0.1:56744
+2026/10/05 16:46:03 INF [RTSP] [session 9dc8557f] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:46:16 INF [RTSP] [conn 127.0.0.1:56744] closed: read tcp 127.0.0.1:8554->127.0.0.1:56744: read: connection reset by peer
+2026/10/05 16:46:16 INF [RTSP] [session 9dc8557f] destroyed: not in use
+2026/10/05 16:46:51 INF [RTSP] [conn 127.0.0.1:54250] opened
+2026/10/05 16:46:51 INF [RTSP] [session 2e9defae] created by 127.0.0.1:54250
+2026/10/05 16:46:51 INF [RTSP] [session 2e9defae] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:47:05 INF [RTSP] [conn 127.0.0.1:54250] closed: read tcp 127.0.0.1:8554->127.0.0.1:54250: read: connection reset by peer
+2026/10/05 16:47:05 INF [RTSP] [session 2e9defae] destroyed: not in use
+2026/10/05 16:48:16 INF [RTSP] [conn 127.0.0.1:44950] opened
+2026/10/05 16:48:16 INF [RTSP] [session c93b2874] created by 127.0.0.1:44950
+2026/10/05 16:48:16 INF [RTSP] [session c93b2874] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:48:19 INF [RTSP] [session c93b2874] destroyed: torn down by 127.0.0.1:44950
+2026/10/05 16:48:19 INF [RTSP] [conn 127.0.0.1:44950] closed: EOF
+2026/10/05 16:48:32 INF [RTSP] [conn 127.0.0.1:56624] opened
+2026/10/05 16:48:32 INF [RTSP] [session cce30c74] created by 127.0.0.1:56624
+2026/10/05 16:48:32 INF [RTSP] [session cce30c74] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:48:35 INF [RTSP] [session cce30c74] destroyed: torn down by 127.0.0.1:56624
+2026/10/05 16:48:35 INF [RTSP] [conn 127.0.0.1:56624] closed: EOF
+2026/10/05 16:48:46 INF [RTSP] [conn 127.0.0.1:35172] opened
+2026/10/05 16:48:46 INF [RTSP] [session 4c08d0da] created by 127.0.0.1:35172
+2026/10/05 16:48:46 INF [RTSP] [session 4c08d0da] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:48:49 INF [RTSP] [session 4c08d0da] destroyed: torn down by 127.0.0.1:35172
+2026/10/05 16:48:49 INF [RTSP] [conn 127.0.0.1:35172] closed: EOF
+2026/10/05 16:49:04 INF [RTSP] [conn 127.0.0.1:43246] opened
+2026/10/05 16:49:04 INF [RTSP] [session d472c469] created by 127.0.0.1:43246
+2026/10/05 16:49:04 INF [RTSP] [session d472c469] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:49:07 INF [RTSP] [session d472c469] destroyed: torn down by 127.0.0.1:43246
+2026/10/05 16:49:07 INF [RTSP] [conn 127.0.0.1:43246] closed: EOF
+2026/10/05 16:49:21 INF [RTSP] [conn 127.0.0.1:34234] opened
+2026/10/05 16:49:21 INF [RTSP] [session bd7abc22] created by 127.0.0.1:34234
+2026/10/05 16:49:21 INF [RTSP] [session bd7abc22] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:49:23 INF [RTSP] [session bd7abc22] destroyed: torn down by 127.0.0.1:34234
+2026/10/05 16:49:23 INF [RTSP] [conn 127.0.0.1:34234] closed: EOF
+2026/10/05 16:49:34 INF [RTSP] [conn 127.0.0.1:39966] opened
+2026/10/05 16:49:34 INF [RTSP] [session c0f774c3] created by 127.0.0.1:39966
+2026/10/05 16:49:34 INF [RTSP] [session c0f774c3] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:49:37 INF [RTSP] [session c0f774c3] destroyed: torn down by 127.0.0.1:39966
+2026/10/05 16:49:37 INF [RTSP] [conn 127.0.0.1:39966] closed: EOF
+2026/10/05 16:49:50 INF [RTSP] [conn 127.0.0.1:59866] opened
+2026/10/05 16:49:50 INF [RTSP] [session ee7af308] created by 127.0.0.1:59866
+2026/10/05 16:49:50 INF [RTSP] [session ee7af308] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:49:53 INF [RTSP] [session ee7af308] destroyed: torn down by 127.0.0.1:59866
+2026/10/05 16:49:53 INF [RTSP] [conn 127.0.0.1:59866] closed: read tcp 127.0.0.1:8554->127.0.0.1:59866: read: connection reset by peer
+2026/10/05 16:50:04 INF [RTSP] [conn 127.0.0.1:32840] opened
+2026/10/05 16:50:04 INF [RTSP] [session 332eab96] created by 127.0.0.1:32840
+2026/10/05 16:50:04 INF [RTSP] [session 332eab96] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:50:07 INF [RTSP] [session 332eab96] destroyed: torn down by 127.0.0.1:32840
+2026/10/05 16:50:07 INF [RTSP] [conn 127.0.0.1:32840] closed: EOF
+2026/10/05 16:50:52 INF [RTSP] [conn 127.0.0.1:56300] opened
+2026/10/05 16:50:52 INF [RTSP] [session 2eb93408] created by 127.0.0.1:56300
+2026/10/05 16:50:52 INF [RTSP] [session 2eb93408] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:50:53 INF [RTSP] [session 2eb93408] destroyed: torn down by 127.0.0.1:56300
+2026/10/05 16:50:53 INF [RTSP] [conn 127.0.0.1:56300] closed: EOF
+2026/10/05 16:51:05 INF [RTSP] [conn 127.0.0.1:49180] opened
+2026/10/05 16:51:05 INF [RTSP] [session fa5d950a] created by 127.0.0.1:49180
+2026/10/05 16:51:05 INF [RTSP] [session fa5d950a] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:51:07 INF [RTSP] [session fa5d950a] destroyed: torn down by 127.0.0.1:49180
+2026/10/05 16:51:07 INF [RTSP] [conn 127.0.0.1:49180] closed: EOF
+2026/10/05 16:51:18 INF [RTSP] [conn 127.0.0.1:49130] opened
+2026/10/05 16:51:18 INF [RTSP] [session 32203fbb] created by 127.0.0.1:49130
+2026/10/05 16:51:18 INF [RTSP] [session 32203fbb] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:51:19 INF [RTSP] [session 32203fbb] destroyed: torn down by 127.0.0.1:49130
+2026/10/05 16:51:19 INF [RTSP] [conn 127.0.0.1:49130] closed: EOF
+2026/10/05 16:51:32 INF [RTSP] [conn 127.0.0.1:34360] opened
+2026/10/05 16:51:32 INF [RTSP] [session 094db8c1] created by 127.0.0.1:34360
+2026/10/05 16:51:32 INF [RTSP] [session 094db8c1] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:51:33 INF [RTSP] [session 094db8c1] destroyed: torn down by 127.0.0.1:34360
+2026/10/05 16:51:33 INF [RTSP] [conn 127.0.0.1:34360] closed: EOF
+2026/10/05 16:52:57 INF [RTSP] [conn 127.0.0.1:53354] opened
+2026/10/05 16:52:57 INF [RTSP] [session fa3a034c] created by 127.0.0.1:53354
+2026/10/05 16:52:57 INF [RTSP] [session fa3a034c] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:53:00 INF [RTSP] [conn 127.0.0.1:53354] closed: terminated
+2026/10/05 16:53:00 INF [RTSP] [session fa3a034c] destroyed: write tcp 127.0.0.1:8554->127.0.0.1:53354: write: connection reset by peer
+2026/10/05 16:53:17 INF [RTSP] [conn 127.0.0.1:46246] opened
+2026/10/05 16:53:17 INF [RTSP] [session 07de0510] created by 127.0.0.1:46246
+2026/10/05 16:53:17 INF [RTSP] [session 07de0510] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:53:20 INF [RTSP] [session 07de0510] destroyed: torn down by 127.0.0.1:46246
+2026/10/05 16:53:20 INF [RTSP] [conn 127.0.0.1:46246] closed: EOF
+2026/10/05 16:54:17 INF [RTSP] [conn 127.0.0.1:37170] opened
+2026/10/05 16:54:17 INF [RTSP] [session 3e62c3c9] created by 127.0.0.1:37170
+2026/10/05 16:54:17 INF [RTSP] [session 3e62c3c9] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:54:19 INF [RTSP] [session 3e62c3c9] destroyed: torn down by 127.0.0.1:37170
+2026/10/05 16:54:19 INF [RTSP] [conn 127.0.0.1:37170] closed: EOF
+2026/10/05 16:54:32 INF [RTSP] [conn 127.0.0.1:50054] opened
+2026/10/05 16:54:32 INF [RTSP] [session 8154a2e9] created by 127.0.0.1:50054
+2026/10/05 16:54:32 INF [RTSP] [session 8154a2e9] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:54:35 INF [RTSP] [session 8154a2e9] destroyed: torn down by 127.0.0.1:50054
+2026/10/05 16:54:35 INF [RTSP] [conn 127.0.0.1:50054] closed: EOF
+2026/10/05 16:54:46 INF [RTSP] [conn 127.0.0.1:39260] opened
+2026/10/05 16:54:46 INF [RTSP] [session 200a04f6] created by 127.0.0.1:39260
+2026/10/05 16:54:46 INF [RTSP] [session 200a04f6] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:54:49 INF [RTSP] [session 200a04f6] destroyed: torn down by 127.0.0.1:39260
+2026/10/05 16:54:49 INF [RTSP] [conn 127.0.0.1:39260] closed: EOF
+2026/10/05 16:55:01 INF [RTSP] [conn 127.0.0.1:46166] opened
+2026/10/05 16:55:01 INF [RTSP] [session cf98f3fa] created by 127.0.0.1:46166
+2026/10/05 16:55:01 INF [RTSP] [session cf98f3fa] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:55:03 INF [RTSP] [session cf98f3fa] destroyed: torn down by 127.0.0.1:46166
+2026/10/05 16:55:03 INF [RTSP] [conn 127.0.0.1:46166] closed: EOF
+2026/10/05 16:55:14 INF [RTSP] [conn 127.0.0.1:36016] opened
+2026/10/05 16:55:14 INF [RTSP] [session d07f7132] created by 127.0.0.1:36016
+2026/10/05 16:55:14 INF [RTSP] [session d07f7132] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:55:17 INF [RTSP] [session d07f7132] destroyed: torn down by 127.0.0.1:36016
+2026/10/05 16:55:17 INF [RTSP] [conn 127.0.0.1:36016] closed: EOF
+2026/10/05 16:55:28 INF [RTSP] [conn 127.0.0.1:45036] opened
+2026/10/05 16:55:28 INF [RTSP] [session d6927341] created by 127.0.0.1:45036
+2026/10/05 16:55:28 INF [RTSP] [session d6927341] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:55:31 INF [RTSP] [session d6927341] destroyed: torn down by 127.0.0.1:45036
+2026/10/05 16:55:31 INF [RTSP] [conn 127.0.0.1:45036] closed: EOF
+2026/10/05 16:55:44 INF [RTSP] [conn 127.0.0.1:53720] opened
+2026/10/05 16:55:44 INF [RTSP] [session 4363d839] created by 127.0.0.1:53720
+2026/10/05 16:55:44 INF [RTSP] [session 4363d839] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:55:47 INF [RTSP] [session 4363d839] destroyed: torn down by 127.0.0.1:53720
+2026/10/05 16:55:47 INF [RTSP] [conn 127.0.0.1:53720] closed: EOF
+2026/10/05 16:55:58 INF [RTSP] [conn 127.0.0.1:59266] opened
+2026/10/05 16:55:58 INF [RTSP] [session 62529b42] created by 127.0.0.1:59266
+2026/10/05 16:55:58 INF [RTSP] [session 62529b42] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:56:01 INF [RTSP] [session 62529b42] destroyed: torn down by 127.0.0.1:59266
+2026/10/05 16:56:01 INF [RTSP] [conn 127.0.0.1:59266] closed: EOF
+2026/10/05 16:56:14 INF [RTSP] [conn 127.0.0.1:59058] opened
+2026/10/05 16:56:14 INF [RTSP] [session 0d9e3360] created by 127.0.0.1:59058
+2026/10/05 16:56:14 INF [RTSP] [session 0d9e3360] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:56:17 INF [RTSP] [session 0d9e3360] destroyed: torn down by 127.0.0.1:59058
+2026/10/05 16:56:17 INF [RTSP] [conn 127.0.0.1:59058] closed: EOF
+2026/10/05 16:56:30 INF [RTSP] [conn 127.0.0.1:45978] opened
+2026/10/05 16:56:30 INF [RTSP] [session 0c6fb922] created by 127.0.0.1:45978
+2026/10/05 16:56:30 INF [RTSP] [session 0c6fb922] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:56:33 INF [RTSP] [session 0c6fb922] destroyed: torn down by 127.0.0.1:45978
+2026/10/05 16:56:33 INF [RTSP] [conn 127.0.0.1:45978] closed: read tcp 127.0.0.1:8554->127.0.0.1:45978: read: connection reset by peer
+2026/10/05 16:56:44 INF [RTSP] [conn 127.0.0.1:55274] opened
+2026/10/05 16:56:44 INF [RTSP] [session b2db437e] created by 127.0.0.1:55274
+2026/10/05 16:56:44 INF [RTSP] [session b2db437e] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:56:47 INF [RTSP] [session b2db437e] destroyed: torn down by 127.0.0.1:55274
+2026/10/05 16:56:47 INF [RTSP] [conn 127.0.0.1:55274] closed: EOF
+2026/10/05 16:56:59 INF [RTSP] [conn 127.0.0.1:43934] opened
+2026/10/05 16:56:59 INF [RTSP] [session 306a9296] created by 127.0.0.1:43934
+2026/10/05 16:56:59 INF [RTSP] [session 306a9296] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:57:01 INF [RTSP] [session 306a9296] destroyed: torn down by 127.0.0.1:43934
+2026/10/05 16:57:01 INF [RTSP] [conn 127.0.0.1:43934] closed: EOF
+2026/10/05 16:57:14 INF [RTSP] [conn 127.0.0.1:51368] opened
+2026/10/05 16:57:14 INF [RTSP] [session 67b189b8] created by 127.0.0.1:51368
+2026/10/05 16:57:14 INF [RTSP] [session 67b189b8] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:57:17 INF [RTSP] [session 67b189b8] destroyed: torn down by 127.0.0.1:51368
+2026/10/05 16:57:17 INF [RTSP] [conn 127.0.0.1:51368] closed: EOF
+2026/10/05 16:57:29 INF [RTSP] [conn 127.0.0.1:49774] opened
+2026/10/05 16:57:29 INF [RTSP] [session 240aaeee] created by 127.0.0.1:49774
+2026/10/05 16:57:29 INF [RTSP] [session 240aaeee] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:57:31 INF [RTSP] [session 240aaeee] destroyed: torn down by 127.0.0.1:49774
+2026/10/05 16:57:31 INF [RTSP] [conn 127.0.0.1:49774] closed: read tcp 127.0.0.1:8554->127.0.0.1:49774: read: connection reset by peer
+2026/10/05 16:57:39 INF [RTSP] [conn 127.0.0.1:51916] opened
+2026/10/05 16:57:39 INF [RTSP] [session 9e542135] created by 127.0.0.1:51916
+2026/10/05 16:57:39 INF [RTSP] [session 9e542135] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:57:41 INF [RTSP] [session 9e542135] destroyed: torn down by 127.0.0.1:51916
+2026/10/05 16:57:41 INF [RTSP] [conn 127.0.0.1:51916] closed: EOF
+2026/10/05 16:57:52 INF [RTSP] [conn 127.0.0.1:52016] opened
+2026/10/05 16:57:52 INF [RTSP] [session c5fd1ac1] created by 127.0.0.1:52016
+2026/10/05 16:57:52 INF [RTSP] [session c5fd1ac1] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:57:55 INF [RTSP] [session c5fd1ac1] destroyed: torn down by 127.0.0.1:52016
+2026/10/05 16:57:55 INF [RTSP] [conn 127.0.0.1:52016] closed: EOF
+2026/10/05 16:58:07 INF [RTSP] [conn 127.0.0.1:42332] opened
+2026/10/05 16:58:07 INF [RTSP] [session d0b52e18] created by 127.0.0.1:42332
+2026/10/05 16:58:07 INF [RTSP] [session d0b52e18] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:58:09 INF [RTSP] [session d0b52e18] destroyed: torn down by 127.0.0.1:42332
+2026/10/05 16:58:09 INF [RTSP] [conn 127.0.0.1:42332] closed: EOF
+2026/10/05 16:58:22 INF [RTSP] [conn 127.0.0.1:47982] opened
+2026/10/05 16:58:22 INF [RTSP] [session 4063ea6e] created by 127.0.0.1:47982
+2026/10/05 16:58:22 INF [RTSP] [session 4063ea6e] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:58:25 INF [RTSP] [session 4063ea6e] destroyed: torn down by 127.0.0.1:47982
+2026/10/05 16:58:25 INF [RTSP] [conn 127.0.0.1:47982] closed: read tcp 127.0.0.1:8554->127.0.0.1:47982: read: connection reset by peer
+2026/10/05 16:58:38 INF [RTSP] [conn 127.0.0.1:59344] opened
+2026/10/05 16:58:38 INF [RTSP] [session 28016fd1] created by 127.0.0.1:59344
+2026/10/05 16:58:38 INF [RTSP] [session 28016fd1] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:58:41 INF [RTSP] [session 28016fd1] destroyed: torn down by 127.0.0.1:59344
+2026/10/05 16:58:41 INF [RTSP] [conn 127.0.0.1:59344] closed: EOF
+2026/10/05 16:58:56 INF [RTSP] [conn 127.0.0.1:40144] opened
+2026/10/05 16:58:56 INF [RTSP] [session 49009e1f] created by 127.0.0.1:40144
+2026/10/05 16:58:56 INF [RTSP] [session 49009e1f] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:58:57 INF [RTSP] [session 49009e1f] destroyed: torn down by 127.0.0.1:40144
+2026/10/05 16:58:57 INF [RTSP] [conn 127.0.0.1:40144] closed: read tcp 127.0.0.1:8554->127.0.0.1:40144: read: connection reset by peer
+2026/10/05 16:59:11 INF [RTSP] [conn 127.0.0.1:43284] opened
+2026/10/05 16:59:11 INF [RTSP] [session e168219c] created by 127.0.0.1:43284
+2026/10/05 16:59:11 INF [RTSP] [session e168219c] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:59:13 INF [RTSP] [session e168219c] destroyed: torn down by 127.0.0.1:43284
+2026/10/05 16:59:13 INF [RTSP] [conn 127.0.0.1:43284] closed: EOF
+2026/10/05 16:59:22 INF [RTSP] [conn 127.0.0.1:54708] opened
+2026/10/05 16:59:22 INF [RTSP] [session 079e0aa6] created by 127.0.0.1:54708
+2026/10/05 16:59:22 INF [RTSP] [session 079e0aa6] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:59:25 INF [RTSP] [session 079e0aa6] destroyed: torn down by 127.0.0.1:54708
+2026/10/05 16:59:25 INF [RTSP] [conn 127.0.0.1:54708] closed: EOF
+2026/10/05 16:59:38 INF [RTSP] [conn 127.0.0.1:35850] opened
+2026/10/05 16:59:38 INF [RTSP] [session d7ef8ef4] created by 127.0.0.1:35850
+2026/10/05 16:59:38 INF [RTSP] [session d7ef8ef4] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:59:41 INF [RTSP] [session d7ef8ef4] destroyed: torn down by 127.0.0.1:35850
+2026/10/05 16:59:41 INF [RTSP] [conn 127.0.0.1:35850] closed: EOF
+2026/10/05 16:59:54 INF [RTSP] [conn 127.0.0.1:43218] opened
+2026/10/05 16:59:54 INF [RTSP] [session 7b29f21a] created by 127.0.0.1:43218
+2026/10/05 16:59:54 INF [RTSP] [session 7b29f21a] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 16:59:57 INF [RTSP] [session 7b29f21a] destroyed: torn down by 127.0.0.1:43218
+2026/10/05 16:59:57 INF [RTSP] [conn 127.0.0.1:43218] closed: EOF
+2026/10/05 17:00:07 INF [RTSP] [conn 127.0.0.1:49484] opened
+2026/10/05 17:00:07 INF [RTSP] [session 86573a1f] created by 127.0.0.1:49484
+2026/10/05 17:00:07 INF [RTSP] [session 86573a1f] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:00:09 INF [RTSP] [session 86573a1f] destroyed: torn down by 127.0.0.1:49484
+2026/10/05 17:00:09 INF [RTSP] [conn 127.0.0.1:49484] closed: EOF
+2026/10/05 17:00:21 INF [RTSP] [conn 127.0.0.1:52366] opened
+2026/10/05 17:00:21 INF [RTSP] [session 8f435c3b] created by 127.0.0.1:52366
+2026/10/05 17:00:21 INF [RTSP] [session 8f435c3b] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:00:23 INF [RTSP] [session 8f435c3b] destroyed: torn down by 127.0.0.1:52366
+2026/10/05 17:00:23 INF [RTSP] [conn 127.0.0.1:52366] closed: EOF
+2026/10/05 17:00:39 INF [RTSP] [conn 127.0.0.1:44096] opened
+2026/10/05 17:00:39 INF [RTSP] [session 4b48c643] created by 127.0.0.1:44096
+2026/10/05 17:00:39 INF [RTSP] [session 4b48c643] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:00:41 INF [RTSP] [session 4b48c643] destroyed: torn down by 127.0.0.1:44096
+2026/10/05 17:00:41 INF [RTSP] [conn 127.0.0.1:44096] closed: EOF
+2026/10/05 17:00:57 INF [RTSP] [conn 127.0.0.1:59546] opened
+2026/10/05 17:00:57 INF [RTSP] [session f791d38f] created by 127.0.0.1:59546
+2026/10/05 17:00:57 INF [RTSP] [session f791d38f] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:00:59 INF [RTSP] [session f791d38f] destroyed: torn down by 127.0.0.1:59546
+2026/10/05 17:00:59 INF [RTSP] [conn 127.0.0.1:59546] closed: EOF
+2026/10/05 17:01:11 INF [RTSP] [conn 127.0.0.1:48140] opened
+2026/10/05 17:01:11 INF [RTSP] [session 37175dac] created by 127.0.0.1:48140
+2026/10/05 17:01:11 INF [RTSP] [session 37175dac] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:01:13 INF [RTSP] [session 37175dac] destroyed: torn down by 127.0.0.1:48140
+2026/10/05 17:01:13 INF [RTSP] [conn 127.0.0.1:48140] closed: EOF
+2026/10/05 17:01:25 INF [RTSP] [conn 127.0.0.1:50056] opened
+2026/10/05 17:01:25 INF [RTSP] [session 2142c3f4] created by 127.0.0.1:50056
+2026/10/05 17:01:25 INF [RTSP] [session 2142c3f4] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:01:27 INF [RTSP] [session 2142c3f4] destroyed: torn down by 127.0.0.1:50056
+2026/10/05 17:01:27 INF [RTSP] [conn 127.0.0.1:50056] closed: EOF
+2026/10/05 17:01:39 INF [RTSP] [conn 127.0.0.1:57720] opened
+2026/10/05 17:01:39 INF [RTSP] [session 820d70db] created by 127.0.0.1:57720
+2026/10/05 17:01:39 INF [RTSP] [session 820d70db] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:01:41 INF [RTSP] [session 820d70db] destroyed: torn down by 127.0.0.1:57720
+2026/10/05 17:01:41 INF [RTSP] [conn 127.0.0.1:57720] closed: EOF
+2026/10/05 17:01:56 INF [RTSP] [conn 127.0.0.1:55572] opened
+2026/10/05 17:01:56 INF [RTSP] [session 1d867219] created by 127.0.0.1:55572
+2026/10/05 17:01:56 INF [RTSP] [session 1d867219] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:01:59 INF [RTSP] [session 1d867219] destroyed: torn down by 127.0.0.1:55572
+2026/10/05 17:01:59 INF [RTSP] [conn 127.0.0.1:55572] closed: EOF
+2026/10/05 17:02:10 INF [RTSP] [conn 127.0.0.1:48492] opened
+2026/10/05 17:02:10 INF [RTSP] [session a9e4f19a] created by 127.0.0.1:48492
+2026/10/05 17:02:10 INF [RTSP] [session a9e4f19a] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:02:13 INF [RTSP] [session a9e4f19a] destroyed: torn down by 127.0.0.1:48492
+2026/10/05 17:02:13 INF [RTSP] [conn 127.0.0.1:48492] closed: read tcp 127.0.0.1:8554->127.0.0.1:48492: read: connection reset by peer
+2026/10/05 17:02:27 INF [RTSP] [conn 127.0.0.1:56012] opened
+2026/10/05 17:02:27 INF [RTSP] [session 49ce1376] created by 127.0.0.1:56012
+2026/10/05 17:02:27 INF [RTSP] [session 49ce1376] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:02:29 INF [RTSP] [session 49ce1376] destroyed: torn down by 127.0.0.1:56012
+2026/10/05 17:02:29 INF [RTSP] [conn 127.0.0.1:56012] closed: EOF
+2026/10/05 17:02:38 INF [RTSP] [conn 127.0.0.1:48424] opened
+2026/10/05 17:02:38 INF [RTSP] [session c93ce53b] created by 127.0.0.1:48424
+2026/10/05 17:02:38 INF [RTSP] [session c93ce53b] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:02:41 INF [RTSP] [session c93ce53b] destroyed: torn down by 127.0.0.1:48424
+2026/10/05 17:02:41 INF [RTSP] [conn 127.0.0.1:48424] closed: EOF
+2026/10/05 17:02:54 INF [RTSP] [conn 127.0.0.1:47058] opened
+2026/10/05 17:02:54 INF [RTSP] [session 9ad1c4dc] created by 127.0.0.1:47058
+2026/10/05 17:02:54 INF [RTSP] [session 9ad1c4dc] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:02:57 INF [RTSP] [conn 127.0.0.1:47058] closed: EOF
+2026/10/05 17:02:57 INF [RTSP] [session 9ad1c4dc] destroyed: torn down by 127.0.0.1:47058
+2026/10/05 17:03:09 INF [RTSP] [conn 127.0.0.1:57680] opened
+2026/10/05 17:03:09 INF [RTSP] [session 13eaa5a2] created by 127.0.0.1:57680
+2026/10/05 17:03:09 INF [RTSP] [session 13eaa5a2] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:03:11 INF [RTSP] [session 13eaa5a2] destroyed: torn down by 127.0.0.1:57680
+2026/10/05 17:03:11 INF [RTSP] [conn 127.0.0.1:57680] closed: EOF
+2026/10/05 17:03:22 INF [RTSP] [conn 127.0.0.1:46666] opened
+2026/10/05 17:03:22 INF [RTSP] [session b27a86d9] created by 127.0.0.1:46666
+2026/10/05 17:03:22 INF [RTSP] [session b27a86d9] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:03:25 INF [RTSP] [session b27a86d9] destroyed: torn down by 127.0.0.1:46666
+2026/10/05 17:03:25 INF [RTSP] [conn 127.0.0.1:46666] closed: EOF
+2026/10/05 17:03:37 INF [RTSP] [conn 127.0.0.1:51304] opened
+2026/10/05 17:03:37 INF [RTSP] [session 52eefed9] created by 127.0.0.1:51304
+2026/10/05 17:03:37 INF [RTSP] [session 52eefed9] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:03:39 INF [RTSP] [session 52eefed9] destroyed: torn down by 127.0.0.1:51304
+2026/10/05 17:03:39 INF [RTSP] [conn 127.0.0.1:51304] closed: EOF
+2026/10/05 17:03:52 INF [RTSP] [conn 127.0.0.1:49354] opened
+2026/10/05 17:03:52 INF [RTSP] [session 6f28ccc1] created by 127.0.0.1:49354
+2026/10/05 17:03:52 INF [RTSP] [session 6f28ccc1] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:03:55 INF [RTSP] [session 6f28ccc1] destroyed: torn down by 127.0.0.1:49354
+2026/10/05 17:03:55 INF [RTSP] [conn 127.0.0.1:49354] closed: EOF
+2026/10/05 17:04:05 INF [RTSP] [conn 127.0.0.1:38912] opened
+2026/10/05 17:04:05 INF [RTSP] [session 5dc0d238] created by 127.0.0.1:38912
+2026/10/05 17:04:05 INF [RTSP] [session 5dc0d238] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:04:07 INF [RTSP] [session 5dc0d238] destroyed: torn down by 127.0.0.1:38912
+2026/10/05 17:04:07 INF [RTSP] [conn 127.0.0.1:38912] closed: EOF
+2026/10/05 17:04:20 INF [RTSP] [conn 127.0.0.1:54604] opened
+2026/10/05 17:04:20 INF [RTSP] [session 0b009055] created by 127.0.0.1:54604
+2026/10/05 17:04:20 INF [RTSP] [session 0b009055] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:04:23 INF [RTSP] [session 0b009055] destroyed: torn down by 127.0.0.1:54604
+2026/10/05 17:04:23 INF [RTSP] [conn 127.0.0.1:54604] closed: EOF
+2026/10/05 17:04:35 INF [RTSP] [conn 127.0.0.1:59668] opened
+2026/10/05 17:04:35 INF [RTSP] [session 44092e54] created by 127.0.0.1:59668
+2026/10/05 17:04:35 INF [RTSP] [session 44092e54] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:04:37 INF [RTSP] [session 44092e54] destroyed: torn down by 127.0.0.1:59668
+2026/10/05 17:04:37 INF [RTSP] [conn 127.0.0.1:59668] closed: EOF
+2026/10/05 17:04:48 INF [RTSP] [conn 127.0.0.1:52884] opened
+2026/10/05 17:04:48 INF [RTSP] [session 918378c2] created by 127.0.0.1:52884
+2026/10/05 17:04:48 INF [RTSP] [session 918378c2] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:04:51 INF [RTSP] [session 918378c2] destroyed: torn down by 127.0.0.1:52884
+2026/10/05 17:04:51 INF [RTSP] [conn 127.0.0.1:52884] closed: EOF
+2026/10/05 17:05:05 INF [RTSP] [conn 127.0.0.1:37700] opened
+2026/10/05 17:05:05 INF [RTSP] [session 8f7ff247] created by 127.0.0.1:37700
+2026/10/05 17:05:05 INF [RTSP] [session 8f7ff247] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:05:07 INF [RTSP] [session 8f7ff247] destroyed: torn down by 127.0.0.1:37700
+2026/10/05 17:05:07 INF [RTSP] [conn 127.0.0.1:37700] closed: read tcp 127.0.0.1:8554->127.0.0.1:37700: read: connection reset by peer
+2026/10/05 17:05:07 INF [RTSP] [conn 127.0.0.1:37704] opened
+2026/10/05 17:05:07 INF [RTSP] [session 30cfb02a] created by 127.0.0.1:37704
+2026/10/05 17:05:07 INF [RTSP] [session 30cfb02a] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:05:09 INF [RTSP] [session 30cfb02a] destroyed: torn down by 127.0.0.1:37704
+2026/10/05 17:05:09 INF [RTSP] [conn 127.0.0.1:37704] closed: EOF
+2026/10/05 17:06:04 INF [RTSP] [conn 127.0.0.1:38100] opened
+2026/10/05 17:06:04 INF [RTSP] [session 557bcb5d] created by 127.0.0.1:38100
+2026/10/05 17:06:04 INF [RTSP] [session 557bcb5d] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:06:07 INF [RTSP] [session 557bcb5d] destroyed: torn down by 127.0.0.1:38100
+2026/10/05 17:06:07 INF [RTSP] [conn 127.0.0.1:38100] closed: read tcp 127.0.0.1:8554->127.0.0.1:38100: read: connection reset by peer
+2026/10/05 17:07:58 INF [RTSP] [conn 127.0.0.1:44416] opened
+2026/10/05 17:07:58 INF [RTSP] [session e51eb8f3] created by 127.0.0.1:44416
+2026/10/05 17:07:58 INF [RTSP] [session e51eb8f3] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:08:01 INF [RTSP] [session e51eb8f3] destroyed: torn down by 127.0.0.1:44416
+2026/10/05 17:08:01 INF [RTSP] [conn 127.0.0.1:44416] closed: read tcp 127.0.0.1:8554->127.0.0.1:44416: read: connection reset by peer
+2026/10/05 17:13:14 INF [RTSP] [conn 127.0.0.1:38026] opened
+2026/10/05 17:13:14 INF [RTSP] [session bc374740] created by 127.0.0.1:38026
+2026/10/05 17:13:14 INF [RTSP] [session bc374740] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:13:15 INF [RTSP] [session bc374740] destroyed: torn down by 127.0.0.1:38026
+2026/10/05 17:13:15 INF [RTSP] [conn 127.0.0.1:38026] closed: EOF
+2026/10/05 17:16:32 INF [RTSP] [conn 127.0.0.1:32926] opened
+2026/10/05 17:16:32 INF [RTSP] [session a29af345] created by 127.0.0.1:32926
+2026/10/05 17:16:32 INF [RTSP] [session a29af345] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:16:35 INF [RTSP] [session a29af345] destroyed: torn down by 127.0.0.1:32926
+2026/10/05 17:16:35 INF [RTSP] [conn 127.0.0.1:32926] closed: EOF
+2026/10/05 17:16:44 INF [RTSP] [conn 127.0.0.1:60904] opened
+2026/10/05 17:16:44 INF [RTSP] [session 17a0b25c] created by 127.0.0.1:60904
+2026/10/05 17:16:44 INF [RTSP] [session 17a0b25c] is reading from path 'cam', with TCP, 1 track (H264)
+2026/10/05 17:16:47 INF [RTSP] [session 17a0b25c] destroyed: torn down by 127.0.0.1:60904
+2026/10/05 17:16:47 INF [RTSP] [conn 127.0.0.1:60904] closed: read tcp 127.0.0.1:8554->127.0.0.1:60904: read: connection reset by peer
+2026/10/05 17:17:14 INF [WebRTC] [session af6738f9] closed: peer connection closed
+2026/10/05 17:17:14 INF [WebRTC] [session 2ec7c683] created by 127.0.0.1:32810
+2026/10/05 17:17:14 INF [WebRTC] [session 2ec7c683] peer connection established, local candidate: host/udp/127.0.0.1/8189, remote candidate: prflx/udp/172.16.50.42/61839
+2026/10/05 17:17:14 INF [WebRTC] [session 2ec7c683] is reading from path 'cam', 1 track (H264)
+2026/10/05 17:21:37 INF [WebRTC] [session 2ec7c683] closed: peer connection closed
+2026/10/05 17:22:13 INF [WebRTC] [session 0097bd32] created by 127.0.0.1:60040
+2026/10/05 17:22:13 INF shutting down gracefully
+2026/10/05 17:22:13 INF [SRT] closing
+2026/10/05 17:22:13 INF [MoQ] closing
+2026/10/05 17:22:13 INF [WebRTC] closing
+2026/10/05 17:22:13 INF [WebRTC] [session 0097bd32] closed: terminated
+2026/10/05 17:22:13 INF [HLS] closing
+2026/10/05 17:22:13 INF [RTMP] closing
+2026/10/05 17:22:13 INF [RTSP] closing
+2026/10/05 17:22:13 INF [RTSP] [conn 127.0.0.1:48998] closed: terminated
+2026/10/05 17:22:13 INF [RTSP] [session 84814ec6] destroyed: terminated
+2026/10/05 17:22:13 INF waiting for running hooks
