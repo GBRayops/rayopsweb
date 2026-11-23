@@ -1,0 +1,69 @@
+<?xml version="1.0"?>
+<opencv_storage>
+<colorCameraMatrix type_id="opencv-matrix">
+  <rows>3</rows>
+  <cols>3</cols>
+  <dt>d</dt>
+  <data>
+    1190.6658248024507 0. 959.30125770383017 0. 1190.6658248024507
+    574.12356820580999 0. 0. 1.</data></colorCameraMatrix>
+<colorDistortion type_id="opencv-matrix">
+  <rows>1</rows>
+  <cols>5</cols>
+  <dt>d</dt>
+  <data>
+    -0.23948884861523687 0.11289630877987385 0. 0. 0.</data></colorDistortion>
+<blazeCameraMatrix type_id="opencv-matrix">
+  <rows>3</rows>
+  <cols>3</cols>
+  <dt>f</dt>
+  <data>
+    509.566498 0. 332.88501 0. 509.566498 239.605743 0. 0. 1.</data></blazeCameraMatrix>
+<blazeDistortion type_id="opencv-matrix">
+  <rows>1</rows>
+  <cols>5</cols>
+  <dt>f</dt>
+  <data>
+    0. 0. 0. 0. 0.</data></blazeDistortion>
+<rotation type_id="opencv-matrix">
+  <rows>3</rows>
+  <cols>3</cols>
+  <dt>d</dt>
+  <data>
+    0.99989781800107258 0.0058258731686529532 -0.013054223780703851
+    -0.0054472637908780167 0.99956882183143014 0.028853036923680311
+    0.013216689218049792 -0.028778978862173683 0.99949841895911173</data></rotation>
+<translation type_id="opencv-matrix">
+  <rows>3</rows>
+  <cols>1</cols>
+  <dt>d</dt>
+  <data>
+    -68.081061034085522 1.3366318664272934 8.5273213223309519</data></translation>
+<schemaVersion>1</schemaVersion>
+<createdAt>"2026-10-28T14:29:54-04:00"</createdAt>
+<calibSource>offline</calibSource>
+<colorImageWidth>1920</colorImageWidth>
+<colorImageHeight>1080</colorImageHeight>
+<blazeImageWidth>640</blazeImageWidth>
+<blazeImageHeight>480</blazeImageHeight>
+<calibFlags>CALIB_FIX_ASPECT_RATIO|CALIB_ZERO_TANGENT_DIST|CALIB_FIX_K3</calibFlags>
+<rmsColor>0.35631065530017014</rmsColor>
+<rmsStereo>0.48325803214683799</rmsStereo>
+<pairCount>20</pairCount>
+<coverageRadialPct>60.738561430746742</coverageRadialPct>
+<coverageCellsVisited>9</coverageCellsVisited>
+<coverageAreaSpan>8.8785277684812822</coverageAreaSpan>
+<coverageBBox type_id="opencv-matrix">
+  <rows>1</rows>
+  <cols>4</cols>
+  <dt>d</dt>
+  <data>
+    407.57766723632812 143.43846130371094 1487.9482421875
+    1033.791748046875</data></coverageBBox>
+<chessboardRows>8</chessboardRows>
+<chessboardCols>5</chessboardCols>
+<chessboardFieldSize>40.</chessboardFieldSize>
+<blazeSerial>"41992878"</blazeSerial>
+<colorDeviceId>"42038608"</colorDeviceId>
+<blazeCoordinateScale>0.15259021520614624</blazeCoordinateScale>
+</opencv_storage>

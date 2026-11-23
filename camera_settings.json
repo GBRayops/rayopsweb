@@ -1,0 +1,12 @@
+{
+  "params": {
+    "auto_target": 0.5,
+    "exposure_auto": "Continuous",
+    "exposure_extend": true,
+    "exposure_time": 7513.0,
+    "exposure_upper": 16315.0,
+    "gain": 0.0,
+    "gain_auto": "Once",
+    "wb_auto": "Once"
+  }
+}

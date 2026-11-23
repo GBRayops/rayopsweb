@@ -1,0 +1,11 @@
+{
+  "chessboard_rows": 8,
+  "chessboard_cols": 5,
+  "field_size": 40,
+  "num_images": 10,
+  "blaze_serial_number": "25579706",
+  "color_device_id": "22474043",
+  "blaze_focal_length": 513.1480712890625,
+  "blaze_principal_point_u": 343.15460205078125,
+  "blaze_principal_point_v": 229.7691650390625
+}
