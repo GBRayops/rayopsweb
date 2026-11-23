@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAYOPS — Démonstration sur Windows</title>
+<style>
+  :root {
+    --bg: #f6f7f5; --paper: #ffffff; --ink: #1c211d; --muted: #5d665f;
+    --line: #dfe3de; --accent: #1f7a45; --accent-soft: #e5f3ea;
+    --warn: #8a5a00; --warn-soft: #fbf1dc; --code-bg: #f0f2ef;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d100e; --paper: #151a16; --ink: #e4ebe5; --muted: #9aa69c;
+      --line: #28302a; --accent: #8ff4a5; --accent-soft: #16291c;
+      --warn: #f2c46b; --warn-soft: #2a2213; --code-bg: #1c231e;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 16px 64px; }
+  header { border-bottom: 2px solid var(--accent); padding-bottom: 16px; margin-bottom: 8px; }
+  .brand { font-weight: 800; letter-spacing: .22em; color: var(--accent); font-size: 14px; }
+  h1 { margin: 6px 0 4px; font-size: 30px; line-height: 1.2; }
+  .lead { color: var(--muted); margin: 0; }
+  h2 {
+    margin: 40px 0 12px; font-size: 21px; display: flex; align-items: center; gap: 10px;
+  }
+  h2 .n {
+    flex: 0 0 auto; width: 30px; height: 30px; border-radius: 8px; display: grid; place-items: center;
+    background: var(--accent-soft); color: var(--accent); font-size: 15px; font-weight: 800;
+  }
+  h3 { margin: 24px 0 8px; font-size: 17px; }
+  p, li { max-width: 72ch; }
+  code, kbd, pre { font-family: Consolas, "Cascadia Mono", ui-monospace, monospace; }
+  code { background: var(--code-bg); padding: 1px 6px; border-radius: 5px; font-size: .92em; }
+  kbd {
+    border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px;
+    padding: 0 6px; font-size: .88em; background: var(--paper);
+  }
+  pre {
+    background: var(--code-bg); border: 1px solid var(--line); border-radius: 10px;
+    padding: 12px 14px; overflow-x: auto; font-size: 14px; line-height: 1.5; margin: 8px 0 12px;
+  }
+  .ui { font-weight: 700; letter-spacing: .03em; }
+  .card {
+    background: var(--paper); border: 1px solid var(--line); border-radius: 12px;
+    padding: 16px 18px; margin: 12px 0;
+  }
+  .step { display: grid; grid-template-columns: 36px 1fr; gap: 12px; }
+  .step .n {
+    width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center;
+    border: 2px solid var(--accent); color: var(--accent); font-weight: 800;
+  }
+  .step h3 { margin-top: 4px; }
+  .note, .warn { border-radius: 10px; padding: 12px 14px; margin: 12px 0; border-left: 4px solid; }
+  .note { background: var(--accent-soft); border-color: var(--accent); }
+  .warn { background: var(--warn-soft); border-color: var(--warn); }
+  .note strong:first-child, .warn strong:first-child { display: block; margin-bottom: 2px; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 12px; font-size: 15px; }
+  .table-wrap { overflow-x: auto; }
+  th, td { text-align: left; vertical-align: top; padding: 9px 10px; border-bottom: 1px solid var(--line); }
+  th { font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  ul, ol { padding-left: 22px; }
+  li + li { margin-top: 4px; }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  @media print {
+    body { background: #fff; color: #000; font-size: 11pt; }
+    main { max-width: none; padding: 0; }
+    .card, pre, .note, .warn, tr { break-inside: avoid; }
+    h2 { break-after: avoid; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <div class="brand">RAYOPS</div>
+  <h1>Démonstration sur PC Windows</h1>
+  <p class="lead">Installer et essayer la console de ciblage sur votre poste, sans caméra ni matériel.</p>
+</header>
+
+<h2><span class="n">1</span>Ce que contient cette démonstration</h2>
+<ul>
+  <li>La <strong>console RAYOPS réelle</strong>, la même que sur le poste embarqué, affichée dans votre navigateur.</li>
+  <li>Elle est alimentée par une <strong>session enregistrée</strong> qui tourne en boucle : image couleur
+    1280 × 1024 et profondeur ToF 640 × 480, avec leur étalonnage couleur ↔ profondeur.</li>
+  <li><strong>Tout le matériel est simulé</strong> : le laser est un simulateur (aucune émission), la tourelle ne reçoit
+    aucune commande, aucune caméra n’est nécessaire. Rien ne sort de votre ordinateur.</li>
+</ul>
+<div class="note">
+  <strong>La scène est volontairement fixe.</strong>
+  La session fournie montre une mire d’étalonnage photographiée. Un bandeau « FACTICE » défile en bas de l’image :
+  c’est le seul élément qui bouge, et c’est normal.
+</div>
+
+<h2><span class="n">2</span>Prérequis</h2>
+<div class="table-wrap">
+<table>
+  <tr><th>Élément</th><th>Détail</th></tr>
+  <tr><td>Système</td><td>Windows 10 ou 11, 64 bits</td></tr>
+  <tr><td>Python</td><td>Version 3.13 (installée à l’étape 1)</td></tr>
+  <tr><td>ffmpeg</td><td>Décode la vidéo enregistrée (installé à l’étape 1). Sans lui, pas d’image couleur.</td></tr>
+  <tr><td>Navigateur</td><td>Microsoft Edge ou Google Chrome, version récente</td></tr>
+  <tr><td>Disque</td><td>Environ 1 Go libre</td></tr>
+  <tr><td>Internet</td><td>Au <strong>premier</strong> lancement seulement : installation des composants Python (1 à 2 minutes)</td></tr>
+</table>
+</div>
+
+<h2><span class="n">3</span>Installation</h2>
+
+<div class="card step">
+  <div class="n">1</div>
+  <div>
+    <h3>Installer Python et ffmpeg</h3>
+    <p>Ouvrez le <strong>Terminal</strong> (ou PowerShell) depuis le menu Démarrer, puis tapez ces deux commandes :</p>
+<pre>winget install Python.Python.3.13
+winget install Gyan.FFmpeg</pre>
+    <p>Si <code>winget</code> demande d’accepter ses conditions, répondez <kbd>Y</kbd>.
+      <strong>Fermez ensuite le Terminal</strong> : Windows ne rend les deux programmes visibles qu’aux fenêtres ouvertes après
+      l’installation.</p>
+    <p>Si Python ou ffmpeg sont déjà installés sur votre poste, passez à l’étape suivante.</p>
+    <p>Sans <code>winget</code> : installez Python depuis <code>python.org</code> en cochant
+      <span class="ui">Add python.exe to PATH</span>. Téléchargez ensuite une version Windows de ffmpeg depuis
+      <code>ffmpeg.org</code>, et indiquez son emplacement au lancement (voir « En cas de problème »,
+      option <code>-FfmpegBin</code>).</p>
+  </div>
+</div>
+
+<div class="card step">
+  <div class="n">2</div>
+  <div>
+    <h3>Débloquer, puis extraire le zip</h3>
+    <ol>
+      <li>Clic droit sur le fichier <code>.zip</code> → <span class="ui">Propriétés</span> → cochez
+        <span class="ui">Débloquer</span> (en bas de l’onglet Général) → <span class="ui">OK</span>.</li>
+      <li>Clic droit sur le zip → <span class="ui">Extraire tout…</span> → choisissez un dossier simple, par exemple
+        <code>C:\RAYOPS-demo</code>.</li>
+    </ol>
+    <div class="warn">
+      <strong>Pourquoi débloquer ?</strong>
+      Windows marque les fichiers téléchargés et bloque les scripts qu’ils contiennent. Débloquer le zip
+      <em>avant</em> de l’extraire évite des messages d’erreur au lancement.
+    </div>
+  </div>
+</div>
+
+<div class="card step">
+  <div class="n">3</div>
+  <div>
+    <h3>Lancer</h3>
+    <p>Dans le dossier extrait, double-cliquez sur <code>DEMARRER.cmd</code>.</p>
+    <ul>
+      <li>Au <strong>premier</strong> lancement, une fenêtre installe l’environnement Python (1 à 2 minutes).</li>
+      <li>Quatre fenêtres s’ouvrent ensuite : <code>1 MediaMTX</code>, <code>2 server</code>, <code>3 depth</code>,
+        <code>4 video</code>. <strong>Laissez-les ouvertes</strong> pendant toute la démonstration.</li>
+      <li>Le navigateur s’ouvre sur <code>http://localhost:8081</code>.</li>
+    </ul>
+    <h3>Messages Windows possibles</h3>
+    <ul>
+      <li><span class="ui">Windows a protégé votre ordinateur</span> (SmartScreen) : cliquez sur
+        <span class="ui">Informations complémentaires</span>, puis <span class="ui">Exécuter quand même</span>.</li>
+      <li>Pare-feu Windows pour <code>mediamtx.exe</code> : cliquez sur <span class="ui">Autoriser</span>
+        (réseaux privés). MediaMTX relaie la vidéo vers le navigateur de votre poste.</li>
+    </ul>
+  </div>
+</div>
+
+<h2><span class="n">4</span>Premiers pas</h2>
+<p>La barre verticale à gauche de l’écran regroupe les boutons principaux. Survolez un bouton pour lire son nom.</p>
+
+<h3>Le nuage de points et la fusion</h3>
+<ol>
+  <li>Barre de gauche → <span class="ui">Nuage de points (profondeur)</span>. Tant qu’il est éteint, rien n’est
+    affiché : c’est voulu.</li>
+  <li>Barre de gauche → <span class="ui">Panneaux</span> → préréglage <span class="ui">ÉTAL.</span>
+    Le panneau <span class="ui">IMAGE &amp; MESURE</span> apparaît à droite.</li>
+  <li>Onglet <span class="ui">FUSION</span> → passez le mode de <span class="ui">INACTIF</span> à
+    <span class="ui">GÉOMÉTRIQUE</span>, puis à <span class="ui">COULEUR</span>. Les points se posent sur la mire
+    photographiée, puis prennent la couleur de l’image sous eux.</li>
+  <li><span class="ui">Scène 3D</span>, dans la barre de gauche, ouvre la même scène dans une vue 3D orientable.</li>
+</ol>
+
+<h3>Naviguer dans l’image</h3>
+<ul>
+  <li><strong>Molette</strong> : zoom vers le curseur.</li>
+  <li><strong>Zoomé</strong> : amenez la souris près d’un bord de l’écran, et la vue défile dans cette direction.</li>
+  <li>Boutons <span class="ui">Zoom avant</span>, <span class="ui">Zoom arrière</span> et
+    <span class="ui">Réinitialiser le zoom</span> dans la barre de gauche.</li>
+</ul>
+
+<h3>Les modes de désignation</h3>
+<p>Le sélecteur <span class="ui">MODE</span> se trouve en bas de l’écran. Une aide contextuelle rappelle les gestes de
+  chaque mode.</p>
+<div class="table-wrap">
+<table>
+  <tr><th>Mode</th><th>À essayer</th></tr>
+  <tr><td class="ui">Manuel</td><td>Clic pour désigner une cible ; flèches pour ajuster ; <kbd>Espace</kbd> pour tirer
+    (laser armé). La barre du haut affiche azimut, élévation et distance.</td></tr>
+  <tr><td class="ui">Mesure</td><td>Clic sur un point pour lire sa distance, mesurée par le capteur de profondeur.</td></tr>
+  <tr><td class="ui">Tracé</td><td>Clic pour poser <strong>A</strong>, puis <strong>B</strong>. Cliquez sur une extrémité
+    pour la sélectionner, puis réglez sa profondeur à la molette ou aux flèches <kbd>↑</kbd> <kbd>↓</kbd>.
+    Armez le laser, puis <span class="ui">EXÉCUTER</span> : le tracé est parcouru en ligne droite réelle, avec une
+    profondeur interpolée de A à B. <span class="ui">Effacer</span> (ou <kbd>Suppr</kbd>) pour recommencer.</td></tr>
+  <tr><td class="ui">Zone</td><td>Glisser pour définir une zone.</td></tr>
+</table>
+</div>
+
+<h3>Le laser (simulé)</h3>
+<ul>
+  <li>Panneau <span class="ui">LASER</span> → <span class="ui">ARMER</span>, puis <span class="ui">FEU</span>
+    (ou <kbd>Espace</kbd> en mode Manuel). La barre du haut passe de <span class="ui">SÛRETÉ</span> à
+    <span class="ui">ARMÉ</span>.</li>
+  <li>Réglages fins à la molette ou en saisie directe : puissance, taux de répétition, durée de pulse, profondeur de tir.</li>
+  <li>La profondeur de tir est <strong>verrouillée pendant l’émission</strong>, et une nouvelle désignation est refusée
+    pendant un tir.</li>
+  <li><strong>Chien de garde</strong> : si la page cesse de répondre pendant un tir, le serveur coupe l’émission et pose une
+    <span class="ui">FAUTE LASER</span>, à lever avec <span class="ui">ACQUITTER</span>.</li>
+</ul>
+
+<h3>Les enregistrements</h3>
+<ul>
+  <li>Barre de gauche → <span class="ui">Enregistrements</span>. La bibliothèque liste les sessions du dossier
+    <code>recordings</code>.</li>
+  <li>Saisissez la <span class="ui">Clé administrateur</span> <code>demo</code>. Vous pouvez alors
+    <span class="ui">Rejouer cette session</span>, <span class="ui">Vérifier</span> son intégrité, et
+    <span class="ui">Importer un ZIP</span> ou <span class="ui">Exporter le ZIP</span> d’une session.</li>
+</ul>
+
+<h3>Et aussi</h3>
+<ul>
+  <li><span class="ui">Panneaux</span> → préréglage <span class="ui">DIAG.</span> : panneau
+    <span class="ui">TÉLÉMÉTRIE</span> (images par seconde, latence, débit).</li>
+  <li>Une <strong>manette Xbox</strong> branchée en USB est reconnue (panneau <span class="ui">GIMBAL</span>) et pilote la
+    visée, le zoom et le tir.</li>
+</ul>
+
+<div class="note">
+  <strong>Ce que la démonstration ne montre pas</strong>
+  La scène est fixe, donc le <em>suivi de cible</em> n’y a rien à suivre. L’étalonnage fourni est un échantillon :
+  les avertissements <code>high_rms</code>, <code>low_coverage</code> et <code>sample_calibration</code> sont attendus, et
+  un léger décalage entre points et image subsiste en bord de champ. Enfin, laser et tourelle restent simulés.
+</div>
+
+<h2><span class="n">5</span>Arrêter et relancer</h2>
+<ul>
+  <li><strong>Arrêter</strong> : fermez les quatre fenêtres <code>1 MediaMTX</code>, <code>2 server</code>,
+    <code>3 depth</code> et <code>4 video</code>.</li>
+  <li><strong>Relancer</strong> : double-cliquez sur <code>DEMARRER.cmd</code>. Plus d’installation : le lancement ne prend
+    que quelques secondes.</li>
+</ul>
+
+<h2><span class="n">6</span>En cas de problème</h2>
+<div class="table-wrap">
+<table>
+  <tr><th>Ce que vous voyez</th><th>Cause probable</th><th>Que faire</th></tr>
+  <tr><td>« Python introuvable »</td><td>Python absent, ou Terminal non rouvert</td>
+    <td>Étape 1, puis relancez <code>DEMARRER.cmd</code>.</td></tr>
+  <tr><td>« ffmpeg introuvable », nuage de points sans image</td><td>ffmpeg absent</td>
+    <td>Étape 1 (<code>winget install Gyan.FFmpeg</code>), fermez les quatre fenêtres, relancez.</td></tr>
+  <tr><td>« Échec de l’installation des paquets »</td><td>Pas d’accès Internet (proxy d’entreprise ?)</td>
+    <td>Vérifiez la connexion, puis relancez : l’installation reprend depuis zéro.</td></tr>
+  <tr><td>« L’exécution de scripts est désactivée »</td><td>Zip non débloqué</td>
+    <td>Supprimez le dossier extrait, débloquez le zip (étape 2), extrayez à nouveau.</td></tr>
+  <tr><td>« Ce site est inaccessible »</td><td>Serveur pas encore prêt</td>
+    <td>Attendez quelques secondes, puis <kbd>F5</kbd>. Vérifiez que la fenêtre <code>2 server</code> est ouverte, sans
+      erreur.</td></tr>
+  <tr><td>Écran noir, aucun point</td><td>Nuage de points éteint</td>
+    <td>Barre de gauche → <span class="ui">Nuage de points (profondeur)</span>.</td></tr>
+  <tr><td>Erreur « address already in use » dans une fenêtre</td><td>Port déjà utilisé par un autre logiciel</td>
+    <td>Fermez les fenêtres, puis lancez avec d’autres ports (voir ci-dessous).</td></tr>
+  <tr><td>« Clé administrateur invalide »</td><td>Mauvaise clé</td><td>La clé est <code>demo</code>.</td></tr>
+</table>
+</div>
+<p>Lancer avec d’autres ports : dans un Terminal ouvert dans le dossier extrait,</p>
+<pre>powershell -ExecutionPolicy Bypass -File .\start_replay.ps1 -AdminToken demo -Open -WebPort 8091 -RtspPort 8565</pre>
+<p>L’interface est alors sur <code>http://localhost:8091</code>. Pour un ffmpeg hors du PATH, ajoutez
+  <code>-FfmpegBin C:\chemin\vers\ffmpeg.exe</code> à la même commande. Tout reste local à votre poste : les ports utilisés sont
+  8081 (interface), 8555 (vidéo interne), 8889 et 8189 (vidéo vers le navigateur).</p>
+
+<h2><span class="n">7</span>Contenu du dossier</h2>
+<div class="table-wrap">
+<table>
+  <tr><th>Élément</th><th>Rôle</th></tr>
+  <tr><td><code>DEMARRER.cmd</code></td><td>Lance la démonstration (double-clic)</td></tr>
+  <tr><td><code>LISEZMOI.html</code></td><td>Ce document</td></tr>
+  <tr><td><code>Guide de design.pdf</code></td><td>Le langage visuel de la console</td></tr>
+  <tr><td><code>recordings\</code></td><td>La ou les sessions enregistrées rejouées par la démonstration</td></tr>
+  <tr><td><code>start_replay.ps1</code>, <code>server.py</code> et dossiers Python</td><td>Le serveur et le rejeu des capteurs</td></tr>
+  <tr><td><code>frontend\dist\</code></td><td>La console, déjà construite</td></tr>
+  <tr><td><code>mediamtx.exe</code>, <code>mediamtx.yml</code>, <code>mediamtx-LICENSE.txt</code></td>
+    <td>Relais vidéo vers le navigateur (MediaMTX, logiciel libre sous licence MIT)</td></tr>
+</table>
+</div>
+
+<footer>
+  RAYOPS — démonstration en rejeu. Pour toute question, contactez votre interlocuteur RAYOPS.
+</footer>
+
+</main>
+</body>
+</html>

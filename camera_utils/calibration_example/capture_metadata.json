@@ -1,0 +1,16 @@
+{
+  "blaze_coordinate_scale": 0.15259021520614624,
+  "blaze_focal_length": 509.5664978027344,
+  "blaze_height": 480,
+  "blaze_invalid_data_value": 0,
+  "blaze_principal_point_u": 332.885009765625,
+  "blaze_principal_point_v": 239.60574340820312,
+  "blaze_serial_number": "41992878",
+  "blaze_width": 640,
+  "capture_source": "wizard",
+  "chessboard_cols": 5,
+  "chessboard_rows": 8,
+  "color_device_id": "22474043",
+  "field_size": 40.0,
+  "num_images": 17
+}

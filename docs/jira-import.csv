@@ -1,0 +1,75 @@
+Summary,Issue Type,Epic Name,Epic Link,Labels,Priority,Story Points,Status
+"ÉPIC 0 — Livré (contexte)",Epic,"ÉPIC 0 — Livré (contexte)",,,,,Done
+"Serveur aiohttp : /time, proxy WHEP, /ws/gimbal, service statique",Story,,"ÉPIC 0 — Livré (contexte)",backend,,,Done
+"Pipeline WebRTC (aiortc) — encodage H.264 logiciel par session",Story,,"ÉPIC 0 — Livré (contexte)",backend,,,Done
+"Mode JPEG/WS sans encodage (diffusion multi-clients)",Story,,"ÉPIC 0 — Livré (contexte)",backend,,,Done
+"Relais MediaMTX (WHEP) + proxy origine unique + publisher (overlay horodatage)",Story,,"ÉPIC 0 — Livré (contexte)",fullstack,,,Done
+"Capture caméra : USB/V4L2, Basler GigE Vision, ToF blaze, mire synthétique",Story,,"ÉPIC 0 — Livré (contexte)",backend,,,Done
+"Retirer les transports vidéo morts (/offer, /ws/video, hot-swap V4L2) — aiortc et av hors dépendances",Story,,"ÉPIC 0 — Livré (contexte)",fullstack,,,Done
+"Console HUD plein écran (React 19 + MUI) — transport unique MediaMTX/WHEP",Story,,"ÉPIC 0 — Livré (contexte)",frontend,,,Done
+"Télémétrie : FPS, latence, débit/jitter/pertes, décalage d'horloge",Story,,"ÉPIC 0 — Livré (contexte)",fullstack,,,Done
+"Ciblage simulé : réticule, modes, altimètre PROFONDEUR, croix de visée",Story,,"ÉPIC 0 — Livré (contexte)",frontend,,,Done
+"Surcouches simulées : nuage de points, IA, compensation, panneaux Réglages/Laser",Story,,"ÉPIC 0 — Livré (contexte)",frontend,,,Done
+"Guide de design vivant (styleguide imprimable/PDF)",Story,,"ÉPIC 0 — Livré (contexte)",frontend,,,Done
+"ÉPIC 1 — Portage carte embarquée & performance",Epic,"ÉPIC 1 — Portage carte embarquée & performance",,,,,To Do
+"Porter la pile (serveur Python + build frontend) sur la carte embarquée cible",Story,,"ÉPIC 1 — Portage carte embarquée & performance",backend,Highest,5,To Do
+"Pipeline d'encodage vidéo matériel (GStreamer) en remplacement de x264 logiciel",Story,,"ÉPIC 1 — Portage carte embarquée & performance",backend,Highest,13,To Do
+"Brancher l'encodage matériel sur le chemin MediaMTX",Story,,"ÉPIC 1 — Portage carte embarquée & performance",backend,Highest,5,To Do
+"Corriger la base de temps média du publisher (-use_wallclock_as_timestamps) — mesure de latence avant/après",Story,,"ÉPIC 1 — Portage carte embarquée & performance",backend,High,2,To Do
+"Banc de performance : résolution/fps max stable, CPU, latence, alimentation",Story,,"ÉPIC 1 — Portage carte embarquée & performance",backend,High,5,To Do
+"Démarrage automatique au boot (serveur + MediaMTX + publisher)",Story,,"ÉPIC 1 — Portage carte embarquée & performance",backend,High,2,To Do
+"Journalisation persistante + supervision (redémarrage auto sur crash)",Story,,"ÉPIC 1 — Portage carte embarquée & performance",backend,Medium,5,To Do
+"ÉPIC 2 — Caméra RGB industrielle",Epic,"ÉPIC 2 — Caméra RGB industrielle",,,,,To Do
+"Intégrer la capture caméra industrielle (GenICam / GigE-USB3 Vision)",Story,,"ÉPIC 2 — Caméra RGB industrielle",backend,Highest,13,To Do
+"Abstraction « source vidéo » (interface pilote + testpattern conservé)",Story,,"ÉPIC 2 — Caméra RGB industrielle",backend,High,5,To Do
+"Exposer les vrais réglages caméra via /ws/gimbal (exposition, gain, balance, santé capteur)",Story,,"ÉPIC 2 — Caméra RGB industrielle",backend,High,5,Done
+"Panneau Caméra : brancher les vrais réglages (remplacer les sélecteurs morts)",Story,,"ÉPIC 2 — Caméra RGB industrielle",frontend,High,5,Done
+"Réglage de la cadence depuis l'UI (redémarrage du pipeline d'encodage)",Story,,"ÉPIC 2 — Caméra RGB industrielle",fullstack,Medium,3,To Do
+"Multi-caméra robuste : sélection par numéro de série Basler, reconnexion",Story,,"ÉPIC 2 — Caméra RGB industrielle",backend,Medium,2,To Do
+"ÉPIC 3 — Profondeur / ToF (nuage de points réel)",Epic,"ÉPIC 3 — Profondeur / ToF (nuage de points réel)",,,,,To Do
+"Acquisition d'une caméra de profondeur ToF + génération du nuage de points réel",Story,,"ÉPIC 3 — Profondeur / ToF (nuage de points réel)",backend,Highest,13,To Do
+"Protocole d'envoi profondeur/nuage vers le frontend (format, débit, cadence)",Story,,"ÉPIC 3 — Profondeur / ToF (nuage de points réel)",backend,Highest,5,To Do
+"Remplacer fakeDepth par le vrai flux (scène 3D, mini-carte, inspecteur)",Story,,"ÉPIC 3 — Profondeur / ToF (nuage de points réel)",frontend,Highest,5,To Do
+"Calibration/alignement RGB ↔ profondeur (recalage des deux capteurs)",Story,,"ÉPIC 3 — Profondeur / ToF (nuage de points réel)",fullstack,High,13,To Do
+"Colormap et distance réelle au point cliqué (remplace la mesure simulée)",Story,,"ÉPIC 3 — Profondeur / ToF (nuage de points réel)",frontend,High,5,To Do
+"Aide au réglage de lentille selon la taille du faisceau (profondeur de champ)",Story,,"ÉPIC 3 — Profondeur / ToF (nuage de points réel)",backend,Medium,5,To Do
+"ÉPIC 4 — Gimbal réel (pilotage + calibration)",Epic,"ÉPIC 4 — Gimbal réel (pilotage + calibration)",,,,,To Do
+"Pilote/commande du gimbal (protocole série/CAN/réseau)",Story,,"ÉPIC 4 — Gimbal réel (pilotage + calibration)",backend,Highest,13,To Do
+"Boucle de commande : consigne UI → gimbal, retour de la position réelle",Story,,"ÉPIC 4 — Gimbal réel (pilotage + calibration)",backend,Highest,13,To Do
+"Brancher le réticule (cur/set) sur la position réelle du gimbal",Story,,"ÉPIC 4 — Gimbal réel (pilotage + calibration)",frontend,Highest,5,To Do
+"Calibration parallaxe gimbal ↔ caméra (offset/déport de montage)",Story,,"ÉPIC 4 — Gimbal réel (pilotage + calibration)",fullstack,High,13,To Do
+"Panneau Réglages : brancher offset/déport sur la vraie calibration",Story,,"ÉPIC 4 — Gimbal réel (pilotage + calibration)",frontend,High,5,To Do
+"Sécurité mouvement : butées/limites, recentrage/home, vitesses",Story,,"ÉPIC 4 — Gimbal réel (pilotage + calibration)",backend,High,5,To Do
+"Manette → gimbal réel (aujourd'hui manette → réticule simulé)",Story,,"ÉPIC 4 — Gimbal réel (pilotage + calibration)",backend,Medium,5,To Do
+"ÉPIC 5 — Laser réel (armement / tir / sécurité)",Epic,"ÉPIC 5 — Laser réel (armement / tir / sécurité)",,,,,To Do
+"Interface de commande laser (armement, tir, puissance, cadence, pulse)",Story,,"ÉPIC 5 — Laser réel (armement / tir / sécurité)",backend,Highest,13,To Do
+"Chaîne de sécurité : interlocks, arrêt d'urgence, conditions d'armement",Story,,"ÉPIC 5 — Laser réel (armement / tir / sécurité)",backend,Highest,13,To Do
+"Panneau Laser : brancher sur la vraie commande (remplacer le simulé)",Story,,"ÉPIC 5 — Laser réel (armement / tir / sécurité)",frontend,Highest,5,To Do
+"Rétroaction d'état réelle (armé/tir) : bandeau + liséré pilotés par le matériel",Story,,"ÉPIC 5 — Laser réel (armement / tir / sécurité)",frontend,High,2,To Do
+"Journalisation/audit des tirs",Story,,"ÉPIC 5 — Laser réel (armement / tir / sécurité)",backend,Medium,2,To Do
+"ÉPIC 6 — Reconnaissance IA & suivi réels",Epic,"ÉPIC 6 — Reconnaissance IA & suivi réels",,,,,To Do
+"Pipeline d'inférence (modèle de détection d'objets sur le flux vidéo)",Story,,"ÉPIC 6 — Reconnaissance IA & suivi réels",backend,Highest,13,To Do
+"Diffusion des détections (boîtes/classes/score) vers le frontend",Story,,"ÉPIC 6 — Reconnaissance IA & suivi réels",backend,Highest,5,To Do
+"Remplacer fakeDetections par les vraies détections (AiDetectionOverlay)",Story,,"ÉPIC 6 — Reconnaissance IA & suivi réels",frontend,Highest,5,To Do
+"Suivi d'objet réel (tracker) + compensation de dérive",Story,,"ÉPIC 6 — Reconnaissance IA & suivi réels",backend,High,13,To Do
+"Brancher le panneau Compensation sur le vrai suivi (axes, amplitude, prédiction)",Story,,"ÉPIC 6 — Reconnaissance IA & suivi réels",frontend,High,5,To Do
+"Optimiser l'inférence sur la carte embarquée (accélération matérielle)",Story,,"ÉPIC 6 — Reconnaissance IA & suivi réels",backend,High,5,To Do
+"Moteurs de suivi OpenCV côté serveur (tracker_server.py)",Story,,"ÉPIC 6 — Reconnaissance IA & suivi réels",backend,Medium,5,Done
+"Thread de suivi dans le publisher (frame brute pré-encodage, SERVER_TRACKING)",Story,,"ÉPIC 6 — Reconnaissance IA & suivi réels",backend,Medium,5,Done
+"Commandes start_track/stop_track + track_command/track_engine sur /ws/gimbal",Story,,"ÉPIC 6 — Reconnaissance IA & suivi réels",backend,Medium,2,Done
+"Boucle gimbal fermée côté serveur (set_az/set_el dérivés du suivi)",Story,,"ÉPIC 6 — Reconnaissance IA & suivi réels",backend,Medium,5,Done
+"Bascule serveur/local côté frontend (start_track, useTracker au repos, repli)",Story,,"ÉPIC 6 — Reconnaissance IA & suivi réels",frontend,Medium,5,Done
+"Vérification d'indépendance au navigateur (procédure ORIN_NANO)",Story,,"ÉPIC 6 — Reconnaissance IA & suivi réels",doc,Medium,2,To Do
+"Réglage du moteur Fil sur images réelles (constantes jamais exercées)",Story,,"ÉPIC 6 — Reconnaissance IA & suivi réels",backend,High,2,To Do
+"ÉPIC 7 — Ciblage & données réelles",Epic,"ÉPIC 7 — Ciblage & données réelles",,,,,To Do
+"Vraies coordonnées / azimut / élévation / distance (barre d'état)",Story,,"ÉPIC 7 — Ciblage & données réelles",backend,High,5,To Do
+"Brancher la barre d'état sur les vraies données",Story,,"ÉPIC 7 — Ciblage & données réelles",frontend,High,2,To Do
+"Conversion pixel → angle réelle (FOV calibré) pour une visée précise",Story,,"ÉPIC 7 — Ciblage & données réelles",fullstack,Medium,5,To Do
+"ÉPIC 8 — Durcissement produit & infra",Epic,"ÉPIC 8 — Durcissement produit & infra",,,,,To Do
+"Durcir le proxy MediaMTX / origine unique (auth, CORS, ports, session WHEP)",Story,,"ÉPIC 8 — Durcissement produit & infra",backend,High,5,To Do
+"Sécurité réseau (TLS si hors LAN, contrôle d'accès)",Story,,"ÉPIC 8 — Durcissement produit & infra",backend,High,5,To Do
+"Tests (unitaires + e2e frontend, tests backend) + CI (build + lint)",Story,,"ÉPIC 8 — Durcissement produit & infra",fullstack,High,5,To Do
+"Config centralisée (variables d'env → fichier de config)",Story,,"ÉPIC 8 — Durcissement produit & infra",backend,Medium,2,To Do
+"Robustesse reconnexion / multi-spectateurs / gestion d'erreurs",Story,,"ÉPIC 8 — Durcissement produit & infra",fullstack,Medium,5,To Do
+"Perf du bundle (code-splitting, taille) & accessibilité",Story,,"ÉPIC 8 — Durcissement produit & infra",frontend,Low,2,To Do
+"Maintenir le styleguide vivant + docs de déploiement à jour à chaque feature",Story,,"ÉPIC 8 — Durcissement produit & infra",doc,Medium,2,To Do

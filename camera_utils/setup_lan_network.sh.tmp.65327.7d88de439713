@@ -1,0 +1,137 @@
+#!/bin/bash
+# Configure the LAN port so the console is always at http://rayops.local:8081
+# (mDNS via avahi), whatever gives the board its address.
+# Called by start_all.sh; safe to re-run (no reconnection if the mode is unchanged).
+#
+# Usage: ./setup_lan_network.sh [--dhcp|--auto|--direct]   (default --dhcp)
+#   --dhcp    DHCP only (office network, router). Never hands out addresses.
+#   --auto    DHCP, and if no DHCP server answers within ~10 s, falls back to --direct.
+#   --direct  Cable straight to a laptop: the board takes 10.42.0.1 and hands the
+#             laptop an address (NetworkManager "shared" mode, dnsmasq).
+# The mode is saved in NetworkManager: it survives reboots and cable replugs.
+#
+# Rollback: sudo nmcli con delete lan-dhcp lan-direct
+#           sudo nmcli con modify "Wired connection 1" connection.autoconnect yes
+
+set -euo pipefail
+
+IFACE=enP8p1s0
+OLD_PROFILE="Wired connection 1"
+DIRECT_ADDR=10.42.0.1/24
+MDNS_IFACES=enP8p1s0,wlP1p1s0   # not the camera links
+PORT=8080   # server.py port (PORT in start_all.sh)
+
+case "${1:---dhcp}" in
+    --dhcp|--auto|--direct) MODE="${1:---dhcp}"; MODE="${MODE#--}" ;;
+    *) echo "Usage: $0 [--dhcp|--auto|--direct]" >&2; exit 1 ;;
+esac
+
+command -v nmcli >/dev/null || { echo "nmcli not found — this script requires NetworkManager." >&2; exit 1; }
+ip link show "$IFACE" >/dev/null 2>&1 || { echo "Interface $IFACE not found." >&2; exit 1; }
+
+has_profile() { nmcli -t -f NAME con show | grep -qx "$1"; }
+
+upsert() {   # upsert <name> <nmcli settings...>
+    local name="$1"; shift
+    if has_profile "$name"; then
+        sudo nmcli con modify "$name" ifname "$IFACE" "$@"
+    else
+        echo "Creating connection $name"
+        sudo nmcli con add type ethernet con-name "$name" ifname "$IFACE" "$@"
+    fi
+}
+
+# Which profiles may connect on their own. In auto, lan-dhcp is tried first;
+# may-fail=no + a single retry make a DHCP timeout fall through to lan-direct.
+case "$MODE" in
+    dhcp)   DHCP_AUTO=yes; DHCP_RETRIES=0; DIRECT_AUTO=no ;;   # 0 = retry forever
+    auto)   DHCP_AUTO=yes; DHCP_RETRIES=1; DIRECT_AUTO=yes ;;
+    direct) DHCP_AUTO=no;  DHCP_RETRIES=0; DIRECT_AUTO=yes ;;
+esac
+
+upsert lan-dhcp \
+    ipv4.method auto \
+    ipv4.dhcp-timeout 10 \
+    ipv4.may-fail no \
+    ipv6.method auto \
+    connection.autoconnect "$DHCP_AUTO" \
+    connection.autoconnect-priority 10 \
+    connection.autoconnect-retries "$DHCP_RETRIES"
+
+upsert lan-direct \
+    ipv4.method shared \
+    ipv4.addresses "$DIRECT_ADDR" \
+    ipv6.method link-local \
+    connection.autoconnect "$DIRECT_AUTO" \
+    connection.autoconnect-priority 0
+
+# Keep the old profile for rollback, but stop it from competing.
+if has_profile "$OLD_PROFILE"; then
+    sudo nmcli con modify "$OLD_PROFILE" connection.autoconnect no
+fi
+
+# mDNS: announce only on the LAN/Wi-Fi ports, plus the console as a web service.
+# avahi is restarted only when something actually changed.
+CONF=/etc/avahi/avahi-daemon.conf
+SERVICE=/etc/avahi/services/rayops.service
+SERVICE_XML="<?xml version=\"1.0\" standalone='no'?>
+<!DOCTYPE service-group SYSTEM \"avahi-service.dtd\">
+<service-group>
+  <name>RayOps console</name>
+  <service>
+    <type>_http._tcp</type>
+    <port>$PORT</port>
+  </service>
+</service-group>"
+changed=0
+if ! grep -qx "allow-interfaces=$MDNS_IFACES" "$CONF"; then
+    if grep -q "^allow-interfaces=" "$CONF"; then
+        sudo sed -i "s/^allow-interfaces=.*/allow-interfaces=$MDNS_IFACES/" "$CONF"
+    else
+        sudo sed -i "/^\[server\]/a allow-interfaces=$MDNS_IFACES" "$CONF"
+    fi
+    changed=1
+fi
+if [[ "$(cat "$SERVICE" 2>/dev/null)" != "$SERVICE_XML" ]]; then
+    echo "$SERVICE_XML" | sudo tee "$SERVICE" >/dev/null
+    changed=1
+fi
+if (( changed )); then
+    echo "Restarting avahi-daemon"
+    sudo systemctl restart avahi-daemon
+fi
+
+# Switch the port now only if the active profile doesn't match the mode.
+ACTIVE="$(nmcli -g GENERAL.CONNECTION dev show "$IFACE" 2>/dev/null || true)"
+case "$MODE" in
+    dhcp)   [[ "$ACTIVE" == lan-dhcp ]] && SWITCH=0 || SWITCH=1 ;;
+    auto)   [[ "$ACTIVE" == lan-dhcp || "$ACTIVE" == lan-direct ]] && SWITCH=0 || SWITCH=1 ;;
+    direct) [[ "$ACTIVE" == lan-direct ]] && SWITCH=0 || SWITCH=1 ;;
+esac
+
+if (( SWITCH )); then
+    if [[ "$(cat "/sys/class/net/$IFACE/carrier" 2>/dev/null)" != 1 ]]; then
+        echo "No cable on $IFACE: mode $MODE will apply when one is plugged in."
+    else
+        # An SSH session coming in through this port is cut if the address changes.
+        SSH_LOCAL_IP="$(awk '{print $3}' <<< "${SSH_CONNECTION:-}")"
+        if [[ -n "$SSH_LOCAL_IP" && "$MODE" != dhcp ]] \
+           && ip -4 -o addr show "$IFACE" | grep -qw "$SSH_LOCAL_IP"; then
+            read -r -p "Switching $IFACE to $MODE will cut this SSH session. Continue? [y/N] " ok
+            if [[ "$ok" != [yY] ]]; then
+                echo "Not switched now: mode $MODE will apply at the next cable replug or reboot."
+                SWITCH=0
+            fi
+        fi
+        if (( SWITCH )); then
+            echo "Switching $IFACE to $MODE"
+            case "$MODE" in
+                dhcp)   sudo nmcli con up lan-dhcp ;;
+                auto)   sudo nmcli con up lan-dhcp || sudo nmcli con up lan-direct ;;
+                direct) sudo nmcli con up lan-direct ;;
+            esac
+        fi
+    fi
+fi
+
+echo "Network mode: $MODE. Console: http://$(hostname).local:$PORT"
